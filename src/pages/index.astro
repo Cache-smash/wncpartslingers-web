@@ -2,6 +2,7 @@
 // src/pages/index.astro - WNCPARTSLINGERS Automotive Jamstack Storefront
 import '../styles/global.css';
 import activeItems from '../data/active_ebay_items.json';
+import PostHog from '../components/PostHog.astro';
 
 // Take the first 48 items for initial server-side render, full list available for client search
 const initialItems = activeItems.slice(0, 48);
@@ -37,6 +38,7 @@ const initialItems = activeItems.slice(0, 48);
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <PostHog />
 </head>
 <body>
 
@@ -157,9 +159,13 @@ const initialItems = activeItems.slice(0, 48);
         const grid = document.getElementById('parts-grid');
 
         if (searchInput && grid) {
+            let searchDebounceTimer;
+            let lastTrackedQuery = '';
+
             searchInput.addEventListener('input', (e) => {
                 const query = e.target.value.toLowerCase().trim();
                 if (!query) {
+                    clearTimeout(searchDebounceTimer);
                     // Show initial batch
                     renderItems(allItems.slice(0, 48));
                     return;
@@ -170,6 +176,25 @@ const initialItems = activeItems.slice(0, 48);
                     item.item_id.includes(query)
                 ).slice(0, 60);
                 renderItems(filtered);
+
+                clearTimeout(searchDebounceTimer);
+                if (query.length >= 2) {
+                    searchDebounceTimer = setTimeout(() => {
+                        if (query === lastTrackedQuery) return;
+                        lastTrackedQuery = query;
+                        try {
+                            if (window.posthog && typeof window.posthog.capture === 'function') {
+                                window.posthog.capture('catalog_search', {
+                                    query,
+                                    result_count: filtered.length,
+                                    zero_results: filtered.length === 0,
+                                });
+                            }
+                        } catch (_err) {
+                            // Never interrupt search UI on analytics errors
+                        }
+                    }, 750);
+                }
             });
 
             function renderItems(items) {

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wncpartslingers.com/sitemap-index.xml

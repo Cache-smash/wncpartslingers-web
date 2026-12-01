@@ -1,6 +1,7 @@
 ---
 // privacy.astro - WNCPARTSLINGERS Privacy Policy
 import '../styles/global.css';
+import PostHog from '../components/PostHog.astro';
 ---
 
 <!DOCTYPE html>
@@ -32,6 +33,7 @@ import '../styles/global.css';
     <meta name="p:domain_verify" content="84b06eac7f89764d1148798575c74a4a" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <PostHog />
 </head>
 <body>
 
@@ -61,7 +63,7 @@ import '../styles/global.css';
     <main class="pdp-container" style="max-width: 850px; padding: 40px 20px;">
         <span class="tagline">// LEGAL & COMPLIANCE</span>
         <h1 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 8px;">Privacy Policy</h1>
-        <p style="color: var(--text-muted); margin-bottom: 32px;">Last updated: October 16, 2026 · WNCPARTSLINGERS</p>
+        <p style="color: var(--text-muted); margin-bottom: 32px;">Last updated: December 1, 2026 · WNCPARTSLINGERS</p>
         
         <div class="pdp-specs-box" style="margin-bottom: 24px;">
             <h2 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 12px; color: var(--text-main);">1. Information We Collect</h2>
@@ -74,8 +76,8 @@ import '../styles/global.css';
         </div>
 
         <div class="pdp-specs-box" style="margin-bottom: 24px;">
-            <h2 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 12px; color: var(--text-main);">3. Third-Party Services</h2>
-            <p style="color: var(--text-muted); line-height: 1.7;">We utilize trusted third-party platforms including eBay for marketplace transactions and Pinterest/Cloudinary for catalog image distribution.</p>
+            <h2 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 12px; color: var(--text-main);">3. Third-Party Services &amp; Analytics</h2>
+            <p style="color: var(--text-muted); line-height: 1.7;">We utilize trusted third-party platforms including eBay for marketplace transactions and Pinterest/Cloudinary for catalog image distribution. We also use PostHog website analytics to measure visitor traffic, catalog search trends, and site usability in order to improve our inventory and customer experience; we do not sell or trade personal data.</p>
         </div>
 
         <div class="pdp-specs-box">

@@ -3,6 +3,7 @@
 import products from '../../data/products.json';
 import activeItems from '../../data/active_ebay_items.json';
 import '../../styles/global.css';
+import PostHog from '../../components/PostHog.astro';
 
 export async function getStaticPaths() {
   const existingKeys = new Set();
@@ -89,6 +90,7 @@ const interchangeList: Array<[string, string]> = (product.interchanges || []).ma
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <PostHog />
 </head>
 <body>
 
@@ -172,6 +174,11 @@ const interchangeList: Array<[string, string]> = (product.interchanges || []).ma
                         rel="noopener noreferrer"
                         class="btn-primary"
                         style="justify-content: center; padding: 14px 28px; font-size: 1.05rem;"
+                        data-mpn={product.mpn}
+                        data-brand={product.brand || ''}
+                        data-part-title={product.title}
+                        data-price={typeof product.price === 'number' ? product.price : product.price}
+                        data-item-id={product.ebay_item_id || ''}
                     >
                         <i class="fa-solid fa-cart-shopping"></i> Buy on eBay (Item #{product.ebay_item_id || product.mpn})
                     </a>
@@ -218,6 +225,14 @@ const interchangeList: Array<[string, string]> = (product.interchanges || []).ma
     <footer>
         <p>&copy; 2026 WNCPARTSLINGERS. Built for automotive restorers and performance technicians. · <a href="/about">About Us</a> · <a href="/shipping">Shipping Policy</a> · <a href="/returns">Return Policy</a> · <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Service</a> · <a href="/contact">Contact Us</a> · <a href="https://www.ebay.com/str/wncpartslingers" target="_blank" rel="noopener">eBay Store</a></p>
     </footer>
+
+    <script is:inline define:vars={{ partMeta: { mpn: product.mpn, brand: product.brand || '', title: product.title, price: typeof product.price === 'number' ? product.price : (Number(product.price) || null), ebay_item_id: product.ebay_item_id || null } }}>
+        try {
+            window.posthog?.capture('part_viewed', partMeta);
+        } catch (_err) {
+            // Never block PDP rendering on analytics errors
+        }
+    </script>
 
 </body>
 </html>
