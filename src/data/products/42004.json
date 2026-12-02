@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-42004",
-  "ebay_item_id": null,
+  "ebay_item_id": "314872699153",
   "interchanges": [],
   "fitments": [
     {
@@ -2446,31 +2446,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42004-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569164/wnc_parts/Dorman_42004/42004_web_d217094381.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42004 Dorman Help 42004 14mm Long Body Flat Seat Spark Plug Adapter(s) Set of 2 - NEW"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42004-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569164/wnc_parts/Dorman_42004/42004_web_7cb32e92e4.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42004 Dorman Help 42004 14mm Long Body Flat Seat Spark Plug Adapter(s) Set of 2 - NEW"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42004-010.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569164/wnc_parts/Dorman_42004/42004_web_68a09f626b.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 42004 Dorman Help 42004 14mm Long Body Flat Seat Spark Plug Adapter(s) Set of 2 - NEW"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/42004_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42004 Dorman Help 42004 14mm Long Body Flat Seat Spark Plug Adapter(s) Set of 2 - NEW"
     }
   ],
@@ -2501,5 +2494,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.971886+00:00"
+  "updated_at": "2026-11-25T01:14:59.712226+00:00"
 }

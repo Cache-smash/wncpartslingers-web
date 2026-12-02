@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "61110-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318740245005",
   "interchanges": [],
   "fitments": [
     {
@@ -142,24 +142,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/61110-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569175/wnc_parts/Dorman_61110/61110_web_e04be3ec2f.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 61110 Dorman Radiator Drain Petcock 61110 M12x1.25 Thread"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/61110-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569175/wnc_parts/Dorman_61110/61110_web_0a1f1b4c69.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 61110 Dorman Radiator Drain Petcock 61110 M12x1.25 Thread"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/61110_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 61110 Dorman Radiator Drain Petcock 61110 M12x1.25 Thread"
     }
   ],
@@ -204,5 +197,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.095315+00:00"
+  "updated_at": "2026-11-25T01:14:59.855186+00:00"
 }

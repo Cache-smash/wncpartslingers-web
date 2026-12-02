@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "38420-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318755629041",
   "interchanges": [],
   "fitments": [
     {
@@ -222,24 +222,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/38420-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569162/wnc_parts/Dorman_38420/38420_web_81de92c4f1.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 38420 Dorman Door Lock Striker 38420 Steel Hex Head 1/2-13 Thread"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/38420-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569162/wnc_parts/Dorman_38420/38420_web_15d7926712.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman 38420 Dorman Door Lock Striker 38420 Steel Hex Head 1/2-13 Thread"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/38420_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 38420 Dorman Door Lock Striker 38420 Steel Hex Head 1/2-13 Thread"
     }
   ],
@@ -284,5 +277,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.016187+00:00"
+  "updated_at": "2026-11-25T01:14:59.767300+00:00"
 }

@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-77019",
-  "ebay_item_id": null,
+  "ebay_item_id": "318231519127",
   "interchanges": [],
   "fitments": [
     {
@@ -38,31 +38,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77019-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569183/wnc_parts/Dorman_77019/77019_web_6230a22c27.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 77019 Drivers Side Exterior Door Handle for 1970-81 Chevy Pontiac Dorman Help 77019"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77019-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569183/wnc_parts/Dorman_77019/77019_web_4bacf9e669.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 77019 Drivers Side Exterior Door Handle for 1970-81 Chevy Pontiac Dorman Help 77019"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77019-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569183/wnc_parts/Dorman_77019/77019_web_806a1912b2.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 77019 Drivers Side Exterior Door Handle for 1970-81 Chevy Pontiac Dorman Help 77019"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/77019_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 77019 Drivers Side Exterior Door Handle for 1970-81 Chevy Pontiac Dorman Help 77019"
     }
   ],
@@ -104,5 +97,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.965344+00:00"
+  "updated_at": "2026-11-25T01:14:59.703379+00:00"
 }

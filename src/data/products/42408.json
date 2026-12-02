@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "Dorman-42408",
-  "ebay_item_id": null,
+  "ebay_item_id": "318440953882",
   "interchanges": [],
   "fitments": [
     {
@@ -38,24 +38,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42408-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569194/wnc_parts/Dorman_Help_42408/42408_web_b707384381.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42408 Dorman Help 42408 Chrome Headlight Retaining Ring -  7\" Dia 2 Lamp Round Systems"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42408-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569194/wnc_parts/Dorman_Help_42408/42408_web_d294e13a16.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 42408 Dorman Help 42408 Chrome Headlight Retaining Ring -  7\" Dia 2 Lamp Round Systems"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/42408_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42408 Dorman Help 42408 Chrome Headlight Retaining Ring -  7\" Dia 2 Lamp Round Systems"
     }
   ],
@@ -80,5 +73,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.042075+00:00"
+  "updated_at": "2026-11-25T01:14:59.796608+00:00"
 }

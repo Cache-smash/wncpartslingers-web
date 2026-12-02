@@ -16,22 +16,22 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-45173",
-  "ebay_item_id": null,
+  "ebay_item_id": "317422988429",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/45173-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569195/wnc_parts/Dorman_Help_45173/45173_web_9808c0f9d5.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Grote 45173 Grote 45173 Clearance Marker Light Steel Housing Truck Trailer Narrow Rail AMBER"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/45173-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569194/wnc_parts/Dorman_Help_45173/45173_web_c2c5a4d4ce.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Grote 45173 Grote 45173 Clearance Marker Light Steel Housing Truck Trailer Narrow Rail AMBER"
     }
   ],
@@ -71,5 +71,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.930961+00:00"
+  "updated_at": "2026-11-25T01:14:59.665307+00:00"
 }

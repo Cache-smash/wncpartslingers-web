@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "Help-49241",
-  "ebay_item_id": null,
+  "ebay_item_id": "318232943157",
   "interchanges": [],
   "fitments": [
     {
@@ -246,31 +246,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/901-016-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569172/wnc_parts/Dorman_49241/49241_web_eeab1e4e4f.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 49241 Dorman 49241 Chevy Truck C10 20 30 K10 20 30 Front Right Power Window Switch"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/901-016-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569172/wnc_parts/Dorman_49241/49241_web_00212a4e80.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 49241 Dorman 49241 Chevy Truck C10 20 30 K10 20 30 Front Right Power Window Switch"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/901-016-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569172/wnc_parts/Dorman_49241/49241_web_165c8b2f35.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 49241 Dorman 49241 Chevy Truck C10 20 30 K10 20 30 Front Right Power Window Switch"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/49241_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 49241 Dorman 49241 Chevy Truck C10 20 30 K10 20 30 Front Right Power Window Switch"
     }
   ],
@@ -299,5 +292,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.047133+00:00"
+  "updated_at": "2026-11-25T01:14:59.802127+00:00"
 }

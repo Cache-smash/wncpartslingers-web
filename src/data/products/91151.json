@@ -15,8 +15,8 @@
   "price": 15.0,
   "quantity": 3,
   "is_in_stock": true,
-  "sku": "WNC-91151",
-  "ebay_item_id": null,
+  "sku": "WNC-9-1151",
+  "ebay_item_id": "315951474820",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.155983+00:00"
+  "updated_at": "2026-11-25T01:14:59.917244+00:00"
 }

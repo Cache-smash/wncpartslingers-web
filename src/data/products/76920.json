@@ -15,8 +15,8 @@
   "price": 25.0,
   "quantity": 3,
   "is_in_stock": true,
-  "sku": "WNC-76920",
-  "ebay_item_id": null,
+  "sku": "Help-96920_2",
+  "ebay_item_id": "318370009173",
   "interchanges": [],
   "fitments": [
     {
@@ -30,31 +30,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76920-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569178/wnc_parts/Dorman_76920/76920_web_3227295e01.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Other / Unbranded 76920 Window Handle Crank Set of Two (Pair) Volkswagen T1 Bug Beetle T2 Bus Ghia Super"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76920-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569179/wnc_parts/Dorman_76920/76920_web_7b50ceaeab.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Other / Unbranded 76920 Window Handle Crank Set of Two (Pair) Volkswagen T1 Bug Beetle T2 Bus Ghia Super"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76920-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569179/wnc_parts/Dorman_76920/76920_web_e9a32434d5.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Other / Unbranded 76920 Window Handle Crank Set of Two (Pair) Volkswagen T1 Bug Beetle T2 Bus Ghia Super"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/76920_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Other / Unbranded 76920 Window Handle Crank Set of Two (Pair) Volkswagen T1 Bug Beetle T2 Bus Ghia Super"
     }
   ],
@@ -78,5 +71,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.184396+00:00"
+  "updated_at": "2026-11-25T01:14:59.941030+00:00"
 }

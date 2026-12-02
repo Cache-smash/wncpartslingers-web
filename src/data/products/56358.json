@@ -16,29 +16,22 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-56358",
-  "ebay_item_id": null,
+  "ebay_item_id": "317152241719",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/56358-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569174/wnc_parts/Dorman_56358/56358_web_5a75261d9e.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 56358 Dorman Help 56358 Heater Hose Fitting 5/8\" Hose x 3/8\" NPT Threads x 1-\u215d\" Long"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/56358-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569174/wnc_parts/Dorman_56358/56358_web_fdf65e5cb7.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 56358 Dorman Help 56358 Heater Hose Fitting 5/8\" Hose x 3/8\" NPT Threads x 1-\u215d\" Long"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/56358_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 56358 Dorman Help 56358 Heater Hose Fitting 5/8\" Hose x 3/8\" NPT Threads x 1-\u215d\" Long"
     }
   ],
@@ -63,5 +56,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.993824+00:00"
+  "updated_at": "2026-11-25T01:14:59.745399+00:00"
 }

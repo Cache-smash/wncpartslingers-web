@@ -2,7 +2,7 @@
   "brand": "Dorman Help",
   "mpn": "42000",
   "clean_mpn": "42000",
-  "title": "Dorman Help 42000 14mm Spark Plug Adapters Set of 2 Olds Cutlass Van PAIR NEW",
+  "title": "Dorman Help 42000 14mm Spark Plug Adapters - SET OF 4 - NEW",
   "slug": "dorman-help-42000",
   "upc": null,
   "epid": "5079979110",
@@ -12,11 +12,11 @@
   "store_category": "Fittings & Adapters",
   "department": "Fittings & Adapters",
   "condition_badge": "NOS (New Old Stock)",
-  "price": 11.5,
+  "price": 19.25,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-42000",
-  "ebay_item_id": null,
+  "ebay_item_id": "315821127120",
   "interchanges": [],
   "fitments": [
     {
@@ -822,25 +822,18 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42000-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569163/wnc_parts/Dorman_42000/42000_web_59939fb7b5.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 42000 Dorman Help 42000 14mm Spark Plug Adapters Set of 2 Olds Cutlass Van PAIR NEW"
+      "media_source": "cloudinary",
+      "alt_text": "Dorman Help 42000 Dorman Help 42000 14mm Spark Plug Adapters - SET OF 4 - NEW"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42000-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569163/wnc_parts/Dorman_42000/42000_web_7f83e266fa.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 42000 Dorman Help 42000 14mm Spark Plug Adapters Set of 2 Olds Cutlass Van PAIR NEW"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/42000_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 42000 Dorman Help 42000 14mm Spark Plug Adapters Set of 2 Olds Cutlass Van PAIR NEW"
+      "media_source": "cloudinary",
+      "alt_text": "Dorman Help 42000 Dorman Help 42000 14mm Spark Plug Adapters - SET OF 4 - NEW"
     }
   ],
   "specifications": {
@@ -861,5 +854,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.970884+00:00"
+  "updated_at": "2026-11-25T01:14:59.711479+00:00"
 }

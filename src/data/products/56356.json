@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-56356",
-  "ebay_item_id": null,
+  "ebay_item_id": "317041678267",
   "interchanges": [],
   "fitments": [
     {
@@ -38,38 +38,31 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/500-003.1-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569174/wnc_parts/Dorman_56356/56356_web_22342006b4.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 56356 Dorman Help 56356 HVAC Heater Hose Fitting - Fits 5/8\" Hose x 1/2\" NPT Threads"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/500-003.1-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569174/wnc_parts/Dorman_56356/56356_web_4091aa5060.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 56356 Dorman Help 56356 HVAC Heater Hose Fitting - Fits 5/8\" Hose x 1/2\" NPT Threads"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/500-003.1-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569174/wnc_parts/Dorman_56356/56356_web_81084e53e7.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 56356 Dorman Help 56356 HVAC Heater Hose Fitting - Fits 5/8\" Hose x 1/2\" NPT Threads"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/500-003.1-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569174/wnc_parts/Dorman_56356/56356_web_4e8bdb6719.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 56356 Dorman Help 56356 HVAC Heater Hose Fitting - Fits 5/8\" Hose x 1/2\" NPT Threads"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/56356_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 56356 Dorman Help 56356 HVAC Heater Hose Fitting - Fits 5/8\" Hose x 1/2\" NPT Threads"
     }
   ],
@@ -108,5 +101,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.993824+00:00"
+  "updated_at": "2026-11-25T01:14:59.744374+00:00"
 }

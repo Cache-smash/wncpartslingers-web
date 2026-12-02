@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "Help-76990",
-  "ebay_item_id": null,
+  "ebay_item_id": "318478924339",
   "interchanges": [],
   "fitments": [
     {
@@ -58,24 +58,17 @@
       "alt_text": "Dorman HELP! 76990 Dorman HELP 76990 Rear View Mirror Mounting Bracket Base GM Ford Honda"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76990-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569207/wnc_parts/Dorman_Help_76990/76990_web_ea8bcab4f8.jpg",
       "is_primary": false,
       "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman HELP! 76990 Dorman HELP 76990 Rear View Mirror Mounting Bracket Base GM Ford Honda"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76990-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569208/wnc_parts/Dorman_Help_76990/76990_web_53aeb0c283.jpg",
       "is_primary": false,
       "order": 5,
-      "media_source": "user_upload",
-      "alt_text": "Dorman HELP! 76990 Dorman HELP 76990 Rear View Mirror Mounting Bracket Base GM Ford Honda"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/76990_1.jpg",
-      "is_primary": false,
-      "order": 6,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman HELP! 76990 Dorman HELP 76990 Rear View Mirror Mounting Bracket Base GM Ford Honda"
     }
   ],
@@ -108,5 +101,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.056191+00:00"
+  "updated_at": "2026-11-25T01:14:59.785924+00:00"
 }

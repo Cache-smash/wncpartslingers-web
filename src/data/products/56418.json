@@ -12,11 +12,11 @@
   "store_category": "Other / General Parts",
   "department": "Other / General Parts",
   "condition_badge": "NOS (New Old Stock)",
-  "price": 8.5,
+  "price": 12.5,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-56418",
-  "ebay_item_id": null,
+  "ebay_item_id": "318552910941",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -55,5 +55,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.049197+00:00"
+  "updated_at": "2026-11-25T01:14:59.806656+00:00"
 }

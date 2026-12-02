@@ -2,7 +2,7 @@
   "brand": "Perfect Parts",
   "mpn": "CL-40B",
   "clean_mpn": "CL40B",
-  "title": "Perfect Parts Universal Chrome Pop-Out Cigarette Lighter Kit for Dash or Ashtray",
+  "title": "Perfect Parts Universal 6 or 12 Volt Cigarette Lighter Accessory Power Outlet",
   "slug": "perfect-parts-cl-40b",
   "upc": null,
   "epid": null,
@@ -12,11 +12,11 @@
   "store_category": "Other / General Parts",
   "department": "Other / General Parts",
   "condition_badge": "NOS (New Old Stock)",
-  "price": 10.0,
+  "price": 12.5,
   "quantity": 3,
   "is_in_stock": true,
-  "sku": "WNC-CL40B",
-  "ebay_item_id": null,
+  "sku": "WNC-CL-40B",
+  "ebay_item_id": "315576777945",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.125007+00:00"
+  "updated_at": "2026-11-25T01:14:59.891964+00:00"
 }

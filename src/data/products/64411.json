@@ -2,7 +2,7 @@
   "brand": "Rockhill",
   "mpn": "64411",
   "clean_mpn": "64411",
-  "title": "NEW Rockhill 14 Gauge Copper Primary Wire 15 ft Roll - YELLOW",
+  "title": "NEW 14 Gauge Copper Primary Wire 15 ft YELLOW",
   "slug": "rockhill-64411",
   "upc": null,
   "epid": null,
@@ -12,11 +12,11 @@
   "store_category": "Wire & Cables",
   "department": "Wire & Cables",
   "condition_badge": "NOS (New Old Stock)",
-  "price": 12.5,
+  "price": 7.5,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-64411",
-  "ebay_item_id": null,
+  "ebay_item_id": "316054217759",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.198591+00:00"
+  "updated_at": "2026-11-25T01:14:59.953988+00:00"
 }

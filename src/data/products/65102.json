@@ -16,43 +16,36 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-65102",
-  "ebay_item_id": null,
+  "ebay_item_id": "315446674643",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/65201-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569176/wnc_parts/Dorman_65102/65102_web_d80bd73d09.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 65102 Dorman Help 65102 Universal 5/8\" Inch Rubber Oil Drain Plug"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/65201-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569176/wnc_parts/Dorman_65102/65102_web_e4c3654863.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 65102 Dorman Help 65102 Universal 5/8\" Inch Rubber Oil Drain Plug"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/65201-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569176/wnc_parts/Dorman_65102/65102_web_ddd7416ce7.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 65102 Dorman Help 65102 Universal 5/8\" Inch Rubber Oil Drain Plug"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/65201-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569176/wnc_parts/Dorman_65102/65102_web_f605fd6675.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 65102 Dorman Help 65102 Universal 5/8\" Inch Rubber Oil Drain Plug"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/65102_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 65102 Dorman Help 65102 Universal 5/8\" Inch Rubber Oil Drain Plug"
     }
   ],
@@ -107,5 +100,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.951458+00:00"
+  "updated_at": "2026-11-25T01:14:59.684084+00:00"
 }

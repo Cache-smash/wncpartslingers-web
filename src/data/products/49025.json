@@ -16,29 +16,22 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "49025-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318674659093",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/49025-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569197/wnc_parts/Dorman_Help_49025/49025_web_24bf8777f6.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 49025 Dorman Help 49025 Small Steel Bristle Wire Brush"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/49025-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569197/wnc_parts/Dorman_Help_49025/49025_web_5c7c087f4c.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 49025 Dorman Help 49025 Small Steel Bristle Wire Brush"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/49025_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 49025 Dorman Help 49025 Small Steel Bristle Wire Brush"
     }
   ],
@@ -62,5 +55,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.192900+00:00"
+  "updated_at": "2026-11-25T01:14:59.944916+00:00"
 }

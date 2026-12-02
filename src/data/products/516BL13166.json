@@ -15,8 +15,8 @@
   "price": 25.0,
   "quantity": 3,
   "is_in_stock": true,
-  "sku": "WNC-516BL13166",
-  "ebay_item_id": null,
+  "sku": "WNC-516 BL, 1316-6",
+  "ebay_item_id": "317146088017",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.198038+00:00"
+  "updated_at": "2026-11-25T01:14:59.952970+00:00"
 }

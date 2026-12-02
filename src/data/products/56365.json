@@ -16,29 +16,22 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-56365",
-  "ebay_item_id": null,
+  "ebay_item_id": "316970536706",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/56365-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569174/wnc_parts/Dorman_56365/56365_web_1edb049f03.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 56365 Dorman Help 56365 HVAC Heater Hose Fitting for 5/8\" Hose x 3/8\" NPT x 2-\u00be\" Long"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/56365-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569175/wnc_parts/Dorman_56365/56365_web_ad6002bb9d.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 56365 Dorman Help 56365 HVAC Heater Hose Fitting for 5/8\" Hose x 3/8\" NPT x 2-\u00be\" Long"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/56365_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 56365 Dorman Help 56365 HVAC Heater Hose Fitting for 5/8\" Hose x 3/8\" NPT x 2-\u00be\" Long"
     }
   ],
@@ -63,5 +56,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.994822+00:00"
+  "updated_at": "2026-11-25T01:14:59.745399+00:00"
 }

@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "Help-76982",
-  "ebay_item_id": null,
+  "ebay_item_id": "318458841381",
   "interchanges": [],
   "fitments": [
     {
@@ -169,31 +169,24 @@
       "alt_text": "Dorman Help 76982 Dorman 76982 OER Window Crank Handle 1971-83 Toyota Corolla Corona Land Cruiser"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76982-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569181/wnc_parts/Dorman_76982/76982_web_0227c52aa6.jpg",
       "is_primary": false,
       "order": 5,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 76982 Dorman 76982 OER Window Crank Handle 1971-83 Toyota Corolla Corona Land Cruiser"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76982-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569181/wnc_parts/Dorman_76982/76982_web_e3a0857451.jpg",
       "is_primary": false,
       "order": 6,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 76982 Dorman 76982 OER Window Crank Handle 1971-83 Toyota Corolla Corona Land Cruiser"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76982-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569181/wnc_parts/Dorman_76982/76982_web_d7c3511385.jpg",
       "is_primary": false,
       "order": 7,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 76982 Dorman 76982 OER Window Crank Handle 1971-83 Toyota Corolla Corona Land Cruiser"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/76982_1.jpg",
-      "is_primary": false,
-      "order": 8,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 76982 Dorman 76982 OER Window Crank Handle 1971-83 Toyota Corolla Corona Land Cruiser"
     }
   ],
@@ -217,5 +210,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.177360+00:00"
+  "updated_at": "2026-11-25T01:14:59.934370+00:00"
 }

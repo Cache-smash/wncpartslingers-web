@@ -1,0 +1,44 @@
+{
+  "brand": "GM",
+  "mpn": "NOS-CALVAN-93010",
+  "clean_mpn": "NOSCALVAN93010",
+  "title": "NOS Cal-Van 930-10T-60 Torx Driver 1/2 Sq Drive GM W Body Buick Pontiac USA",
+  "slug": "gm-nos-calvan-93010",
+  "upc": null,
+  "epid": null,
+  "description_markdown": "Authentic GM part NOS-CALVAN-93010. New Old Stock factory hardware, precision inspected and ready to ship.",
+  "description_html": null,
+  "category_breadcrumb": "Other / General Parts",
+  "store_category": "Other / General Parts",
+  "department": "Other / General Parts",
+  "condition_badge": "NOS (New Old Stock)",
+  "price": 12.5,
+  "quantity": 3,
+  "is_in_stock": true,
+  "sku": "NOS-CALVAN-93010",
+  "ebay_item_id": "860069659071",
+  "interchanges": [],
+  "fitments": [],
+  "media": [
+    {
+      "url": "https://images.unsplash.com/photo-1763848843613-f8c2ca3a31a1?auto=format&fit=crop&w=900&q=85",
+      "is_primary": true,
+      "order": 0,
+      "media_source": "placeholder",
+      "alt_text": "GM NOS-CALVAN-93010"
+    }
+  ],
+  "specifications": {},
+  "shipping": {
+    "weight_major_lbs": 0,
+    "weight_minor_oz": 6,
+    "total_weight_oz": 6,
+    "package_type": "Package/Thick Envelope"
+  },
+  "is_published": true,
+  "data_sources": [
+    "inventory_reference_sheet",
+    "wnc_parts_master"
+  ],
+  "updated_at": "2026-11-25T01:14:59.864895+00:00"
+}

@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-42407",
-  "ebay_item_id": null,
+  "ebay_item_id": "318552941545",
   "interchanges": [],
   "fitments": [
     {
@@ -30,24 +30,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42407-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569193/wnc_parts/Dorman_Help_42407/42407_web_70857153ed.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42407 GM 5969466 Headlamp Retaining Ring 1979-00 Chevrolet GMC Truck Firebird Corvette"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42407-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569193/wnc_parts/Dorman_Help_42407/42407_web_bb8afdbdd5.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 42407 GM 5969466 Headlamp Retaining Ring 1979-00 Chevrolet GMC Truck Firebird Corvette"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/42407_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42407 GM 5969466 Headlamp Retaining Ring 1979-00 Chevrolet GMC Truck Firebird Corvette"
     }
   ],
@@ -72,5 +65,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.042075+00:00"
+  "updated_at": "2026-11-25T01:14:59.794910+00:00"
 }

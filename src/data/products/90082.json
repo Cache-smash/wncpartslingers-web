@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-90082",
-  "ebay_item_id": null,
+  "ebay_item_id": "316959063693",
   "interchanges": [],
   "fitments": [
     {
@@ -56,5 +56,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.919520+00:00"
+  "updated_at": "2026-11-25T01:14:59.650437+00:00"
 }

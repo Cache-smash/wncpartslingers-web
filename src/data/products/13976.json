@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-13976",
-  "ebay_item_id": null,
+  "ebay_item_id": "316833372163",
   "interchanges": [],
   "fitments": [
     {
@@ -198,38 +198,31 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/13976-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569159/wnc_parts/Dorman_13976/13976_web_16a4272384.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 13976 NOS OER Mopar Center Wheel Dust Cap for 1963-87 Dodge Chrysler Ford Toyota 13976"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/13976-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569159/wnc_parts/Dorman_13976/13976_web_dd2acbcd3b.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 13976 NOS OER Mopar Center Wheel Dust Cap for 1963-87 Dodge Chrysler Ford Toyota 13976"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/13976-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569159/wnc_parts/Dorman_13976/13976_web_3e5624593c.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 13976 NOS OER Mopar Center Wheel Dust Cap for 1963-87 Dodge Chrysler Ford Toyota 13976"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/13976-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569159/wnc_parts/Dorman_13976/13976_web_497cc9566e.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 13976 NOS OER Mopar Center Wheel Dust Cap for 1963-87 Dodge Chrysler Ford Toyota 13976"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/13976_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 13976 NOS OER Mopar Center Wheel Dust Cap for 1963-87 Dodge Chrysler Ford Toyota 13976"
     }
   ],
@@ -253,5 +246,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.162645+00:00"
+  "updated_at": "2026-11-25T01:14:59.924830+00:00"
 }

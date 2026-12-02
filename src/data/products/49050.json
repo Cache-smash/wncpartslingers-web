@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-49050",
-  "ebay_item_id": null,
+  "ebay_item_id": "317159443084",
   "interchanges": [],
   "fitments": [
     {
@@ -30,24 +30,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/49050-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569171/wnc_parts/Dorman_49050/49050_web_7d8d9df670.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 49050 Dorman Help 49050 Universal Door Panel Trim Clip Remover Tool w/ Forked \"V\" Head"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/49050-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569171/wnc_parts/Dorman_49050/49050_web_0786061cad.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 49050 Dorman Help 49050 Universal Door Panel Trim Clip Remover Tool w/ Forked \"V\" Head"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/49050_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 49050 Dorman Help 49050 Universal Door Panel Trim Clip Remover Tool w/ Forked \"V\" Head"
     }
   ],
@@ -77,5 +70,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.156983+00:00"
+  "updated_at": "2026-11-25T01:14:59.917244+00:00"
 }

@@ -16,22 +16,15 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-02603",
-  "ebay_item_id": null,
+  "ebay_item_id": "315276886614",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/02603-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569155/wnc_parts/Dorman_02603/02603_web_6a98cb8a8a.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help, Perfect Parts, TRW, Expand-Tite 02603 Quick Seal 1-1/2\" Rubber Expansion Plug Size Range 1-\u00bd\" to 1-\u215d\" (38mm - 41mm)"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/02603_1.jpg",
-      "is_primary": false,
-      "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help, Perfect Parts, TRW, Expand-Tite 02603 Quick Seal 1-1/2\" Rubber Expansion Plug Size Range 1-\u00bd\" to 1-\u215d\" (38mm - 41mm)"
     }
   ],
@@ -50,5 +43,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.055196+00:00"
+  "updated_at": "2026-11-25T01:14:59.807286+00:00"
 }

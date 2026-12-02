@@ -15,8 +15,8 @@
   "price": 14.5,
   "quantity": 3,
   "is_in_stock": true,
-  "sku": "WNC-CF427B",
-  "ebay_item_id": null,
+  "sku": "WNC-CF-427B",
+  "ebay_item_id": "316084943088",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.925439+00:00"
+  "updated_at": "2026-11-25T01:14:59.659414+00:00"
 }

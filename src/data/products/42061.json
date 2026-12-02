@@ -9,14 +9,14 @@
   "description_markdown": "table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid #ddd; padding: 8px; } th { background-color: #f2f2f2; text-align: left; } Product Description This PCV valve grommet is designed to match the fit and function of the original grommet on specified vehicles, and is engineered for durability and reliable performance. Direct replacement - this PCV valve grommet is designed to match the fit and function of the original grommet on specified vehicles Restores functionality - this grommet is made to fit and fully restore part functionality after the original grommet fails Durable construction - this part is made from quality materials to ensure reliable performance and long service life Trustworthy quality - backed by team of product experts in the United States and more than a century of automotive experience Detailed Applications Year Make Model Configuration Positions Application Notes 1993 Buick Century V6 204 3.3L PCV to Valve Cover; 1.509 In. O.D. 1993 Buick Commercial Chassis V8 350 5.7L PCV to Valve Cover; 1.509 In. O.D. 1993 Buick LeSabre V6 231 3.8L (3800cc) PCV to Valve Cover; 1.509 In. O.D. 1993 Buick Park Avenue V6 231 3.8L (3800cc) PCV to Valve Cover; 1.509 In. O.D. 1993 Buick Regal V6 231 3.8L (3800cc) PCV to Valve Cover; 1.509 In. O.D. 1993 Buick Riviera V6 231 3.8L (3800cc) PCV to Valve Cover; 1.509 In. O.D. 1993 Buick Roadmaster V8 350 5.7L PCV to Valve Cover; 1.509 In. O.D. 1993 Buick Skylark V6 204 3.3L PCV to Valve Cover; 1.509 In. O.D. 1993 Cadillac Commercial Chassis V8 350 5.7L PCV to Valve Cover; 1.509 In. O.D. 1993 Cadillac Fleetwood V8 350 5.7L PCV to Valve Cover; 1.509 In. O.D. 1993 Chevrolet Astro V6 262 4.3L PCV to Valve Cover; 1.509 In. O.D. 1993 Chevrolet B7 L6 403 6.6L PCV to Valve Cover; 1.509 In. O.D. 1993 Chevrolet Blazer V8 350 5.7L PCV to Valve Cover; 1.509 In. O.D. 1993 Chevrolet C1500 V6 262 4.3L PCV to Valve Cover; 1.509 In. O.D. 1993 Chevrolet C1500 V8 350 5.7L PCV to Valve Cover; 1.509 In. O.D. 1993 Chevro",
   "description_html": null,
   "category_breadcrumb": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Other Air & Fuel Delivery",
-  "store_category": "Other / General Parts",
-  "department": "Other / General Parts",
+  "store_category": "PCV & Rubber Grommets",
+  "department": "PCV & Rubber Grommets",
   "condition_badge": "NOS (New Old Stock)",
   "price": 8.5,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-42061",
-  "ebay_item_id": null,
+  "ebay_item_id": "317033747033",
   "interchanges": [],
   "fitments": [
     {
@@ -158,38 +158,31 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42061-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569167/wnc_parts/Dorman_42061/42061_web_dbd17af688.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 42061 Dorman 42061 PCV Valve Grommet for 1968-93 GM V8s & 3.8L 4.1L & 4.3L V6 Engs."
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42061-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569167/wnc_parts/Dorman_42061/42061_web_00eacbd02b.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 42061 Dorman 42061 PCV Valve Grommet for 1968-93 GM V8s & 3.8L 4.1L & 4.3L V6 Engs."
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42061-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569167/wnc_parts/Dorman_42061/42061_web_fbc3c720c4.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 42061 Dorman 42061 PCV Valve Grommet for 1968-93 GM V8s & 3.8L 4.1L & 4.3L V6 Engs."
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42061-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569167/wnc_parts/Dorman_42061/42061_web_b2b531fc4e.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 42061 Dorman 42061 PCV Valve Grommet for 1968-93 GM V8s & 3.8L 4.1L & 4.3L V6 Engs."
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/42061_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 42061 Dorman 42061 PCV Valve Grommet for 1968-93 GM V8s & 3.8L 4.1L & 4.3L V6 Engs."
     }
   ],
@@ -226,5 +219,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.071902+00:00"
+  "updated_at": "2026-11-25T01:14:59.902724+00:00"
 }

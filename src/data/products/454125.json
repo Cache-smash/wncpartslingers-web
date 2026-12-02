@@ -15,8 +15,8 @@
   "price": 10.0,
   "quantity": 3,
   "is_in_stock": true,
-  "sku": "WNC-454125",
-  "ebay_item_id": null,
+  "sku": "WNC-45412-5",
+  "ebay_item_id": "318025387219",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.932468+00:00"
+  "updated_at": "2026-11-25T01:14:59.667327+00:00"
 }

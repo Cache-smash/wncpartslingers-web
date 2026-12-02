@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-49301",
-  "ebay_item_id": null,
+  "ebay_item_id": "317064704302",
   "interchanges": [],
   "fitments": [
     {
@@ -422,24 +422,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/49301-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569172/wnc_parts/Dorman_49301/49301_web_c403049430.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 49301 Dorman Help 49301 Turn Signal Cam fits 1967-91 Chrysler Dodge and Ford F150 250"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/49301-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569172/wnc_parts/Dorman_49301/49301_web_c7ab3dc85f.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 49301 Dorman Help 49301 Turn Signal Cam fits 1967-91 Chrysler Dodge and Ford F150 250"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/49301_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 49301 Dorman Help 49301 Turn Signal Cam fits 1967-91 Chrysler Dodge and Ford F150 250"
     }
   ],
@@ -466,5 +459,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.158982+00:00"
+  "updated_at": "2026-11-25T01:14:59.924830+00:00"
 }

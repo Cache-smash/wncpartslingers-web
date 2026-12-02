@@ -16,36 +16,29 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "DORMAN_02373",
-  "ebay_item_id": null,
+  "ebay_item_id": "318889509980",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/02373-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569186/wnc_parts/Dorman_Help_02373/02373_web_4c6b977ebd.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 02373 Dorman 02373 Auto Transmission Shift Lever Control Rod Bushing GMC Chevrolet"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/02373-009.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569187/wnc_parts/Dorman_Help_02373/02373_web_d5b4ce9787.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 02373 Dorman 02373 Auto Transmission Shift Lever Control Rod Bushing GMC Chevrolet"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/02373-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569187/wnc_parts/Dorman_Help_02373/02373_web_dbf832c35c.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 02373 Dorman 02373 Auto Transmission Shift Lever Control Rod Bushing GMC Chevrolet"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/02373_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 02373 Dorman 02373 Auto Transmission Shift Lever Control Rod Bushing GMC Chevrolet"
     }
   ],
@@ -65,5 +58,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.059348+00:00"
+  "updated_at": "2026-11-25T01:14:59.807286+00:00"
 }

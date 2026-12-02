@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "Help-77009",
-  "ebay_item_id": null,
+  "ebay_item_id": "318623628362",
   "interchanges": [],
   "fitments": [
     {
@@ -147,31 +147,24 @@
       "alt_text": "Dorman/Help 77009 Dorman 77009 Exterior Door Handle for 1973-86 Ford F150-F350 Lincoln Mercury LH"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77009-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569182/wnc_parts/Dorman_77009/77009_web_fa1dfd0112.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 77009 Dorman 77009 Exterior Door Handle for 1973-86 Ford F150-F350 Lincoln Mercury LH"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77009-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569182/wnc_parts/Dorman_77009/77009_web_c5aeb24b43.jpg",
       "is_primary": false,
       "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 77009 Dorman 77009 Exterior Door Handle for 1973-86 Ford F150-F350 Lincoln Mercury LH"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77009-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569182/wnc_parts/Dorman_77009/77009_web_deeb7d9628.jpg",
       "is_primary": false,
       "order": 5,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 77009 Dorman 77009 Exterior Door Handle for 1973-86 Ford F150-F350 Lincoln Mercury LH"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/77009_1.jpg",
-      "is_primary": false,
-      "order": 6,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 77009 Dorman 77009 Exterior Door Handle for 1973-86 Ford F150-F350 Lincoln Mercury LH"
     }
   ],
@@ -210,5 +203,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.964328+00:00"
+  "updated_at": "2026-11-25T01:14:59.702165+00:00"
 }

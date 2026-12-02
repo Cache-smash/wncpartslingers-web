@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "DOR-76905",
-  "ebay_item_id": null,
+  "ebay_item_id": "318705938677",
   "interchanges": [],
   "fitments": [
     {
@@ -30,31 +30,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76905-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569203/wnc_parts/Dorman_Help_76905/76905_web_17420178e0.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76905 Dorman 76905 Window Handle Knob for 1971-1995 GM Chevrolet Buick Pontiac - BLACK"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76905-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569203/wnc_parts/Dorman_Help_76905/76905_web_a13bb72d99.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76905 Dorman 76905 Window Handle Knob for 1971-1995 GM Chevrolet Buick Pontiac - BLACK"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76905-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569203/wnc_parts/Dorman_Help_76905/76905_web_2c0f4cce71.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 76905 Dorman 76905 Window Handle Knob for 1971-1995 GM Chevrolet Buick Pontiac - BLACK"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/76905_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76905 Dorman 76905 Window Handle Knob for 1971-1995 GM Chevrolet Buick Pontiac - BLACK"
     }
   ],
@@ -80,5 +73,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.163662+00:00"
+  "updated_at": "2026-11-25T01:14:59.928551+00:00"
 }

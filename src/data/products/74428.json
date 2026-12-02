@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-74428",
-  "ebay_item_id": null,
+  "ebay_item_id": "317870611510",
   "interchanges": [],
   "fitments": [
     {
@@ -150,24 +150,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/74428-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569177/wnc_parts/Dorman_74428/74428_web_1b897cab84.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 74428 Emergency Parking Brake Release Handle For Camaro Nova Chevelle Impala Skylark"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/74428-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569177/wnc_parts/Dorman_74428/74428_web_edcd240753.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 74428 Emergency Parking Brake Release Handle For Camaro Nova Chevelle Impala Skylark"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/74428_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 74428 Emergency Parking Brake Release Handle For Camaro Nova Chevelle Impala Skylark"
     }
   ],
@@ -199,5 +192,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.053195+00:00"
+  "updated_at": "2026-11-25T01:14:59.807286+00:00"
 }

@@ -1,0 +1,44 @@
+{
+  "brand": "Dorman",
+  "mpn": "DORMAN-96015",
+  "clean_mpn": "DORMAN96015",
+  "title": "Dorman 96015 45mm x 18\" Aluminum Carburetor Preheater Duct Hose",
+  "slug": "dorman-dorman-96015",
+  "upc": null,
+  "epid": null,
+  "description_markdown": "Authentic Dorman part DORMAN-96015. New Old Stock factory hardware, precision inspected and ready to ship.",
+  "description_html": null,
+  "category_breadcrumb": "Carburetor Parts & Kits",
+  "store_category": "Carburetor Parts & Kits",
+  "department": "Carburetor Parts & Kits",
+  "condition_badge": "NOS (New Old Stock)",
+  "price": 14.35,
+  "quantity": 3,
+  "is_in_stock": true,
+  "sku": "DORMAN-96015",
+  "ebay_item_id": "318942980151",
+  "interchanges": [],
+  "fitments": [],
+  "media": [
+    {
+      "url": "https://images.unsplash.com/photo-1763848843613-f8c2ca3a31a1?auto=format&fit=crop&w=900&q=85",
+      "is_primary": true,
+      "order": 0,
+      "media_source": "placeholder",
+      "alt_text": "Dorman DORMAN-96015"
+    }
+  ],
+  "specifications": {},
+  "shipping": {
+    "weight_major_lbs": 0,
+    "weight_minor_oz": 6,
+    "total_weight_oz": 6,
+    "package_type": "Package/Thick Envelope"
+  },
+  "is_published": true,
+  "data_sources": [
+    "inventory_reference_sheet",
+    "wnc_parts_master"
+  ],
+  "updated_at": "2026-11-25T01:14:59.647713+00:00"
+}

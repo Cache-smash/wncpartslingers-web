@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "96020",
-  "ebay_item_id": null,
+  "ebay_item_id": "318713341825",
   "interchanges": [],
   "fitments": [
     {
@@ -782,45 +782,45 @@
   ],
   "media": [
     {
-      "url": "https://i.ebayimg.com/images/g/B40AAeSw1fdqM1kD/s-l1600.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569185/wnc_parts/Dorman_96020/96020_web_300445fe5b.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 96020 Dorman 96020 HVAC Control Duct Hose 1985-1996 Buick Chevy Dodge Pontiac"
     },
     {
-      "url": "https://i.ebayimg.com/images/g/AzEAAeSwplVqM1kD/s-l1600.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569185/wnc_parts/Dorman_96020/96020_web_47da1d7e18.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 96020 Dorman 96020 HVAC Control Duct Hose 1985-1996 Buick Chevy Dodge Pontiac"
     },
     {
-      "url": "https://d3ce29hfm30fmx.cloudfront.net/fit-in/144x144/filters:quality(85)/live/media/MM/MM_96020_Fro.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569185/wnc_parts/Dorman_96020/96020_web_ae6a9b55a9.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 96020 Dorman 96020 HVAC Control Duct Hose 1985-1996 Buick Chevy Dodge Pontiac"
     },
     {
-      "url": "https://d3ce29hfm30fmx.cloudfront.net/fit-in/144x144/filters:quality(85)/live/media/MM/MM_96020_Ang.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569185/wnc_parts/Dorman_96020/96020_web_923ece430f.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 96020 Dorman 96020 HVAC Control Duct Hose 1985-1996 Buick Chevy Dodge Pontiac"
     },
     {
-      "url": "https://d3ce29hfm30fmx.cloudfront.net/fit-in/1600x1600/filters:quality(85)/live/media/MM/MM_96020_Fro.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569185/wnc_parts/Dorman_96020/96020_web_62c144b1af.jpg",
       "is_primary": false,
       "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 96020 Dorman 96020 HVAC Control Duct Hose 1985-1996 Buick Chevy Dodge Pontiac"
     },
     {
-      "url": "https://www.koskowskiautoparts.com/cdn/shop/files/96020-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569185/wnc_parts/Dorman_96020/96020_web_7a33f905e2.jpg",
       "is_primary": false,
       "order": 5,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 96020 Dorman 96020 HVAC Control Duct Hose 1985-1996 Buick Chevy Dodge Pontiac"
     }
   ],
@@ -841,5 +841,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.026213+00:00"
+  "updated_at": "2026-11-25T01:14:59.777689+00:00"
 }

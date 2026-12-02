@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "77023-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318651387175",
   "interchanges": [],
   "fitments": [
     {
@@ -70,31 +70,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77023-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569184/wnc_parts/Dorman_77023/77023_web_dbe7aaa814.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 77023 Dorman 77023 Exterior Door Handle 1976-88 GM Front Drivers Side Chrome 20001545"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77023-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569184/wnc_parts/Dorman_77023/77023_web_d6506a6c10.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 77023 Dorman 77023 Exterior Door Handle 1976-88 GM Front Drivers Side Chrome 20001545"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77023-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569184/wnc_parts/Dorman_77023/77023_web_60ee2c09a3.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 77023 Dorman 77023 Exterior Door Handle 1976-88 GM Front Drivers Side Chrome 20001545"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/77023_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 77023 Dorman 77023 Exterior Door Handle 1976-88 GM Front Drivers Side Chrome 20001545"
     }
   ],
@@ -136,5 +129,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.965344+00:00"
+  "updated_at": "2026-11-25T01:14:59.703379+00:00"
 }

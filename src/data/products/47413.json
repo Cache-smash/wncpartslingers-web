@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "DOR-47413",
-  "ebay_item_id": null,
+  "ebay_item_id": "318698748503",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -35,24 +35,17 @@
       "alt_text": "Dorman 47413 Dorman 47413 Vacuum Tubing Connector 3/16\" Elbow Fitting OE Replacement"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/47413-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569171/wnc_parts/Dorman_47413/47413_web_3b6b30f1f0.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 47413 Dorman 47413 Vacuum Tubing Connector 3/16\" Elbow Fitting OE Replacement"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/47413-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569171/wnc_parts/Dorman_47413/47413_web_da4c48274a.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman 47413 Dorman 47413 Vacuum Tubing Connector 3/16\" Elbow Fitting OE Replacement"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/47413_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 47413 Dorman 47413 Vacuum Tubing Connector 3/16\" Elbow Fitting OE Replacement"
     }
   ],
@@ -87,5 +80,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.967885+00:00"
+  "updated_at": "2026-11-25T01:14:59.706483+00:00"
 }

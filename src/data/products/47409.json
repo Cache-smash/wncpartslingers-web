@@ -16,16 +16,30 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "DOR-47409",
-  "ebay_item_id": null,
+  "ebay_item_id": "318698748500",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://images.unsplash.com/photo-1763848843613-f8c2ca3a31a1?auto=format&fit=crop&w=900&q=85",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569090/wnc_parts/Dorman_47409/47409_01.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "placeholder",
-      "alt_text": "Dorman 47409"
+      "media_source": "cloudinary",
+      "alt_text": "Dorman 47409 Dorman 47409 1/8 X 1/8 In. Soft Vacuum Tubing 90 Degree Elbow Fitting"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569090/wnc_parts/Dorman_47409/47409_02.jpg",
+      "is_primary": false,
+      "order": 1,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman 47409 Dorman 47409 1/8 X 1/8 In. Soft Vacuum Tubing 90 Degree Elbow Fitting"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569090/wnc_parts/Dorman_47409/47409_03.jpg",
+      "is_primary": false,
+      "order": 2,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman 47409 Dorman 47409 1/8 X 1/8 In. Soft Vacuum Tubing 90 Degree Elbow Fitting"
     }
   ],
   "specifications": {
@@ -59,5 +73,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.967885+00:00"
+  "updated_at": "2026-11-25T01:14:59.706483+00:00"
 }

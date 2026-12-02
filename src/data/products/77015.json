@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "77015",
-  "ebay_item_id": null,
+  "ebay_item_id": "318712186178",
   "interchanges": [],
   "fitments": [
     {
@@ -99,31 +99,24 @@
       "alt_text": "Dorman 77015 Dorman 77015 Chrome Exterior Door Handle for GM Buick Chevy GMC Olds Pontiac"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77015-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569182/wnc_parts/Dorman_77015/77015_web_b85eb41b56.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 77015 Dorman 77015 Chrome Exterior Door Handle for GM Buick Chevy GMC Olds Pontiac"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77015-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569182/wnc_parts/Dorman_77015/77015_web_491024fe85.jpg",
       "is_primary": false,
       "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 77015 Dorman 77015 Chrome Exterior Door Handle for GM Buick Chevy GMC Olds Pontiac"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77015-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569183/wnc_parts/Dorman_77015/77015_web_6948113e4a.jpg",
       "is_primary": false,
       "order": 5,
-      "media_source": "user_upload",
-      "alt_text": "Dorman 77015 Dorman 77015 Chrome Exterior Door Handle for GM Buick Chevy GMC Olds Pontiac"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/77015_1.jpg",
-      "is_primary": false,
-      "order": 6,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 77015 Dorman 77015 Chrome Exterior Door Handle for GM Buick Chevy GMC Olds Pontiac"
     }
   ],
@@ -148,5 +141,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.961586+00:00"
+  "updated_at": "2026-11-25T01:14:59.692438+00:00"
 }

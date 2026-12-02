@@ -9,14 +9,14 @@
   "description_markdown": "table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid #ddd; padding: 8px; } th { background-color: #f2f2f2; text-align: left; } Product Description This PCV valve elbow is designed to match the fit and function of the original elbow on specified vehicles, and is engineered for durability and reliable performance. Direct replacement - this PCV valve elbow is designed to match the fit and function of the original elbow on specified vehicles Restores functionality - reliable replacement for an original elbow that is leaking or has failed due to heat and fatigue Durable construction - this part is made from quality materials to ensure reliable performance and long service life Trustworthy quality - backed by team of product experts in the United States and more than a century of automotive experience Detailed Applications Year Make Model Configuration Positions Application Notes 1990 Cadillac Brougham Connects to PCV Filter 1990 Cadillac Fleetwood Connects to PCV Filter 1990 Chevrolet Caprice V8 305 5.0L Connects to PCV Filter 1990 Chevrolet Caprice V8 307 5.0L Connects to PCV Filter 1990 Oldsmobile Custom Cruiser Connects to PCV Filter 1989 Cadillac Brougham Connects to PCV Filter 1989 Chevrolet Caprice V8 305 5.0L Connects to PCV Filter 1989 Chevrolet Caprice V8 307 5.0L Connects to PCV Filter 1989 Oldsmobile Custom Cruiser Connects to PCV Filter 1989 Pontiac Firebird V6 231 3.8L (3800cc) Connects to PCV Filter 1989 Pontiac Safari Connects to PCV Filter 1988 Buick Electra Connects to PCV Filter 1988 Buick LeSabre V6 231 3.8L (3800cc) Connects to PCV Filter 1988 Buick Reatta Connects to PCV Filter 1988 Buick Riviera Connects to PCV Filter 1988 Cadillac Brougham Connects to PCV Filter 1988 Chevrolet Caprice V8 305 5.0L Connects to PCV Filter 1988 Chevrolet Caprice V8 307 5.0L Connects to PCV Filter 1988 Oldsmobile 98 Connects to PCV Filter 1988 Oldsmobile Custom Cruiser Connects to PCV Filter 1988 Oldsmobile Cutlass Calais V6 181 3.0L Connects to ",
   "description_html": null,
   "category_breadcrumb": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Other Air & Fuel Delivery",
-  "store_category": "Other / General Parts",
-  "department": "Other / General Parts",
+  "store_category": "PCV & Rubber Grommets",
+  "department": "PCV & Rubber Grommets",
   "condition_badge": "NOS (New Old Stock)",
   "price": 10.0,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "HELP-47034",
-  "ebay_item_id": null,
+  "ebay_item_id": "318668167638",
   "interchanges": [],
   "fitments": [
     {
@@ -1326,38 +1326,31 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/47034-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569170/wnc_parts/Dorman_47034/47034_web_355ca7eb11.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 47034 Dorman Help 47034 OER PCV Valve Elbow GM 25526950"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/47034-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569170/wnc_parts/Dorman_47034/47034_web_33f425502b.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 47034 Dorman Help 47034 OER PCV Valve Elbow GM 25526950"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/47034-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569170/wnc_parts/Dorman_47034/47034_web_d0cbed9a17.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 47034 Dorman Help 47034 OER PCV Valve Elbow GM 25526950"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/47034-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569170/wnc_parts/Dorman_47034/47034_web_ee71c3385b.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 47034 Dorman Help 47034 OER PCV Valve Elbow GM 25526950"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/47034_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 47034 Dorman Help 47034 OER PCV Valve Elbow GM 25526950"
     }
   ],
@@ -1394,5 +1387,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.090840+00:00"
+  "updated_at": "2026-11-25T01:14:59.911192+00:00"
 }

@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "DOR-31000",
-  "ebay_item_id": null,
+  "ebay_item_id": "318861375913",
   "interchanges": [],
   "fitments": [
     {
@@ -115,38 +115,31 @@
       "alt_text": "Dorman 31000 Dorman 31000 Steering Coupling Assembly for 1977-2014 Subaru Impreza Mazda Ford"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/31000-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569161/wnc_parts/Dorman_31000/31000_web_c5894357b7.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 31000 Dorman 31000 Steering Coupling Assembly for 1977-2014 Subaru Impreza Mazda Ford"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/31000-009.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569161/wnc_parts/Dorman_31000/31000_web_70e1fcc266.jpg",
       "is_primary": false,
       "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 31000 Dorman 31000 Steering Coupling Assembly for 1977-2014 Subaru Impreza Mazda Ford"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/31000-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569161/wnc_parts/Dorman_31000/31000_web_53529ea777.jpg",
       "is_primary": false,
       "order": 5,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 31000 Dorman 31000 Steering Coupling Assembly for 1977-2014 Subaru Impreza Mazda Ford"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/31000-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569162/wnc_parts/Dorman_31000/31000_web_8988cc6457.jpg",
       "is_primary": false,
       "order": 6,
-      "media_source": "user_upload",
-      "alt_text": "Dorman 31000 Dorman 31000 Steering Coupling Assembly for 1977-2014 Subaru Impreza Mazda Ford"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/31000_1.jpg",
-      "is_primary": false,
-      "order": 7,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 31000 Dorman 31000 Steering Coupling Assembly for 1977-2014 Subaru Impreza Mazda Ford"
     }
   ],
@@ -247,5 +240,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.016187+00:00"
+  "updated_at": "2026-11-25T01:14:59.767300+00:00"
 }

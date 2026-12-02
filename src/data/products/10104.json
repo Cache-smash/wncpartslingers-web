@@ -12,11 +12,11 @@
   "store_category": "Wire & Cables",
   "department": "Wire & Cables",
   "condition_badge": "NOS (New Old Stock)",
-  "price": 10.0,
+  "price": 12.0,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-10104",
-  "ebay_item_id": null,
+  "ebay_item_id": "318229093759",
   "interchanges": [],
   "fitments": [
     {
@@ -49,5 +49,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.190902+00:00"
+  "updated_at": "2026-11-25T01:14:59.944916+00:00"
 }

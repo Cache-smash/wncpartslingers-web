@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "DOR-47427",
-  "ebay_item_id": null,
+  "ebay_item_id": "318698748495",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -28,24 +28,17 @@
       "alt_text": "Dorman 47427 Dorman 47427 3/16 In. Soft Black Vacuum Tubing Connector Fitting"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/47427-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569171/wnc_parts/Dorman_47427/47427_web_a47d344a3a.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 47427 Dorman 47427 3/16 In. Soft Black Vacuum Tubing Connector Fitting"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/47427-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569171/wnc_parts/Dorman_47427/47427_web_fa4c16fbba.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman 47427 Dorman 47427 3/16 In. Soft Black Vacuum Tubing Connector Fitting"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/47427_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 47427 Dorman 47427 3/16 In. Soft Black Vacuum Tubing Connector Fitting"
     }
   ],
@@ -80,5 +73,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.968935+00:00"
+  "updated_at": "2026-11-25T01:14:59.706483+00:00"
 }

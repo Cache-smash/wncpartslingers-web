@@ -2,7 +2,7 @@
   "brand": "Grote",
   "mpn": "28033",
   "clean_mpn": "28033",
-  "title": "Grote 28033 Stainless Steel 5\" Round Clamp-On Spot Mirror w/ Arm Assembly",
+  "title": "Grote 28033 Stainless Steel 5\" Round Clamp-On Stack & Spot Convex Mirror",
   "slug": "grote-28033",
   "upc": null,
   "epid": null,
@@ -12,11 +12,11 @@
   "store_category": "Other / General Parts",
   "department": "Other / General Parts",
   "condition_badge": "NOS (New Old Stock)",
-  "price": 19.75,
+  "price": 21.5,
   "quantity": 3,
   "is_in_stock": true,
-  "sku": "WNC-28033",
-  "ebay_item_id": null,
+  "sku": "Grote-28033",
+  "ebay_item_id": "318028645744",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.103117+00:00"
+  "updated_at": "2026-11-25T01:14:59.867404+00:00"
 }

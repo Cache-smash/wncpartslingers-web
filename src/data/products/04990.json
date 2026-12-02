@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "04990-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318661217722",
   "interchanges": [],
   "fitments": [
     {
@@ -30,11 +30,18 @@
   ],
   "media": [
     {
-      "url": "https://images.unsplash.com/photo-1763848843613-f8c2ca3a31a1?auto=format&fit=crop&w=900&q=85",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569070/wnc_parts/Dorman_Help_04990/04990_01.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "placeholder",
-      "alt_text": "Dorman/Help 04990"
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 04990 Dorman Help Spindle Lock Nut Kit 04990 3/4-16 Thread Front Rear"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569070/wnc_parts/Dorman_Help_04990/04990_02.jpg",
+      "is_primary": false,
+      "order": 1,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 04990 Dorman Help Spindle Lock Nut Kit 04990 3/4-16 Thread Front Rear"
     }
   ],
   "specifications": {
@@ -75,5 +82,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.062339+00:00"
+  "updated_at": "2026-11-25T01:14:59.819440+00:00"
 }

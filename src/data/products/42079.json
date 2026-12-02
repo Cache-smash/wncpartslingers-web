@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "DORMAN_42079",
-  "ebay_item_id": null,
+  "ebay_item_id": "318889563939",
   "interchanges": [],
   "fitments": [
     {
@@ -2536,5 +2536,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.019199+00:00"
+  "updated_at": "2026-11-25T01:14:59.770652+00:00"
 }

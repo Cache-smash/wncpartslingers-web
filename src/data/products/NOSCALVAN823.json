@@ -1,0 +1,44 @@
+{
+  "brand": "Other / Unbranded",
+  "mpn": "NOS-CALVAN-823",
+  "clean_mpn": "NOSCALVAN823",
+  "title": "NOS Cal-Van 823 Spark Plug Gauge & Gapper .020-.1000 (0.50-2.53mm) USA",
+  "slug": "other-unbranded-nos-calvan-823",
+  "upc": null,
+  "epid": null,
+  "description_markdown": "Authentic Other / Unbranded part NOS-CALVAN-823. New Old Stock factory hardware, precision inspected and ready to ship.",
+  "description_html": null,
+  "category_breadcrumb": "Other / General Parts",
+  "store_category": "Other / General Parts",
+  "department": "Other / General Parts",
+  "condition_badge": "NOS (New Old Stock)",
+  "price": 9.99,
+  "quantity": 3,
+  "is_in_stock": true,
+  "sku": "NOS-CALVAN-823",
+  "ebay_item_id": "860064902648",
+  "interchanges": [],
+  "fitments": [],
+  "media": [
+    {
+      "url": "https://images.unsplash.com/photo-1763848843613-f8c2ca3a31a1?auto=format&fit=crop&w=900&q=85",
+      "is_primary": true,
+      "order": 0,
+      "media_source": "placeholder",
+      "alt_text": "Other / Unbranded NOS-CALVAN-823"
+    }
+  ],
+  "specifications": {},
+  "shipping": {
+    "weight_major_lbs": 0,
+    "weight_minor_oz": 6,
+    "total_weight_oz": 6,
+    "package_type": "Package/Thick Envelope"
+  },
+  "is_published": true,
+  "data_sources": [
+    "inventory_reference_sheet",
+    "wnc_parts_master"
+  ],
+  "updated_at": "2026-11-25T01:14:59.891410+00:00"
+}

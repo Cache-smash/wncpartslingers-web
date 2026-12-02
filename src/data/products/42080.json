@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "DORMAN_42080",
-  "ebay_item_id": null,
+  "ebay_item_id": "318889563942",
   "interchanges": [],
   "fitments": [
     {
@@ -86,38 +86,31 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42080-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569169/wnc_parts/Dorman_42080/42080_web_b036f963a7.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 42080 Dorman 42080 Brake Master Cylinder Reservoir Cap Gasket"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42080-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569169/wnc_parts/Dorman_42080/42080_web_f6c56bf0ba.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 42080 Dorman 42080 Brake Master Cylinder Reservoir Cap Gasket"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42080-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569169/wnc_parts/Dorman_42080/42080_web_d3e724ea8f.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 42080 Dorman 42080 Brake Master Cylinder Reservoir Cap Gasket"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42080-004.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569169/wnc_parts/Dorman_42080/42080_web_b0a1889e04.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman 42080 Dorman 42080 Brake Master Cylinder Reservoir Cap Gasket"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/42080_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 42080 Dorman 42080 Brake Master Cylinder Reservoir Cap Gasket"
     }
   ],
@@ -146,5 +139,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.020193+00:00"
+  "updated_at": "2026-11-25T01:14:59.770652+00:00"
 }

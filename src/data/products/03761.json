@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "03761-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318754290950",
   "interchanges": [],
   "fitments": [
     {
@@ -30,24 +30,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03761-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569188/wnc_parts/Dorman_Help_03761/03761_web_6f5867035d.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 03761 Dorman Suspension Leaf Spring Center Bolt 03761 Direct Replacement"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03761-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569188/wnc_parts/Dorman_Help_03761/03761_web_834797a42b.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 03761 Dorman Suspension Leaf Spring Center Bolt 03761 Direct Replacement"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/03761_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 03761 Dorman Suspension Leaf Spring Center Bolt 03761 Direct Replacement"
     }
   ],
@@ -68,5 +61,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.060345+00:00"
+  "updated_at": "2026-11-25T01:14:59.819440+00:00"
 }

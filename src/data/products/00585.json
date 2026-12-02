@@ -16,16 +16,37 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "Help-00585",
-  "ebay_item_id": null,
+  "ebay_item_id": "318495938852",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://images.unsplash.com/photo-1763848843613-f8c2ca3a31a1?auto=format&fit=crop&w=900&q=85",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569065/wnc_parts/Dorman_Help_00585/00585_01.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "placeholder",
-      "alt_text": "Dorman Help 00585"
+      "media_source": "cloudinary",
+      "alt_text": "Dorman Help 00585 Dorman Help 00585 Universal Battery Hold Down Kit for Groups 22F, 24, 27 & 60"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569064/wnc_parts/Dorman_Help_00585/00585_02.jpg",
+      "is_primary": false,
+      "order": 1,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman Help 00585 Dorman Help 00585 Universal Battery Hold Down Kit for Groups 22F, 24, 27 & 60"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569065/wnc_parts/Dorman_Help_00585/00585_03.jpg",
+      "is_primary": false,
+      "order": 2,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman Help 00585 Dorman Help 00585 Universal Battery Hold Down Kit for Groups 22F, 24, 27 & 60"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569065/wnc_parts/Dorman_Help_00585/00585_04.jpg",
+      "is_primary": false,
+      "order": 3,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman Help 00585 Dorman Help 00585 Universal Battery Hold Down Kit for Groups 22F, 24, 27 & 60"
     }
   ],
   "specifications": {
@@ -53,5 +74,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.032399+00:00"
+  "updated_at": "2026-11-25T01:14:59.785924+00:00"
 }

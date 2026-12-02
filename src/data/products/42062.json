@@ -9,14 +9,14 @@
   "description_markdown": "table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid #ddd; padding: 8px; } th { background-color: #f2f2f2; text-align: left; } Product Description This PCV valve grommet is designed to match the fit and function of the original grommet on specified vehicles, and is engineered for durability and reliable performance. Direct replacement - this PCV valve grommet is designed to match the fit and function of the original grommet on specified vehicles Restores functionality - this grommet is made to fit and fully restore part functionality after the original grommet fails Durable construction - this part is made from quality materials to ensure reliable performance and long service life Trustworthy quality - backed by team of product experts in the United States and more than a century of automotive experience Detailed Applications Year Make Model Configuration Positions Application Notes 1996 Chevrolet G30 V8 350 5.7L; GAS PCV Valve; Angled; 23/32 In. I.D. x 1.1875 In. O.D. 1996 GMC G3500 V8 350 5.7L; GAS PCV Valve; Angled; 23/32 In. I.D. x 1.1875 In. O.D. 1995 Chevrolet Astro PCV Valve; Angled; 23/32 In. I.D. x 1.1875 In. O.D. 1995 Chevrolet Blazer PCV Valve; Angled; 23/32 In. I.D. x 1.1875 In. O.D. 1995 Chevrolet C1500 V6 262 4.3L PCV Valve; Angled; 23/32 In. I.D. x 1.1875 In. O.D. 1995 Chevrolet C1500 V8 305 5.0L PCV Valve; Angled; 23/32 In. I.D. x 1.1875 In. O.D. 1995 Chevrolet C1500 V8 350 5.7L PCV Valve; Angled; 23/32 In. I.D. x 1.1875 In. O.D. 1995 Chevrolet C1500 Suburban V8 350 5.7L PCV Valve; Angled; 23/32 In. I.D. x 1.1875 In. O.D. 1995 Chevrolet C2500 V6 262 4.3L PCV Valve; Angled; 23/32 In. I.D. x 1.1875 In. O.D. 1995 Chevrolet C2500 V8 305 5.0L PCV Valve; Angled; 23/32 In. I.D. x 1.1875 In. O.D. 1995 Chevrolet C2500 V8 350 5.7L PCV Valve; Angled; 23/32 In. I.D. x 1.1875 In. O.D. 1995 Chevrolet C2500 Suburban V8 350 5.7L PCV Valve; Angled; 23/32 In. I.D. x 1.1875 In. O.D. 1995 Chevrolet C3500 V8 350 5.7L PCV Valve; Angled; 23/32 In. I",
   "description_html": null,
   "category_breadcrumb": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Other Air & Fuel Delivery",
-  "store_category": "Other / General Parts",
-  "department": "Other / General Parts",
+  "store_category": "PCV & Rubber Grommets",
+  "department": "PCV & Rubber Grommets",
   "condition_badge": "NOS (New Old Stock)",
   "price": 10.0,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-42062",
-  "ebay_item_id": null,
+  "ebay_item_id": "318221219208",
   "interchanges": [],
   "fitments": [
     {
@@ -398,31 +398,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42062-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569167/wnc_parts/Dorman_42062/42062_web_d138229200.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 42062 PCV Valve Rubber Grommet for 1960-1996 CHEVY CADILLAC BUICK PONTIAC GM 3989350"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42062-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569168/wnc_parts/Dorman_42062/42062_web_476bd1523d.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 42062 PCV Valve Rubber Grommet for 1960-1996 CHEVY CADILLAC BUICK PONTIAC GM 3989350"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42062-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569168/wnc_parts/Dorman_42062/42062_web_74961f17cd.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 42062 PCV Valve Rubber Grommet for 1960-1996 CHEVY CADILLAC BUICK PONTIAC GM 3989350"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/42062_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 42062 PCV Valve Rubber Grommet for 1960-1996 CHEVY CADILLAC BUICK PONTIAC GM 3989350"
     }
   ],
@@ -459,5 +452,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.072902+00:00"
+  "updated_at": "2026-11-25T01:14:59.902724+00:00"
 }

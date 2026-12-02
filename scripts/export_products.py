@@ -34,13 +34,13 @@ def main():
             
     print(f"Loaded {len(csv_items)} inventory items from CSV.")
     
-    # 2. Connect to PostgreSQL
+    # 2. Connect to PostgreSQL (Doppler env injection with local dev fallbacks)
     conn = psycopg2.connect(
-        dbname="wnc_parts_master",
-        user="postgres",
-        password="postgres",
-        host="localhost",
-        port=5432
+        dbname=os.getenv("POSTGRES_DB", "wnc_parts_master"),
+        user=os.getenv("POSTGRES_USER", "postgres"),
+        password=os.getenv("POSTGRES_PASS", "postgres"),
+        host=os.getenv("POSTGRES_HOST", "localhost"),
+        port=int(os.getenv("POSTGRES_PORT", "5432")),
     )
     cur = conn.cursor()
     
@@ -151,13 +151,25 @@ def main():
                 category_breadcrumb = pg[4]
             if pg[5] and price <= 0:  # price
                 price = float(pg[5])
-            if pg[6]:  # pic_urls
-                for idx, url in enumerate(pg[6]):
+            if pg[6]:  # pic_urls — prioritize Cloudinary owner photos first, deduplicate cleanly
+                seen_urls = set()
+                ordered_urls = []
+                for u in pg[6]:
+                    u_clean = str(u or "").strip()
+                    if u_clean and u_clean not in seen_urls:
+                        seen_urls.add(u_clean)
+                        ordered_urls.append(u_clean)
+                ordered_urls.sort(
+                    key=lambda u: (
+                        0 if ("res.cloudinary.com" in u and "/wnc_parts/" in u) else (1 if "res.cloudinary.com" in u else 2)
+                    )
+                )
+                for idx, url in enumerate(ordered_urls):
                     media.append({
                         "url": url,
                         "is_primary": idx == 0,
                         "order": idx,
-                        "media_source": "cloudinary" if "cloudinary" in url else "user_upload",
+                        "media_source": "cloudinary" if "res.cloudinary.com" in url else "external",
                         "alt_text": f"{brand} {mpn} {title}"
                     })
             if pg[7] and isinstance(pg[7], dict):

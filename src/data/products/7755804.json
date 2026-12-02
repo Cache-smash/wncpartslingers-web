@@ -15,8 +15,8 @@
   "price": 21.5,
   "quantity": 3,
   "is_in_stock": true,
-  "sku": "WNC-7755804",
-  "ebay_item_id": null,
+  "sku": "WNC-77-55804",
+  "ebay_item_id": "317319625680",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.929947+00:00"
+  "updated_at": "2026-11-25T01:14:59.659414+00:00"
 }

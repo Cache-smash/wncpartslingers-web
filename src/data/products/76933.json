@@ -16,29 +16,22 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-76933",
-  "ebay_item_id": null,
+  "ebay_item_id": "316574064154",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76933-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569205/wnc_parts/Dorman_Help_76933/76933_web_e03b30931c.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 76933 Dorman Help 76933 Universal Round Gear Shift Knob Kit - Transmission Shift Knob"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76933-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569205/wnc_parts/Dorman_Help_76933/76933_web_771138a5bc.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 76933 Dorman Help 76933 Universal Round Gear Shift Knob Kit - Transmission Shift Knob"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/76933_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 76933 Dorman Help 76933 Universal Round Gear Shift Knob Kit - Transmission Shift Knob"
     }
   ],
@@ -79,5 +72,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.053195+00:00"
+  "updated_at": "2026-11-25T01:14:59.807286+00:00"
 }

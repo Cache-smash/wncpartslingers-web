@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "Help_76912",
-  "ebay_item_id": null,
+  "ebay_item_id": "318291723969",
   "interchanges": [],
   "fitments": [
     {
@@ -558,31 +558,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76912-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569178/wnc_parts/Dorman_76912/76912_web_9829680097.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76912 Dorman Help 76912 Window Crank Handle Fits 1952-84 General Motors GM Black Knob"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76912-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569178/wnc_parts/Dorman_76912/76912_web_a857adf7ba.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76912 Dorman Help 76912 Window Crank Handle Fits 1952-84 General Motors GM Black Knob"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76912-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569178/wnc_parts/Dorman_76912/76912_web_0b91bba3b8.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 76912 Dorman Help 76912 Window Crank Handle Fits 1952-84 General Motors GM Black Knob"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/76912_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76912 Dorman Help 76912 Window Crank Handle Fits 1952-84 General Motors GM Black Knob"
     }
   ],
@@ -610,5 +603,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.165659+00:00"
+  "updated_at": "2026-11-25T01:14:59.928551+00:00"
 }

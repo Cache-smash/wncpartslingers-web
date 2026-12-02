@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "Help-55143",
-  "ebay_item_id": null,
+  "ebay_item_id": "318473860812",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -35,24 +35,17 @@
       "alt_text": "Dorman Help 55143 Dorman Help 55143 OER 10 Piece Carburetor Inlet Gasket Washer Assortment"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/55143-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569198/wnc_parts/Dorman_Help_55143/55143_web_2b5430f23e.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 55143 Dorman Help 55143 OER 10 Piece Carburetor Inlet Gasket Washer Assortment"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/55143-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569198/wnc_parts/Dorman_Help_55143/55143_web_0eb29d15c8.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 55143 Dorman Help 55143 OER 10 Piece Carburetor Inlet Gasket Washer Assortment"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/55143_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 55143 Dorman Help 55143 OER 10 Piece Carburetor Inlet Gasket Washer Assortment"
     }
   ],
@@ -89,5 +82,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.918347+00:00"
+  "updated_at": "2026-11-25T01:14:59.650437+00:00"
 }

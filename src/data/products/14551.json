@@ -1,22 +1,22 @@
 {
-  "brand": "AutoExtra/Dorman/Help",
+  "brand": "Dorman",
   "mpn": "14551",
   "clean_mpn": "14551",
-  "title": "Dorman 14551 Clutch Fork for 2003-21 Honda Odyssey Acura New Old Stock",
-  "slug": "autoextradormanhelp-14551",
+  "title": "Dorman 14551 Clutch Fork  1975-79 Ford Econoline Van(s) E100 E150 E250 E350",
+  "slug": "dorman-14551",
   "upc": null,
   "epid": null,
-  "description_markdown": "Authentic AutoExtra/Dorman/Help part 14551. New Old Stock factory hardware, precision inspected and ready to ship.",
+  "description_markdown": "Authentic Dorman part 14551. New Old Stock factory hardware, precision inspected and ready to ship.",
   "description_html": null,
   "category_breadcrumb": "Other / General Parts",
   "store_category": "Other / General Parts",
   "department": "Other / General Parts",
   "condition_badge": "NOS (New Old Stock)",
-  "price": 14.93,
+  "price": 30.0,
   "quantity": 3,
   "is_in_stock": true,
-  "sku": "DOR-14551",
-  "ebay_item_id": null,
+  "sku": "WNC-14551",
+  "ebay_item_id": "318907545168",
   "interchanges": [],
   "fitments": [
     {
@@ -74,21 +74,21 @@
       "is_primary": true,
       "order": 0,
       "media_source": "cloudinary",
-      "alt_text": "AutoExtra/Dorman/Help 14551 Dorman 14551 Clutch Fork for 2003-21 Honda Odyssey Acura New Old Stock"
+      "alt_text": "Dorman 14551 Dorman 14551 Clutch Fork  1975-79 Ford Econoline Van(s) E100 E150 E250 E350"
     },
     {
       "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1790294159/wnc_parts/Dorman_Help_14551/14551_2.jpg",
       "is_primary": false,
       "order": 1,
       "media_source": "cloudinary",
-      "alt_text": "AutoExtra/Dorman/Help 14551 Dorman 14551 Clutch Fork for 2003-21 Honda Odyssey Acura New Old Stock"
+      "alt_text": "Dorman 14551 Dorman 14551 Clutch Fork  1975-79 Ford Econoline Van(s) E100 E150 E250 E350"
     },
     {
       "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1790294160/wnc_parts/Dorman_Help_14551/14551_3.jpg",
       "is_primary": false,
       "order": 2,
       "media_source": "cloudinary",
-      "alt_text": "AutoExtra/Dorman/Help 14551 Dorman 14551 Clutch Fork for 2003-21 Honda Odyssey Acura New Old Stock"
+      "alt_text": "Dorman 14551 Dorman 14551 Clutch Fork  1975-79 Ford Econoline Van(s) E100 E150 E250 E350"
     }
   ],
   "specifications": {
@@ -121,5 +121,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.001966+00:00"
+  "updated_at": "2026-11-25T01:14:59.765264+00:00"
 }

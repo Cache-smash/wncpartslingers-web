@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "Help-77011",
-  "ebay_item_id": null,
+  "ebay_item_id": "318623673312",
   "interchanges": [],
   "fitments": [
     {
@@ -151,5 +151,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.964328+00:00"
+  "updated_at": "2026-11-25T01:14:59.703379+00:00"
 }

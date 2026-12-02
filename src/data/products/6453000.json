@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "Dietz-53000",
-  "ebay_item_id": null,
+  "ebay_item_id": "318656890093",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -75,5 +75,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.009019+00:00"
+  "updated_at": "2026-11-25T01:14:59.757704+00:00"
 }

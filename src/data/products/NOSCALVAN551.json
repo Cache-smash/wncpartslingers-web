@@ -1,0 +1,44 @@
+{
+  "brand": "Other / Unbranded",
+  "mpn": "NOS-CALVAN-551",
+  "clean_mpn": "NOSCALVAN551",
+  "title": "NOS Cal-Van 551 Battery Post Clamp Brush Plastic Case Heavy Duty Automotive",
+  "slug": "other-unbranded-nos-calvan-551",
+  "upc": null,
+  "epid": null,
+  "description_markdown": "Authentic Other / Unbranded part NOS-CALVAN-551. New Old Stock factory hardware, precision inspected and ready to ship.",
+  "description_html": null,
+  "category_breadcrumb": "Other / General Parts",
+  "store_category": "Other / General Parts",
+  "department": "Other / General Parts",
+  "condition_badge": "NOS (New Old Stock)",
+  "price": 24.99,
+  "quantity": 3,
+  "is_in_stock": true,
+  "sku": "NOS-CALVAN-551",
+  "ebay_item_id": "860069659063",
+  "interchanges": [],
+  "fitments": [],
+  "media": [
+    {
+      "url": "https://images.unsplash.com/photo-1763848843613-f8c2ca3a31a1?auto=format&fit=crop&w=900&q=85",
+      "is_primary": true,
+      "order": 0,
+      "media_source": "placeholder",
+      "alt_text": "Other / Unbranded NOS-CALVAN-551"
+    }
+  ],
+  "specifications": {},
+  "shipping": {
+    "weight_major_lbs": 0,
+    "weight_minor_oz": 6,
+    "total_weight_oz": 6,
+    "package_type": "Package/Thick Envelope"
+  },
+  "is_published": true,
+  "data_sources": [
+    "inventory_reference_sheet",
+    "wnc_parts_master"
+  ],
+  "updated_at": "2026-11-25T01:14:59.884912+00:00"
+}

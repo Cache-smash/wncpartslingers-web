@@ -16,29 +16,22 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-68152",
-  "ebay_item_id": null,
+  "ebay_item_id": "316833383822",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/68152-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569176/wnc_parts/Dorman_68152/68152_web_4e988e1fbb.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 68152 Dorman Help 68152 OER License Plate Light for 1979-96 GMC Chevrolet Truck & Van"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/68152-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569176/wnc_parts/Dorman_68152/68152_web_de94188a06.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 68152 Dorman Help 68152 OER License Plate Light for 1979-96 GMC Chevrolet Truck & Van"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/68152_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 68152 Dorman Help 68152 OER License Plate Light for 1979-96 GMC Chevrolet Truck & Van"
     }
   ],
@@ -60,5 +53,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.051196+00:00"
+  "updated_at": "2026-11-25T01:14:59.807286+00:00"
 }

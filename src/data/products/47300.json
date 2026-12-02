@@ -16,29 +16,22 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-47300",
-  "ebay_item_id": null,
+  "ebay_item_id": "318096174299",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/47300-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569170/wnc_parts/Dorman_47300/47300_web_ae51d1467b.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help Vacu-Tite 47300 Dorman Vacu-Tite 47300 Hard Vacuum Tubing Hose Connector 1/8\" x 1/8\""
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/47300-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569170/wnc_parts/Dorman_47300/47300_web_74996af13f.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help Vacu-Tite 47300 Dorman Vacu-Tite 47300 Hard Vacuum Tubing Hose Connector 1/8\" x 1/8\""
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/47300_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help Vacu-Tite 47300 Dorman Vacu-Tite 47300 Hard Vacuum Tubing Hose Connector 1/8\" x 1/8\""
     }
   ],
@@ -72,5 +65,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.054196+00:00"
+  "updated_at": "2026-11-25T01:14:59.807286+00:00"
 }

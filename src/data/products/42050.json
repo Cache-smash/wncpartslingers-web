@@ -8,15 +8,15 @@
   "epid": null,
   "description_markdown": "Authentic Help Motormite Dorman part 42050. New Old Stock factory hardware, precision inspected and ready to ship.",
   "description_html": null,
-  "category_breadcrumb": "Other / General Parts",
-  "store_category": "Other / General Parts",
-  "department": "Other / General Parts",
+  "category_breadcrumb": "PCV & Rubber Grommets",
+  "store_category": "PCV & Rubber Grommets",
+  "department": "PCV & Rubber Grommets",
   "condition_badge": "NOS (New Old Stock)",
   "price": 50.0,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-42050",
-  "ebay_item_id": null,
+  "ebay_item_id": "315685723276",
   "interchanges": [],
   "fitments": [
     {
@@ -49,5 +49,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.108727+00:00"
+  "updated_at": "2026-11-25T01:14:59.912710+00:00"
 }

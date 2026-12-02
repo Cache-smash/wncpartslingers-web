@@ -15,8 +15,8 @@
   "price": 1.75,
   "quantity": 3,
   "is_in_stock": true,
-  "sku": "WNC-87100025SAEA70",
-  "ebay_item_id": null,
+  "sku": "WNC-8-71000, 25, SAE-A-70",
+  "ebay_item_id": "315143728091",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.145029+00:00"
+  "updated_at": "2026-11-25T01:14:59.913880+00:00"
 }

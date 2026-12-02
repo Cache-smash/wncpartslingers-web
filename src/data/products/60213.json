@@ -16,43 +16,36 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-60213",
-  "ebay_item_id": null,
+  "ebay_item_id": "317004486282",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/60213-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569175/wnc_parts/Dorman_60213/60213_web_bacab18ad8.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 60213 Dorman Help 60213 15\" In. Universal OER Copper Ground Strap"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/60213-006.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569175/wnc_parts/Dorman_60213/60213_web_c675d8f069.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 60213 Dorman Help 60213 15\" In. Universal OER Copper Ground Strap"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/60213-005.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569175/wnc_parts/Dorman_60213/60213_web_f8c4ace343.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 60213 Dorman Help 60213 15\" In. Universal OER Copper Ground Strap"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/60213-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569175/wnc_parts/Dorman_60213/60213_web_ee15cd8e86.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 60213 Dorman Help 60213 15\" In. Universal OER Copper Ground Strap"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/60213_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 60213 Dorman Help 60213 15\" In. Universal OER Copper Ground Strap"
     }
   ],
@@ -76,5 +69,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.093843+00:00"
+  "updated_at": "2026-11-25T01:14:59.852851+00:00"
 }

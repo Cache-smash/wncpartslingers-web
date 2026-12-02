@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "DOR-76909",
-  "ebay_item_id": null,
+  "ebay_item_id": "318705938719",
   "interchanges": [],
   "fitments": [
     {
@@ -30,31 +30,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76909-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569204/wnc_parts/Dorman_Help_76909/76909_web_694377fed2.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76909 Dorman Help 76909 Window Crank Handle Knob - Clear"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76909-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569204/wnc_parts/Dorman_Help_76909/76909_web_b5635b626c.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76909 Dorman Help 76909 Window Crank Handle Knob - Clear"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76909-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569204/wnc_parts/Dorman_Help_76909/76909_web_233b6f13d0.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 76909 Dorman Help 76909 Window Crank Handle Knob - Clear"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/76909_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76909 Dorman Help 76909 Window Crank Handle Knob - Clear"
     }
   ],
@@ -78,5 +71,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.163662+00:00"
+  "updated_at": "2026-11-25T01:14:59.928551+00:00"
 }

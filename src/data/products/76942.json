@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-76942",
-  "ebay_item_id": null,
+  "ebay_item_id": "315861701835",
   "interchanges": [],
   "fitments": [
     {
@@ -38,31 +38,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76942-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569206/wnc_parts/Dorman_Help_76942/76942_web_38f6688661.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 76942 Dorman 76942 OER Window Crank Handle Knob Honda & Toyota"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76942-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569206/wnc_parts/Dorman_Help_76942/76942_web_b5209081b5.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 76942 Dorman 76942 OER Window Crank Handle Knob Honda & Toyota"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76942-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569206/wnc_parts/Dorman_Help_76942/76942_web_2fe575262d.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 76942 Dorman 76942 OER Window Crank Handle Knob Honda & Toyota"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/76942_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 76942 Dorman 76942 OER Window Crank Handle Knob Honda & Toyota"
     }
   ],
@@ -87,5 +80,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.163662+00:00"
+  "updated_at": "2026-11-25T01:14:59.928551+00:00"
 }

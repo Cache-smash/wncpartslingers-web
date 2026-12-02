@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "DOR-49258",
-  "ebay_item_id": null,
+  "ebay_item_id": "318705938746",
   "interchanges": [],
   "fitments": [
     {
@@ -44,24 +44,17 @@
       "alt_text": "Dorman/Help 49258 Dorman Help 49258 Universal License Plate Retainer Kit"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/49258-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569197/wnc_parts/Dorman_Help_49258/49258_web_d9feae236c.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 49258 Dorman Help 49258 Universal License Plate Retainer Kit"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/49258-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569197/wnc_parts/Dorman_Help_49258/49258_web_631d6afa36.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 49258 Dorman Help 49258 Universal License Plate Retainer Kit"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/49258_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 49258 Dorman Help 49258 Universal License Plate Retainer Kit"
     }
   ],
@@ -97,5 +90,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.092841+00:00"
+  "updated_at": "2026-11-25T01:14:59.850420+00:00"
 }

@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "Help-77022",
-  "ebay_item_id": null,
+  "ebay_item_id": "318478807564",
   "interchanges": [],
   "fitments": [
     {
@@ -250,31 +250,24 @@
       "alt_text": "Dorman Help 77022 Dorman Help 77022 Front Passenger Exterior Door Handle GM Buick Olds Caprice"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77022-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569183/wnc_parts/Dorman_77022/77022_web_886d810818.jpg",
       "is_primary": false,
       "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 77022 Dorman Help 77022 Front Passenger Exterior Door Handle GM Buick Olds Caprice"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77022-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569183/wnc_parts/Dorman_77022/77022_web_e5074b004a.jpg",
       "is_primary": false,
       "order": 5,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 77022 Dorman Help 77022 Front Passenger Exterior Door Handle GM Buick Olds Caprice"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/77022-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569184/wnc_parts/Dorman_77022/77022_web_e52d4634b7.jpg",
       "is_primary": false,
       "order": 6,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 77022 Dorman Help 77022 Front Passenger Exterior Door Handle GM Buick Olds Caprice"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/77022_1.jpg",
-      "is_primary": false,
-      "order": 7,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 77022 Dorman Help 77022 Front Passenger Exterior Door Handle GM Buick Olds Caprice"
     }
   ],
@@ -316,5 +309,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.963094+00:00"
+  "updated_at": "2026-11-25T01:14:59.692438+00:00"
 }

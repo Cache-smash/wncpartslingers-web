@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "02336-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318674659088",
   "interchanges": [],
   "fitments": [
     {
@@ -30,24 +30,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/02336-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569186/wnc_parts/Dorman_Help_02336/02336_web_8021d103a0.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 02336 5 Piece Starter Shim Assortment Straight Bolt Pattern GM Chevrolet"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/02336-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569186/wnc_parts/Dorman_Help_02336/02336_web_e449bb5c94.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 02336 5 Piece Starter Shim Assortment Straight Bolt Pattern GM Chevrolet"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/02336_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 02336 5 Piece Starter Shim Assortment Straight Bolt Pattern GM Chevrolet"
     }
   ],
@@ -81,5 +74,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.058250+00:00"
+  "updated_at": "2026-11-25T01:14:59.807286+00:00"
 }

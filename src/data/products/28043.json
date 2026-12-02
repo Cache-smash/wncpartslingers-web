@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-28043",
-  "ebay_item_id": null,
+  "ebay_item_id": "318186176688",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.103117+00:00"
+  "updated_at": "2026-11-25T01:14:59.867404+00:00"
 }

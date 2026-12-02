@@ -16,36 +16,29 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-68148",
-  "ebay_item_id": null,
+  "ebay_item_id": "317697177140",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/7-318-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569202/wnc_parts/Dorman_Help_68148/68148_web_557f3a684e.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 68148 Front License Plate Holder 1974-92 FIREBIRD TA GTA Aftermarket Tag Bracket 68148"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/7-318-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569202/wnc_parts/Dorman_Help_68148/68148_web_7e3e2424f7.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 68148 Front License Plate Holder 1974-92 FIREBIRD TA GTA Aftermarket Tag Bracket 68148"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/7-318-006.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569202/wnc_parts/Dorman_Help_68148/68148_web_e67f21cc2a.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 68148 Front License Plate Holder 1974-92 FIREBIRD TA GTA Aftermarket Tag Bracket 68148"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/68148_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 68148 Front License Plate Holder 1974-92 FIREBIRD TA GTA Aftermarket Tag Bracket 68148"
     }
   ],
@@ -79,5 +72,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.051196+00:00"
+  "updated_at": "2026-11-25T01:14:59.807286+00:00"
 }

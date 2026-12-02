@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-56237",
-  "ebay_item_id": null,
+  "ebay_item_id": "317195297901",
   "interchanges": [],
   "fitments": [
     {
@@ -30,24 +30,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/56237-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569173/wnc_parts/Dorman_56237/56237_web_236a1c493a.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 56237 Dorman Help 56237 HVAC Heater Hose Fitting 3/4\" Hose x 1/2\" NPT x 2-\u00be\" Long"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/56237-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569173/wnc_parts/Dorman_56237/56237_web_daea45debe.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 56237 Dorman Help 56237 HVAC Heater Hose Fitting 3/4\" Hose x 1/2\" NPT x 2-\u00be\" Long"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/56237_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 56237 Dorman Help 56237 HVAC Heater Hose Fitting 3/4\" Hose x 1/2\" NPT x 2-\u00be\" Long"
     }
   ],
@@ -105,5 +98,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.992826+00:00"
+  "updated_at": "2026-11-25T01:14:59.744374+00:00"
 }

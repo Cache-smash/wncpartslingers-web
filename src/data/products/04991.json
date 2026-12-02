@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "04991-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318661217720",
   "interchanges": [],
   "fitments": [
     {
@@ -140,24 +140,17 @@
       "alt_text": "Dorman/Help 04991 Dorman Front Spindle Lock Nut Kit 04991 3/4-16 Thread Ford F-150 F-250"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/05191-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569157/wnc_parts/Dorman_04991/04991_web_def2455886.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 04991 Dorman Front Spindle Lock Nut Kit 04991 3/4-16 Thread Ford F-150 F-250"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/05191-005.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569157/wnc_parts/Dorman_04991/04991_web_5429adeb6f.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 04991 Dorman Front Spindle Lock Nut Kit 04991 3/4-16 Thread Ford F-150 F-250"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/04991_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 04991 Dorman Front Spindle Lock Nut Kit 04991 3/4-16 Thread Ford F-150 F-250"
     }
   ],
@@ -263,5 +256,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.062339+00:00"
+  "updated_at": "2026-11-25T01:14:59.819440+00:00"
 }

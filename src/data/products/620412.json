@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-620412",
-  "ebay_item_id": null,
+  "ebay_item_id": "315162018155",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -60,5 +60,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.199608+00:00"
+  "updated_at": "2026-11-25T01:14:59.954950+00:00"
 }

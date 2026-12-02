@@ -1,0 +1,211 @@
+{
+  "brand": "Ford",
+  "mpn": "96050",
+  "clean_mpn": "96050",
+  "title": "Mighty Flow 96050 OER Intake Hose for 1970-87 Ford Jeep CJ5 CJ7 2-\u2075\u2044\u2081\u2086 x 3-\u00b9\u00b9\u2044\u2081\u2086",
+  "slug": "ford-96050",
+  "upc": null,
+  "epid": "24080111729",
+  "description_markdown": "Authentic Ford part 96050. New Old Stock factory hardware, precision inspected and ready to ship.",
+  "description_html": null,
+  "category_breadcrumb": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Hoses, Lines & Pipes",
+  "store_category": "Other / General Parts",
+  "department": "Other / General Parts",
+  "condition_badge": "NOS (New Old Stock)",
+  "price": 38.75,
+  "quantity": 3,
+  "is_in_stock": true,
+  "sku": "WNC-96050",
+  "ebay_item_id": "318914707880",
+  "interchanges": [],
+  "fitments": [
+    {
+      "make": "American Motors",
+      "model": "Eagle",
+      "year_start": 1983,
+      "year_end": 1984,
+      "engine": null,
+      "notes": "4 cyl. 2.5U; AMC Eng - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Ford",
+      "model": "All Models",
+      "year_start": 1970,
+      "year_end": 1987,
+      "engine": null,
+      "notes": "cyl. 2-5/16\" x 3-11/16\" x 18\" Intake - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Ford",
+      "model": "Fairmont",
+      "year_start": 1980,
+      "year_end": 1982,
+      "engine": null,
+      "notes": "4 cyl.  - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Ford",
+      "model": "Fairmont",
+      "year_start": 1979,
+      "year_end": 1979,
+      "engine": null,
+      "notes": "4 cyl. From 10/2/78 - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Ford",
+      "model": "Granada",
+      "year_start": 1981,
+      "year_end": 1982,
+      "engine": null,
+      "notes": "4 cyl.  - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Ford",
+      "model": "Mustang, Mustang II",
+      "year_start": 1980,
+      "year_end": 1982,
+      "engine": null,
+      "notes": "4 cyl.  - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Ford",
+      "model": "Mustang, Mustang II",
+      "year_start": 1979,
+      "year_end": 1979,
+      "engine": null,
+      "notes": "4 cyl. wo/Hi-Alt - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Ford",
+      "model": "Mustang, Mustang II",
+      "year_start": 1977,
+      "year_end": 1978,
+      "engine": null,
+      "notes": "6 cyl.  - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Ford Truck",
+      "model": "All Models",
+      "year_start": 1970,
+      "year_end": 1988,
+      "engine": null,
+      "notes": "cyl. 2-5/16\" x 3-11/16\" x 18\" Intake - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Jeep",
+      "model": "CJ5, CJ6, DJ5",
+      "year_start": 1983,
+      "year_end": 1983,
+      "engine": null,
+      "notes": "6 cyl. w/Power Brakes - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Jeep",
+      "model": "CJ5, CJ6, DJ5",
+      "year_start": 1981,
+      "year_end": 1982,
+      "engine": null,
+      "notes": "6 cyl. w/Power Brakes - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Jeep",
+      "model": "CJ7",
+      "year_start": 1981,
+      "year_end": 1986,
+      "engine": null,
+      "notes": "6 cyl. w/Power Brakes - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Jeep",
+      "model": "Scrambler",
+      "year_start": 1981,
+      "year_end": 1985,
+      "engine": null,
+      "notes": "6 cyl. w/Power Brakes - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Lincoln",
+      "model": "All Models",
+      "year_start": 1970,
+      "year_end": 1987,
+      "engine": null,
+      "notes": "All cyl. 2-5/16\" x 3-11/16\" x 18\" Intake - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Mercury",
+      "model": "All Models",
+      "year_start": 1970,
+      "year_end": 1987,
+      "engine": null,
+      "notes": "cyl. 2-5/16\" x 3-11/16\" x 18\" Intake - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Mercury",
+      "model": "Capri",
+      "year_start": 1979,
+      "year_end": 1982,
+      "engine": null,
+      "notes": "4 cyl.  - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Mercury",
+      "model": "Cougar",
+      "year_start": 1981,
+      "year_end": 1982,
+      "engine": null,
+      "notes": "4 cyl. Exc. XR7 - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Mercury",
+      "model": "Zephyr",
+      "year_start": 1980,
+      "year_end": 1982,
+      "engine": null,
+      "notes": "4 cyl.  - Air Intake Hose (Mighty Flow)"
+    },
+    {
+      "make": "Mercury",
+      "model": "Zephyr",
+      "year_start": 1979,
+      "year_end": 1979,
+      "engine": null,
+      "notes": "4 cyl. From 10/2/78 - Air Intake Hose (Mighty Flow)"
+    }
+  ],
+  "media": [
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569096/wnc_parts/Dorman_Help_96050/96050_01.jpg",
+      "is_primary": true,
+      "order": 0,
+      "media_source": "cloudinary",
+      "alt_text": "Ford 96050 Mighty Flow 96050 OER Intake Hose for 1970-87 Ford Jeep CJ5 CJ7 2-\u2075\u2044\u2081\u2086 x 3-\u00b9\u00b9\u2044\u2081\u2086"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569096/wnc_parts/Dorman_Help_96050/96050_02.jpg",
+      "is_primary": false,
+      "order": 1,
+      "media_source": "cloudinary",
+      "alt_text": "Ford 96050 Mighty Flow 96050 OER Intake Hose for 1970-87 Ford Jeep CJ5 CJ7 2-\u2075\u2044\u2081\u2086 x 3-\u00b9\u00b9\u2044\u2081\u2086"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569096/wnc_parts/Dorman_Help_96050/96050_03.jpg",
+      "is_primary": false,
+      "order": 2,
+      "media_source": "cloudinary",
+      "alt_text": "Ford 96050 Mighty Flow 96050 OER Intake Hose for 1970-87 Ford Jeep CJ5 CJ7 2-\u2075\u2044\u2081\u2086 x 3-\u00b9\u00b9\u2044\u2081\u2086"
+    }
+  ],
+  "specifications": {},
+  "shipping": {
+    "weight_major_lbs": 0,
+    "weight_minor_oz": 6,
+    "total_weight_oz": 6,
+    "package_type": "Package/Thick Envelope"
+  },
+  "is_published": true,
+  "data_sources": [
+    "inventory_reference_sheet",
+    "wnc_parts_master"
+  ],
+  "updated_at": "2026-11-25T01:14:59.862676+00:00"
+}

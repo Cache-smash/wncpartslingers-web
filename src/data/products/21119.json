@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "HELP-21119",
-  "ebay_item_id": null,
+  "ebay_item_id": "318229063766",
   "interchanges": [],
   "fitments": [
     {
@@ -30,31 +30,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/21119-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569160/wnc_parts/Dorman_21119/21119_web_89886a84b0.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 21119 Dorman Help 21119 Universal Parking Brake Cable Repair Kit for Hand / Foot Lever"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/21119-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569160/wnc_parts/Dorman_21119/21119_web_f15a16d88c.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 21119 Dorman Help 21119 Universal Parking Brake Cable Repair Kit for Hand / Foot Lever"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/21119-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569160/wnc_parts/Dorman_21119/21119_web_fc620ae3c3.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 21119 Dorman Help 21119 Universal Parking Brake Cable Repair Kit for Hand / Foot Lever"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/21119_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 21119 Dorman Help 21119 Universal Parking Brake Cable Repair Kit for Hand / Foot Lever"
     }
   ],
@@ -80,5 +73,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.190902+00:00"
+  "updated_at": "2026-11-25T01:14:59.944916+00:00"
 }

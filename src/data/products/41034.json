@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-41034",
-  "ebay_item_id": null,
+  "ebay_item_id": "316740636150",
   "interchanges": [],
   "fitments": [
     {
@@ -38,24 +38,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/41034-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569191/wnc_parts/Dorman_Help_41034/41034_web_71608a221a.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 41034 Dorman Help 41034 3/8\"-24 Carburetor Throttle Ball Joint"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/41034-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569192/wnc_parts/Dorman_Help_41034/41034_web_efef89efea.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 41034 Dorman Help 41034 3/8\"-24 Carburetor Throttle Ball Joint"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/41034_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 41034 Dorman Help 41034 3/8\"-24 Carburetor Throttle Ball Joint"
     }
   ],
@@ -79,5 +72,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.920706+00:00"
+  "updated_at": "2026-11-25T01:14:59.652677+00:00"
 }

@@ -9,14 +9,14 @@
   "description_markdown": "This PCV valve grommet is designed to match the fit and function of the original grommet on specified vehicles, and is engineered for durability and reliable performance.\n\n\u2022 Direct replacement - this PCV valve grommet is designed to match the fit and function of the original grommet on specified vehicles\n\u2022 Restores functionality - this grommet is made to fit and fully restore part functionality after the original grommet fails\n\u2022 Durable construction - this part is made from quality materials to ensure reliable performance and long service life\n\u2022 Trustworthy quality - backed by team of product experts in the United States and more than a century of automotive experience\n\nApplication Summary:Lexus 2003-90, Toyota 2006-80",
   "description_html": null,
   "category_breadcrumb": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Other Air & Fuel Delivery",
-  "store_category": "Other / General Parts",
-  "department": "Other / General Parts",
+  "store_category": "PCV & Rubber Grommets",
+  "department": "PCV & Rubber Grommets",
   "condition_badge": "NOS (New Old Stock)",
   "price": 9.5,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-42058",
-  "ebay_item_id": null,
+  "ebay_item_id": "317033661638",
   "interchanges": [],
   "fitments": [
     {
@@ -118,24 +118,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42058-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569166/wnc_parts/Dorman_42058/42058_web_3b56c29421.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42058 PCV Valve Grommet for 1984-2004 Toyota Camry 4Runner Avalon Tacoma Land Cruiser"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42058-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569166/wnc_parts/Dorman_42058/42058_web_a7a8333ddd.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 42058 PCV Valve Grommet for 1984-2004 Toyota Camry 4Runner Avalon Tacoma Land Cruiser"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/42058_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42058 PCV Valve Grommet for 1984-2004 Toyota Camry 4Runner Avalon Tacoma Land Cruiser"
     }
   ],
@@ -159,5 +152,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.040075+00:00"
+  "updated_at": "2026-11-25T01:14:59.902724+00:00"
 }

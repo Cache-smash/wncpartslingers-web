@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "31053-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318819233744",
   "interchanges": [],
   "fitments": [
     {
@@ -46,24 +46,31 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/531-654-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569073/wnc_parts/Dorman_31053/31053_01.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 31053 Dorman 31053 Upper Suspension Control Arm Bumper for 1969-96 CHRYSLER FORD"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/531-654-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569074/wnc_parts/Dorman_31053/31053_02.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 31053 Dorman 31053 Upper Suspension Control Arm Bumper for 1969-96 CHRYSLER FORD"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/31053_1.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569162/wnc_parts/Dorman_31053/31053_web_c216c9382d.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 31053 Dorman 31053 Upper Suspension Control Arm Bumper for 1969-96 CHRYSLER FORD"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569162/wnc_parts/Dorman_31053/31053_web_2ba8bb1454.jpg",
+      "is_primary": false,
+      "order": 3,
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 31053 Dorman 31053 Upper Suspension Control Arm Bumper for 1969-96 CHRYSLER FORD"
     }
   ],
@@ -89,5 +96,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.067893+00:00"
+  "updated_at": "2026-11-25T01:14:59.828583+00:00"
 }

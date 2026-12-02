@@ -16,43 +16,36 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-42410",
-  "ebay_item_id": null,
+  "ebay_item_id": "315177251008",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/7-274-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569194/wnc_parts/Dorman_Help_42410/42410_web_7032df65b6.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42410 Dorman Help 42410 Universal Jeep Baja Style Rubber Hood Hold Down Latch Assembly"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/7-274-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569194/wnc_parts/Dorman_Help_42410/42410_web_6a1b6d3675.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42410 Dorman Help 42410 Universal Jeep Baja Style Rubber Hood Hold Down Latch Assembly"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/7-274-009.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569194/wnc_parts/Dorman_Help_42410/42410_web_d6f3e17770.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42410 Dorman Help 42410 Universal Jeep Baja Style Rubber Hood Hold Down Latch Assembly"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/7-274-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569194/wnc_parts/Dorman_Help_42410/42410_web_f6acab8e2e.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 42410 Dorman Help 42410 Universal Jeep Baja Style Rubber Hood Hold Down Latch Assembly"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/42410_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42410 Dorman Help 42410 Universal Jeep Baja Style Rubber Hood Hold Down Latch Assembly"
     }
   ],
@@ -88,5 +81,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.042075+00:00"
+  "updated_at": "2026-11-25T01:14:59.796608+00:00"
 }

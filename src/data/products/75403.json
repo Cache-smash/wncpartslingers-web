@@ -16,29 +16,22 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "75403-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318755673268",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/75403-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569203/wnc_parts/Dorman_Help_75403/75403_web_2656d301ef.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 75403 Dorman Help 75403 Anti-Theft Shoulderless Door Lock Knob Kit Universal Set of 2"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/75403-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569203/wnc_parts/Dorman_Help_75403/75403_web_c027272c3c.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 75403 Dorman Help 75403 Anti-Theft Shoulderless Door Lock Knob Kit Universal Set of 2"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/75403_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 75403 Dorman Help 75403 Anti-Theft Shoulderless Door Lock Knob Kit Universal Set of 2"
     }
   ],
@@ -62,5 +55,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.949461+00:00"
+  "updated_at": "2026-11-25T01:14:59.684084+00:00"
 }

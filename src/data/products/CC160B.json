@@ -2,7 +2,7 @@
   "brand": "Perfect Parts",
   "mpn": "CC-1-60B",
   "clean_mpn": "CC160B",
-  "title": "60\" in. Universal Push Pull Throttle Choke Control Cable Go Kart, Mower etc 5 ft",
+  "title": "Perfect Parts Universal 60in Universal Push-Pull Control Cable NOS New",
   "slug": "perfect-parts-cc-1-60b",
   "upc": null,
   "epid": null,
@@ -12,11 +12,11 @@
   "store_category": "Wire & Cables",
   "department": "Wire & Cables",
   "condition_badge": "NOS (New Old Stock)",
-  "price": 9.5,
+  "price": 9.99,
   "quantity": 3,
   "is_in_stock": true,
-  "sku": "WNC-CC160B",
-  "ebay_item_id": null,
+  "sku": "WNC-CC-1-60B",
+  "ebay_item_id": "318260925045",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.195954+00:00"
+  "updated_at": "2026-11-25T01:14:59.950763+00:00"
 }

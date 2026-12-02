@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-45393",
-  "ebay_item_id": null,
+  "ebay_item_id": "316432150627",
   "interchanges": [],
   "fitments": [
     {
@@ -30,24 +30,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/45393-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569195/wnc_parts/Dorman_Help_45393/45393_web_407289b03b.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 45393 Dorman Help 45393 Rubber Bumper Assortment to Eliminate Rattles - Dash Door Hood"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/45393-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569195/wnc_parts/Dorman_Help_45393/45393_web_80a6c08375.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 45393 Dorman Help 45393 Rubber Bumper Assortment to Eliminate Rattles - Dash Door Hood"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/45393_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 45393 Dorman Help 45393 Rubber Bumper Assortment to Eliminate Rattles - Dash Door Hood"
     }
   ],
@@ -72,5 +65,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.044076+00:00"
+  "updated_at": "2026-11-25T01:14:59.797229+00:00"
 }

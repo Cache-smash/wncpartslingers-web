@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "42068-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318658135157",
   "interchanges": [],
   "fitments": [
     {
@@ -398,11 +398,39 @@
   ],
   "media": [
     {
-      "url": "https://images.unsplash.com/photo-1763848843613-f8c2ca3a31a1?auto=format&fit=crop&w=900&q=85",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569078/wnc_parts/Dorman_42068/42068_01.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "placeholder",
-      "alt_text": "Dorman/Help 42068"
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 42068 Dorman Brake Master Cylinder Cap Gasket 42068 Rubber Seal Ford Mercury"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569078/wnc_parts/Dorman_42068/42068_02.jpg",
+      "is_primary": false,
+      "order": 1,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 42068 Dorman Brake Master Cylinder Cap Gasket 42068 Rubber Seal Ford Mercury"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569078/wnc_parts/Dorman_42068/42068_03.jpg",
+      "is_primary": false,
+      "order": 2,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 42068 Dorman Brake Master Cylinder Cap Gasket 42068 Rubber Seal Ford Mercury"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569078/wnc_parts/Dorman_42068/42068_04.jpg",
+      "is_primary": false,
+      "order": 3,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 42068 Dorman Brake Master Cylinder Cap Gasket 42068 Rubber Seal Ford Mercury"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569078/wnc_parts/Dorman_42068/42068_05.jpg",
+      "is_primary": false,
+      "order": 4,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 42068 Dorman Brake Master Cylinder Cap Gasket 42068 Rubber Seal Ford Mercury"
     }
   ],
   "specifications": {
@@ -573,5 +601,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.074940+00:00"
+  "updated_at": "2026-11-25T01:14:59.833971+00:00"
 }

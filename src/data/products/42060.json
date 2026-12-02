@@ -9,14 +9,14 @@
   "description_markdown": "Authentic Dorman Help part 42060. New Old Stock factory hardware, precision inspected and ready to ship.",
   "description_html": null,
   "category_breadcrumb": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Other Air & Fuel Delivery",
-  "store_category": "Other / General Parts",
-  "department": "Other / General Parts",
+  "store_category": "PCV & Rubber Grommets",
+  "department": "PCV & Rubber Grommets",
   "condition_badge": "NOS (New Old Stock)",
   "price": 8.0,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-42060",
-  "ebay_item_id": null,
+  "ebay_item_id": "317033714451",
   "interchanges": [],
   "fitments": [
     {
@@ -73,5 +73,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.041076+00:00"
+  "updated_at": "2026-11-25T01:14:59.902724+00:00"
 }

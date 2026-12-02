@@ -2,7 +2,7 @@
   "brand": "JT&T",
   "mpn": "201H",
   "clean_mpn": "201H",
-  "title": "JT&T 201H Fusible Link Wire 18 AWG Green 4 FT Roll Length Copper Universal USA",
+  "title": "Fusible Link Wire 18 AWG Gauge Universal Green 8 FT Spool Coil USA - JT&T 201H",
   "slug": "jtt-201h",
   "upc": null,
   "epid": null,
@@ -12,11 +12,11 @@
   "store_category": "Fuses & Fusible Links",
   "department": "Fuses & Fusible Links",
   "condition_badge": "NOS (New Old Stock)",
-  "price": 7.5,
+  "price": 10.0,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-201H",
-  "ebay_item_id": null,
+  "ebay_item_id": "318232760788",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.987909+00:00"
+  "updated_at": "2026-11-25T01:14:59.738006+00:00"
 }

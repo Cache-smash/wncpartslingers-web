@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "DOR-96074",
-  "ebay_item_id": null,
+  "ebay_item_id": "318874818456",
   "interchanges": [],
   "fitments": [
     {
@@ -326,11 +326,18 @@
   ],
   "media": [
     {
-      "url": "https://images.unsplash.com/photo-1763848843613-f8c2ca3a31a1?auto=format&fit=crop&w=900&q=85",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1789487270/wnc_parts/Dorman_96074/96074_01_metal-clasp.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "placeholder",
-      "alt_text": "Dorman 96074"
+      "media_source": "cloudinary",
+      "alt_text": "Dorman 96074 Dorman 96074 Air Intake Hose for 1975-76 Buick Century Electra LeSabre Olds NOS"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1789487271/wnc_parts/Dorman_96074/96074_02_metal-clasp.jpg",
+      "is_primary": false,
+      "order": 1,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman 96074 Dorman 96074 Air Intake Hose for 1975-76 Buick Century Electra LeSabre Olds NOS"
     }
   ],
   "specifications": {},
@@ -345,5 +352,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.031407+00:00"
+  "updated_at": "2026-11-25T01:14:59.783774+00:00"
 }

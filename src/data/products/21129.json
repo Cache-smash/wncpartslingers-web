@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "dorman-21129",
-  "ebay_item_id": null,
+  "ebay_item_id": "318857030536",
   "interchanges": [],
   "fitments": [
     {
@@ -862,24 +862,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/21129-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569160/wnc_parts/Dorman_21129/21129_web_5b71feeafc.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 21129 Drum Brake Bar Lever for 1996-64 GENERAL MOTORS"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/21129-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569161/wnc_parts/Dorman_21129/21129_web_0aac08a70e.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 21129 Drum Brake Bar Lever for 1996-64 GENERAL MOTORS"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/21129_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 21129 Drum Brake Bar Lever for 1996-64 GENERAL MOTORS"
     }
   ],
@@ -900,5 +893,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.066392+00:00"
+  "updated_at": "2026-11-25T01:14:59.827951+00:00"
 }

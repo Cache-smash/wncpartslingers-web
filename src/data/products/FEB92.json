@@ -2,7 +2,7 @@
   "brand": "Other / Unbranded",
   "mpn": "Feb-92",
   "clean_mpn": "FEB92",
-  "title": "Clearance Marker Light(s) w/ Armored Steel Housing NAPA AMBER NOS",
+  "title": "NOS NAPA Clearance Marker Light(s) w/ Steel Housing Universal Style - AMBER Lens",
   "slug": "other-unbranded-feb-92",
   "upc": null,
   "epid": null,
@@ -12,11 +12,11 @@
   "store_category": "Clearance & Marker Lights",
   "department": "Clearance & Marker Lights",
   "condition_badge": "NOS (New Old Stock)",
-  "price": 15.0,
+  "price": 12.5,
   "quantity": 3,
   "is_in_stock": true,
-  "sku": "WNC-FEB92",
-  "ebay_item_id": null,
+  "sku": "WNC-Feb-92",
+  "ebay_item_id": "317453719945",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.943086+00:00"
+  "updated_at": "2026-11-25T01:14:59.677215+00:00"
 }

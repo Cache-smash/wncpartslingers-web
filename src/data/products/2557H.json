@@ -8,15 +8,15 @@
   "epid": null,
   "description_markdown": "Authentic JT&T part 2557H. New Old Stock factory hardware, precision inspected and ready to ship.",
   "description_html": null,
-  "category_breadcrumb": "Other / General Parts",
-  "store_category": "Other / General Parts",
-  "department": "Other / General Parts",
+  "category_breadcrumb": "Wire & Cables",
+  "store_category": "Wire & Cables",
+  "department": "Wire & Cables",
   "condition_badge": "NOS (New Old Stock)",
   "price": 2.99,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-2557H",
-  "ebay_item_id": null,
+  "ebay_item_id": "317794753930",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.108727+00:00"
+  "updated_at": "2026-11-25T01:14:59.944916+00:00"
 }

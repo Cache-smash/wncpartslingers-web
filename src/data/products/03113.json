@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-03113",
-  "ebay_item_id": null,
+  "ebay_item_id": "318140593061",
   "interchanges": [],
   "fitments": [
     {
@@ -262,38 +262,31 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03113-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569156/wnc_parts/Dorman_03113/03113_web_f70237986e.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 03113 Exhaust Manifold Stud Kit 3/8\"-16 x 3-\u00bc\" - GM V8 Eng. w/ Heat Riser Dorman 03113"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03113-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569156/wnc_parts/Dorman_03113/03113_web_c337fb152a.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 03113 Exhaust Manifold Stud Kit 3/8\"-16 x 3-\u00bc\" - GM V8 Eng. w/ Heat Riser Dorman 03113"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03113-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569156/wnc_parts/Dorman_03113/03113_web_59ee7017ec.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 03113 Exhaust Manifold Stud Kit 3/8\"-16 x 3-\u00bc\" - GM V8 Eng. w/ Heat Riser Dorman 03113"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03113-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569157/wnc_parts/Dorman_03113/03113_web_f95a4cbe5c.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 03113 Exhaust Manifold Stud Kit 3/8\"-16 x 3-\u00bc\" - GM V8 Eng. w/ Heat Riser Dorman 03113"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/03113_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 03113 Exhaust Manifold Stud Kit 3/8\"-16 x 3-\u00bc\" - GM V8 Eng. w/ Heat Riser Dorman 03113"
     }
   ],
@@ -320,5 +313,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.033403+00:00"
+  "updated_at": "2026-11-25T01:14:59.785924+00:00"
 }

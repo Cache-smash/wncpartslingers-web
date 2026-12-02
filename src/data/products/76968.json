@@ -12,11 +12,11 @@
   "store_category": "Window Handles & Cranks",
   "department": "Window Handles & Cranks",
   "condition_badge": "NOS (New Old Stock)",
-  "price": 10.0,
+  "price": 15.0,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-76968",
-  "ebay_item_id": null,
+  "ebay_item_id": "318612270543",
   "interchanges": [],
   "fitments": [
     {
@@ -70,31 +70,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76968-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569207/wnc_parts/Dorman_Help_76968/76968_web_4e2e5d7f03.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76968 Dorman Help 76968 Window Crank Handle 1972-79 Subaru Brat, DL, FE, GF, G"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76968-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569207/wnc_parts/Dorman_Help_76968/76968_web_f430f25a42.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76968 Dorman Help 76968 Window Crank Handle 1972-79 Subaru Brat, DL, FE, GF, G"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76968-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569207/wnc_parts/Dorman_Help_76968/76968_web_823ad60d23.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 76968 Dorman Help 76968 Window Crank Handle 1972-79 Subaru Brat, DL, FE, GF, G"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/76968_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76968 Dorman Help 76968 Window Crank Handle 1972-79 Subaru Brat, DL, FE, GF, G"
     }
   ],
@@ -118,5 +111,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.180716+00:00"
+  "updated_at": "2026-11-25T01:14:59.939013+00:00"
 }

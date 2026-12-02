@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "42125",
-  "ebay_item_id": null,
+  "ebay_item_id": "860084766647",
   "interchanges": [],
   "fitments": [
     {
@@ -30,24 +30,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42125-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569169/wnc_parts/Dorman_42125/42125_web_44f2916357.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 42125 Dorman 42125 Headlight Adjusting Screw for 1972-1979 Buick Cadillac Pontiac"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42125-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569170/wnc_parts/Dorman_42125/42125_web_97ce8b88b0.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman 42125 Dorman 42125 Headlight Adjusting Screw for 1972-1979 Buick Cadillac Pontiac"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/42125_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 42125 Dorman 42125 Headlight Adjusting Screw for 1972-1979 Buick Cadillac Pontiac"
     }
   ],
@@ -90,5 +83,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.020193+00:00"
+  "updated_at": "2026-11-25T01:14:59.774917+00:00"
 }

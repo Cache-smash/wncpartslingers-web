@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-47004",
-  "ebay_item_id": null,
+  "ebay_item_id": "317316381055",
   "interchanges": [],
   "fitments": [
     {
@@ -54,17 +54,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/47004-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569196/wnc_parts/Dorman_Help_47004/47004_web_0dc2d17178.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 47004 (Qty 2) - 3/8\" Vacuum Hose Tee Barbed Tee Fittings 3/8\" x 3/8\" x 3/8\""
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/47004-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569196/wnc_parts/Dorman_Help_47004/47004_web_a7731137e6.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 47004 (Qty 2) - 3/8\" Vacuum Hose Tee Barbed Tee Fittings 3/8\" x 3/8\" x 3/8\""
     }
   ],
@@ -87,5 +87,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.992826+00:00"
+  "updated_at": "2026-11-25T01:14:59.744374+00:00"
 }

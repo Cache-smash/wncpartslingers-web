@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-1997",
-  "ebay_item_id": null,
+  "ebay_item_id": "318716187699",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.122003+00:00"
+  "updated_at": "2026-11-25T01:14:59.884912+00:00"
 }

@@ -22,3 +22,11 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# Internal agent skills & artifacts (never publish to public repo)
+.agents/
+.env.*
+!.env.example
+*.pem
+*.key
+*.zip

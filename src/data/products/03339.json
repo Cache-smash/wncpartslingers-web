@@ -16,29 +16,22 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-03339",
-  "ebay_item_id": null,
+  "ebay_item_id": "317199497789",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03339-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569187/wnc_parts/Dorman_Help_03339/03339_web_ce6c2e3514.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 03339 Dorman 03339 Cable Stop(s) -Universal For Up To 1/8\" Diameter Cable - Set of 2"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03339-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569187/wnc_parts/Dorman_Help_03339/03339_web_9502b46252.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 03339 Dorman 03339 Cable Stop(s) -Universal For Up To 1/8\" Diameter Cable - Set of 2"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/03339_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 03339 Dorman 03339 Cable Stop(s) -Universal For Up To 1/8\" Diameter Cable - Set of 2"
     }
   ],
@@ -58,5 +51,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.189900+00:00"
+  "updated_at": "2026-11-25T01:14:59.944916+00:00"
 }

@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-76916",
-  "ebay_item_id": null,
+  "ebay_item_id": "318385286899",
   "interchanges": [],
   "fitments": [
     {
@@ -214,38 +214,45 @@
   ],
   "media": [
     {
-      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1789179483/wnc_parts/DOR_76916/76916_preview.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795550086/wnc_parts/Dorman_Help_76916/76916_1.jpg",
       "is_primary": true,
       "order": 0,
       "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76916 Dorman Help 76916 Window Crank Handle for 1971-84 Ford Mustang & Mercury Cougar"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76916-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795550087/wnc_parts/Dorman_Help_76916/76916_2.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76916 Dorman Help 76916 Window Crank Handle for 1971-84 Ford Mustang & Mercury Cougar"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76916-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1789179483/wnc_parts/DOR_76916/76916_preview.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76916 Dorman Help 76916 Window Crank Handle for 1971-84 Ford Mustang & Mercury Cougar"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76916-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569204/wnc_parts/Dorman_Help_76916/76916_web_ac351d463d.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76916 Dorman Help 76916 Window Crank Handle for 1971-84 Ford Mustang & Mercury Cougar"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76916_1.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569205/wnc_parts/Dorman_Help_76916/76916_web_8b4d04c7e0.jpg",
       "is_primary": false,
       "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 76916 Dorman Help 76916 Window Crank Handle for 1971-84 Ford Mustang & Mercury Cougar"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569205/wnc_parts/Dorman_Help_76916/76916_web_80e7582f51.jpg",
+      "is_primary": false,
+      "order": 5,
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76916 Dorman Help 76916 Window Crank Handle for 1971-84 Ford Mustang & Mercury Cougar"
     }
   ],
@@ -269,5 +276,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.179361+00:00"
+  "updated_at": "2026-11-25T01:14:59.934370+00:00"
 }

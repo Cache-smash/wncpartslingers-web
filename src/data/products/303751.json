@@ -15,8 +15,8 @@
   "price": 5.0,
   "quantity": 3,
   "is_in_stock": true,
-  "sku": "WNC-303751",
-  "ebay_item_id": null,
+  "sku": "WNC-30-3751",
+  "ebay_item_id": "314817444800",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.133354+00:00"
+  "updated_at": "2026-11-25T01:14:59.897148+00:00"
 }

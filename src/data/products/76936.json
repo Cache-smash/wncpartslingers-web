@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "76936-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318676634504",
   "interchanges": [],
   "fitments": [
     {
@@ -30,38 +30,31 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76936-009.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569206/wnc_parts/Dorman_Help_76936/76936_web_5467ce7cca.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76936 Dorman Help 76936 Window Crank Handle Knob(s) 1969-86 Jeep CJ5 CJ7 Scrambler AMC"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76936-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569206/wnc_parts/Dorman_Help_76936/76936_web_324af7ed35.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76936 Dorman Help 76936 Window Crank Handle Knob(s) 1969-86 Jeep CJ5 CJ7 Scrambler AMC"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76936-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569206/wnc_parts/Dorman_Help_76936/76936_web_b65ed2e9b4.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76936 Dorman Help 76936 Window Crank Handle Knob(s) 1969-86 Jeep CJ5 CJ7 Scrambler AMC"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76936-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569206/wnc_parts/Dorman_Help_76936/76936_web_895066f20f.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 76936 Dorman Help 76936 Window Crank Handle Knob(s) 1969-86 Jeep CJ5 CJ7 Scrambler AMC"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/76936_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76936 Dorman Help 76936 Window Crank Handle Knob(s) 1969-86 Jeep CJ5 CJ7 Scrambler AMC"
     }
   ],
@@ -86,5 +79,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.167291+00:00"
+  "updated_at": "2026-11-25T01:14:59.928551+00:00"
 }

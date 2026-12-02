@@ -1,0 +1,44 @@
+{
+  "brand": "Ford",
+  "mpn": "NOS-CALVAN-234",
+  "clean_mpn": "NOSCALVAN234",
+  "title": "NOS Cal-Van 234 High Energy Spark Plug Gauge .035-.080in Ford GM USA",
+  "slug": "ford-nos-calvan-234",
+  "upc": null,
+  "epid": null,
+  "description_markdown": "Authentic Ford part NOS-CALVAN-234. New Old Stock factory hardware, precision inspected and ready to ship.",
+  "description_html": null,
+  "category_breadcrumb": "Other / General Parts",
+  "store_category": "Other / General Parts",
+  "department": "Other / General Parts",
+  "condition_badge": "NOS (New Old Stock)",
+  "price": 12.99,
+  "quantity": 3,
+  "is_in_stock": true,
+  "sku": "NOS-CALVAN-234",
+  "ebay_item_id": "860064902645",
+  "interchanges": [],
+  "fitments": [],
+  "media": [
+    {
+      "url": "https://images.unsplash.com/photo-1763848843613-f8c2ca3a31a1?auto=format&fit=crop&w=900&q=85",
+      "is_primary": true,
+      "order": 0,
+      "media_source": "placeholder",
+      "alt_text": "Ford NOS-CALVAN-234"
+    }
+  ],
+  "specifications": {},
+  "shipping": {
+    "weight_major_lbs": 0,
+    "weight_minor_oz": 6,
+    "total_weight_oz": 6,
+    "package_type": "Package/Thick Envelope"
+  },
+  "is_published": true,
+  "data_sources": [
+    "inventory_reference_sheet",
+    "wnc_parts_master"
+  ],
+  "updated_at": "2026-11-25T01:14:59.863185+00:00"
+}

@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "Dorman-03109",
-  "ebay_item_id": null,
+  "ebay_item_id": "318839812618",
   "interchanges": [],
   "fitments": [
     {
@@ -102,31 +102,38 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03109-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569069/wnc_parts/Dorman_Help_03109/03109_01.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 03109 Exhaust Flange Stud and Nut Dorman 03109"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03109-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569069/wnc_parts/Dorman_Help_03109/03109_02.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 03109 Exhaust Flange Stud and Nut Dorman 03109"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03109-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569155/wnc_parts/Dorman_03109/03109_web_2994ba7764.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 03109 Exhaust Flange Stud and Nut Dorman 03109"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03109_1.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569155/wnc_parts/Dorman_03109/03109_web_23952ceb05.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 03109 Exhaust Flange Stud and Nut Dorman 03109"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569156/wnc_parts/Dorman_03109/03109_web_076f9951ce.jpg",
+      "is_primary": false,
+      "order": 4,
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 03109 Exhaust Flange Stud and Nut Dorman 03109"
     }
   ],
@@ -153,5 +160,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.060345+00:00"
+  "updated_at": "2026-11-25T01:14:59.819440+00:00"
 }

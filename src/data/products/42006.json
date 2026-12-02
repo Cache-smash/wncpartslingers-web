@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-42006",
-  "ebay_item_id": null,
+  "ebay_item_id": "314868700600",
   "interchanges": [],
   "fitments": [
     {
@@ -1086,24 +1086,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42006-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569164/wnc_parts/Dorman_42006/42006_web_1f13f2c884.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42006 Dorman Help 42006 14mm Tapered Spark Plug Adapter(s) Set of 2 NEW Pair"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42006-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569164/wnc_parts/Dorman_42006/42006_web_bcb3b5911a.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 42006 Dorman Help 42006 14mm Tapered Spark Plug Adapter(s) Set of 2 NEW Pair"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/42006_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 42006 Dorman Help 42006 14mm Tapered Spark Plug Adapter(s) Set of 2 NEW Pair"
     }
   ],
@@ -1125,5 +1118,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.973880+00:00"
+  "updated_at": "2026-11-25T01:14:59.717195+00:00"
 }

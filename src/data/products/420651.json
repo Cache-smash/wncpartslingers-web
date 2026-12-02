@@ -1,0 +1,44 @@
+{
+  "brand": "Dorman / Help!",
+  "mpn": "42065-1",
+  "clean_mpn": "420651",
+  "title": "Dorman Help 42065 1/2\" PCV Grommet for 1968-97 Ford Lincoln Mercury C8AZ-6A892-A",
+  "slug": "dorman-help-42065-1",
+  "upc": null,
+  "epid": null,
+  "description_markdown": "Authentic Dorman / Help! part 42065-1. New Old Stock factory hardware, precision inspected and ready to ship.",
+  "description_html": null,
+  "category_breadcrumb": "PCV & Rubber Grommets",
+  "store_category": "PCV & Rubber Grommets",
+  "department": "PCV & Rubber Grommets",
+  "condition_badge": "NOS (New Old Stock)",
+  "price": 11.5,
+  "quantity": 3,
+  "is_in_stock": true,
+  "sku": "42065-1",
+  "ebay_item_id": "318665977202",
+  "interchanges": [],
+  "fitments": [],
+  "media": [
+    {
+      "url": "https://images.unsplash.com/photo-1763848843613-f8c2ca3a31a1?auto=format&fit=crop&w=900&q=85",
+      "is_primary": true,
+      "order": 0,
+      "media_source": "placeholder",
+      "alt_text": "Dorman / Help! 42065-1"
+    }
+  ],
+  "specifications": {},
+  "shipping": {
+    "weight_major_lbs": 0,
+    "weight_minor_oz": 6,
+    "total_weight_oz": 6,
+    "package_type": "Package/Thick Envelope"
+  },
+  "is_published": true,
+  "data_sources": [
+    "inventory_reference_sheet",
+    "wnc_parts_master"
+  ],
+  "updated_at": "2026-11-25T01:14:59.902724+00:00"
+}

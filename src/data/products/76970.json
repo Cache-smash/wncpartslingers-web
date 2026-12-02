@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-76970",
-  "ebay_item_id": null,
+  "ebay_item_id": "318386231608",
   "interchanges": [],
   "fitments": [
     {
@@ -46,31 +46,45 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76970-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795550089/wnc_parts/Dorman_Help_76970/76970_1.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76970 Dorman Help 76970 OER Window Crank Handle 1978-81 Honda Accord Civic & Prelude"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76970-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795550090/wnc_parts/Dorman_Help_76970/76970_2.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76970 Dorman Help 76970 OER Window Crank Handle 1978-81 Honda Accord Civic & Prelude"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76970-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795550092/wnc_parts/Dorman_Help_76970/76970_3.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76970 Dorman Help 76970 OER Window Crank Handle 1978-81 Honda Accord Civic & Prelude"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76970_1.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569207/wnc_parts/Dorman_Help_76970/76970_web_677af03e8f.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 76970 Dorman Help 76970 OER Window Crank Handle 1978-81 Honda Accord Civic & Prelude"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569207/wnc_parts/Dorman_Help_76970/76970_web_0d3b8f3115.jpg",
+      "is_primary": false,
+      "order": 4,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 76970 Dorman Help 76970 OER Window Crank Handle 1978-81 Honda Accord Civic & Prelude"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569207/wnc_parts/Dorman_Help_76970/76970_web_d26e622b23.jpg",
+      "is_primary": false,
+      "order": 5,
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76970 Dorman Help 76970 OER Window Crank Handle 1978-81 Honda Accord Civic & Prelude"
     }
   ],
@@ -94,5 +108,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.182224+00:00"
+  "updated_at": "2026-11-25T01:14:59.939013+00:00"
 }

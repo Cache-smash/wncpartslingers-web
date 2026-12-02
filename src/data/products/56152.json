@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-56152",
-  "ebay_item_id": null,
+  "ebay_item_id": "316405579023",
   "interchanges": [],
   "fitments": [
     {
@@ -30,24 +30,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/56152-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569173/wnc_parts/Dorman_56152/56152_web_28838b1041.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 56152 HVAC Heater Hose Fitting Connector 3/8\" Hose x 5/8\" NPT Dorman Help 56152"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/56152-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569173/wnc_parts/Dorman_56152/56152_web_4d7f130332.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 56152 HVAC Heater Hose Fitting Connector 3/8\" Hose x 5/8\" NPT Dorman Help 56152"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/56152_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 56152 HVAC Heater Hose Fitting Connector 3/8\" Hose x 5/8\" NPT Dorman Help 56152"
     }
   ],
@@ -88,5 +81,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.995339+00:00"
+  "updated_at": "2026-11-25T01:14:59.745399+00:00"
 }

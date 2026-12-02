@@ -16,92 +16,92 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "83243-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318819233743",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://i.ebayimg.com/images/g/YIsAAeSwe5tp4rp1/s-l225.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569208/wnc_parts/Dorman_Help_83243/83243_web_c6e1b0f375.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 83243 Dorman 83243 Steering Column Shift Collar 1965-77 Ford F-100, F-250, Bronco"
     },
     {
-      "url": "https://i.ebayimg.com/images/g/5igAAeSwZqJp4saC/s-l225.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569208/wnc_parts/Dorman_Help_83243/83243_web_f41fc342d0.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 83243 Dorman 83243 Steering Column Shift Collar 1965-77 Ford F-100, F-250, Bronco"
     },
     {
-      "url": "https://i.ebayimg.com/images/g/R3cAAOSwfVZkuenw/s-l225.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569208/wnc_parts/Dorman_Help_83243/83243_web_f4582b1072.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 83243 Dorman 83243 Steering Column Shift Collar 1965-77 Ford F-100, F-250, Bronco"
     },
     {
-      "url": "https://i.ebayimg.com/images/g/heQAAOSw9ltkh5Cy/s-l225.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569208/wnc_parts/Dorman_Help_83243/83243_web_b9444b2550.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 83243 Dorman 83243 Steering Column Shift Collar 1965-77 Ford F-100, F-250, Bronco"
     },
     {
-      "url": "https://i.ebayimg.com/images/g/fDMAAeSwAaFp4saB/s-l225.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569208/wnc_parts/Dorman_Help_83243/83243_web_f8f4b6c850.jpg",
       "is_primary": false,
       "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 83243 Dorman 83243 Steering Column Shift Collar 1965-77 Ford F-100, F-250, Bronco"
     },
     {
-      "url": "https://i.ebayimg.com/images/g/MXEAAOSw81tkh5Cy/s-l225.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569209/wnc_parts/Dorman_Help_83243/83243_web_bacbc65a26.jpg",
       "is_primary": false,
       "order": 5,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 83243 Dorman 83243 Steering Column Shift Collar 1965-77 Ford F-100, F-250, Bronco"
     },
     {
-      "url": "https://i.ebayimg.com/images/g/qkIAAeSwE2Fp4saC/s-l225.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569208/wnc_parts/Dorman_Help_83243/83243_web_f44e751d5a.jpg",
       "is_primary": false,
       "order": 6,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 83243 Dorman 83243 Steering Column Shift Collar 1965-77 Ford F-100, F-250, Bronco"
     },
     {
-      "url": "https://i.ebayimg.com/images/g/O48AAOSwk~Vkh5Cy/s-l225.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569209/wnc_parts/Dorman_Help_83243/83243_web_86e8df1889.jpg",
       "is_primary": false,
       "order": 7,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 83243 Dorman 83243 Steering Column Shift Collar 1965-77 Ford F-100, F-250, Bronco"
     },
     {
-      "url": "https://i.ebayimg.com/images/g/2cgAAOSwUWdkuenx/s-l225.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569209/wnc_parts/Dorman_Help_83243/83243_web_a2394890f4.jpg",
       "is_primary": false,
       "order": 8,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 83243 Dorman 83243 Steering Column Shift Collar 1965-77 Ford F-100, F-250, Bronco"
     },
     {
-      "url": "https://i.ebayimg.com/images/g/LY4AAeSwNw1p4saB/s-l225.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569209/wnc_parts/Dorman_Help_83243/83243_web_70117b92c9.jpg",
       "is_primary": false,
       "order": 9,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 83243 Dorman 83243 Steering Column Shift Collar 1965-77 Ford F-100, F-250, Bronco"
     },
     {
-      "url": "https://i.ebayimg.com/images/g/i7IAAOSwS2lkh5Cy/s-l225.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569209/wnc_parts/Dorman_Help_83243/83243_web_90ef747234.jpg",
       "is_primary": false,
       "order": 10,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 83243 Dorman 83243 Steering Column Shift Collar 1965-77 Ford F-100, F-250, Bronco"
     },
     {
-      "url": "https://i.ebayimg.com/images/g/QrcAAeSwpFxp4rp2/s-l225.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569209/wnc_parts/Dorman_Help_83243/83243_web_b070424ec1.jpg",
       "is_primary": false,
       "order": 11,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 83243 Dorman 83243 Steering Column Shift Collar 1965-77 Ford F-100, F-250, Bronco"
     }
   ],
@@ -117,5 +117,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.101093+00:00"
+  "updated_at": "2026-11-25T01:14:59.861054+00:00"
 }

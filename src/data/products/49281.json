@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "DORMAN 49281",
-  "ebay_item_id": null,
+  "ebay_item_id": "318140803492",
   "interchanges": [],
   "fitments": [
     {
@@ -62,24 +62,17 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/49281-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569198/wnc_parts/Dorman_Help_49281/49281_web_96890caf82.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 49281 Dorman Help 49281 Turn Signal Arm 1970-81 Chevy Camaro Chrome Lever W/O Cruise"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/49281-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569198/wnc_parts/Dorman_Help_49281/49281_web_d52e39e2ee.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
-      "alt_text": "Dorman 49281 Dorman Help 49281 Turn Signal Arm 1970-81 Chevy Camaro Chrome Lever W/O Cruise"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/49281_1.jpg",
-      "is_primary": false,
-      "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 49281 Dorman Help 49281 Turn Signal Arm 1970-81 Chevy Camaro Chrome Lever W/O Cruise"
     }
   ],
@@ -149,5 +142,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.022702+00:00"
+  "updated_at": "2026-11-25T01:14:59.775568+00:00"
 }

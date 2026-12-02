@@ -9,14 +9,14 @@
   "description_markdown": "table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid #ddd; padding: 8px; } th { background-color: #f2f2f2; text-align: left; } Product Description This PCV valve grommet is designed to match the fit and function of the original grommet on specified vehicles, and is engineered for durability and reliable performance. Direct replacement - this PCV valve grommet is designed to match the fit and function of the original grommet on specified vehicles Restores functionality - this grommet is made to fit and fully restore part functionality after the original grommet fails Durable construction - this part is made from quality materials to ensure reliable performance and long service life Trustworthy quality - backed by team of product experts in the United States and more than a century of automotive experience Detailed Applications Year Make Model Configuration Positions Application Notes 1996 Chrysler Concorde V6 201 3.3L (3301cc) Elbow to Valve Cover 1996 Chrysler Grand Voyager (Mexico) V6 231 3.8L (3778cc) Elbow to Valve Cover 1996 Chrysler Intrepid V6 201 3.3L (3301cc) Elbow to Valve Cover 1996 Chrysler Town and Country V6 201 3.3L (3301cc) Elbow to Valve Cover 1996 Chrysler Town and Country V6 231 3.8L (3778cc) Elbow to Valve Cover 1996 Chrysler Voyager (Mexico) V6 201 3.3L (3301cc) Elbow to Valve Cover 1996 Dodge Caravan V6 201 3.3L (3301cc) Elbow to Valve Cover 1996 Dodge Caravan V6 231 3.8L (3778cc) Elbow to Valve Cover 1996 Dodge Grand Caravan V6 201 3.3L (3301cc) Elbow to Valve Cover 1996 Dodge Grand Caravan V6 231 3.8L (3778cc) Elbow to Valve Cover 1996 Dodge Intrepid V6 201 3.3L (3301cc) Elbow to Valve Cover 1996 Plymouth Grand Voyager V6 201 3.3L (3301cc) Elbow to Valve Cover 1996 Plymouth Grand Voyager V6 231 3.8L (3778cc) Elbow to Valve Cover 1996 Plymouth Voyager V6 201 3.3L (3301cc) Elbow to Valve Cover 1995 Chrysler Concorde V6 201 3.3L (3301cc) Elbow to Valve Cover 1995 Chrysler Grand Voyager (Mexico) V6 231 3.8L (3778cc) Elbow t",
   "description_html": null,
   "category_breadcrumb": "eBay Motors > Parts & Accessories > Car & Truck Parts & Accessories > Air & Fuel Delivery > Other Air & Fuel Delivery",
-  "store_category": "Other / General Parts",
-  "department": "Other / General Parts",
+  "store_category": "PCV & Rubber Grommets",
+  "department": "PCV & Rubber Grommets",
   "condition_badge": "NOS (New Old Stock)",
   "price": 9.25,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "42064-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318665977197",
   "interchanges": [],
   "fitments": [
     {
@@ -422,31 +422,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42064-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569168/wnc_parts/Dorman_42064/42064_web_98490cee21.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 42064 PCV Valve Grommet Dorman 42064"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42064-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569168/wnc_parts/Dorman_42064/42064_web_da8cd13c6b.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 42064 PCV Valve Grommet Dorman 42064"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/42064-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569168/wnc_parts/Dorman_42064/42064_web_3d634992af.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 42064 PCV Valve Grommet Dorman 42064"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/42064_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 42064 PCV Valve Grommet Dorman 42064"
     }
   ],
@@ -484,5 +477,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.072902+00:00"
+  "updated_at": "2026-11-25T01:14:59.902724+00:00"
 }

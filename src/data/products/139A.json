@@ -2,7 +2,7 @@
   "brand": "Yankee",
   "mpn": "139A",
   "clean_mpn": "139A",
-  "title": "Set of 4 - Yankee Armored Flange Style Reflector 100% Aluminum Housing AMBER USA",
+  "title": "Yankee Armored Flange Style Reflector 100% Aluminum Housing AMBER Made USA NOS",
   "slug": "yankee-139a",
   "upc": null,
   "epid": null,
@@ -12,11 +12,11 @@
   "store_category": "Reflectors",
   "department": "Reflectors",
   "condition_badge": "NOS (New Old Stock)",
-  "price": 30.0,
+  "price": 8.5,
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-139A",
-  "ebay_item_id": null,
+  "ebay_item_id": "318716187297",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -40,5 +40,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.146874+00:00"
+  "updated_at": "2026-11-25T01:14:59.913880+00:00"
 }

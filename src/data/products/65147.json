@@ -16,22 +16,15 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "65147-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318676634500",
   "interchanges": [],
   "fitments": [],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/090-052-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569176/wnc_parts/Dorman_65147/65147_web_865d0fba9c.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 65147 Dorman Engine Oil Drain Plug 65147 1/2-20 Thread 9/16 In Head"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/65147_1.jpg",
-      "is_primary": false,
-      "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 65147 Dorman Engine Oil Drain Plug 65147 1/2-20 Thread 9/16 In Head"
     }
   ],
@@ -118,5 +111,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.954585+00:00"
+  "updated_at": "2026-11-25T01:14:59.684084+00:00"
 }

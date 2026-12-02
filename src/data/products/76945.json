@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-76945",
-  "ebay_item_id": null,
+  "ebay_item_id": "315047754000",
   "interchanges": [],
   "fitments": [
     {
@@ -86,31 +86,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76945-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569180/wnc_parts/Dorman_76945/76945_web_b79fe3055c.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76945 Dorman 76945 OER Window Crank Handle(s) for 1990-2002 Chevy Kodiak GMC Topkick"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76945-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569180/wnc_parts/Dorman_76945/76945_web_ec3de30024.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76945 Dorman 76945 OER Window Crank Handle(s) for 1990-2002 Chevy Kodiak GMC Topkick"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76945-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569180/wnc_parts/Dorman_76945/76945_web_0aa038eb58.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 76945 Dorman 76945 OER Window Crank Handle(s) for 1990-2002 Chevy Kodiak GMC Topkick"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/76945_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76945 Dorman 76945 OER Window Crank Handle(s) for 1990-2002 Chevy Kodiak GMC Topkick"
     }
   ],
@@ -134,5 +127,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.180716+00:00"
+  "updated_at": "2026-11-25T01:14:59.934370+00:00"
 }

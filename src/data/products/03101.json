@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "HELP-03101",
-  "ebay_item_id": null,
+  "ebay_item_id": "318667769283",
   "interchanges": [],
   "fitments": [
     {
@@ -38,31 +38,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03101-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569155/wnc_parts/Dorman_03101/03101_web_6f2a4977a0.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 03101 Dorman 03101 Exhaust Manifold Flange Stud Kit 1982-92 Z28 IROC-Z GTA 350 305 V8"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03101-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569155/wnc_parts/Dorman_03101/03101_web_2f77f1c383.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 03101 Dorman 03101 Exhaust Manifold Flange Stud Kit 1982-92 Z28 IROC-Z GTA 350 305 V8"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/03101-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569155/wnc_parts/Dorman_03101/03101_web_6d3218b2c2.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 03101 Dorman 03101 Exhaust Manifold Flange Stud Kit 1982-92 Z28 IROC-Z GTA 350 305 V8"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/03101_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 03101 Dorman 03101 Exhaust Manifold Flange Stud Kit 1982-92 Z28 IROC-Z GTA 350 305 V8"
     }
   ],
@@ -88,5 +81,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.060345+00:00"
+  "updated_at": "2026-11-25T01:14:59.819440+00:00"
 }

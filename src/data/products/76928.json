@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-76928",
-  "ebay_item_id": null,
+  "ebay_item_id": "318385222409",
   "interchanges": [],
   "fitments": [
     {
@@ -254,31 +254,24 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76928-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569179/wnc_parts/Dorman_76928/76928_web_296ae25425.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76928 Dorman Help 76928 OER Window Crank Handle for 1973-81 Ford Lincoln Mercury Truck"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76928-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569179/wnc_parts/Dorman_76928/76928_web_278dffdfc2.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76928 Dorman Help 76928 OER Window Crank Handle for 1973-81 Ford Lincoln Mercury Truck"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76928-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569180/wnc_parts/Dorman_76928/76928_web_1f5513b6b9.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
-      "alt_text": "Dorman/Help 76928 Dorman Help 76928 OER Window Crank Handle for 1973-81 Ford Lincoln Mercury Truck"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/76928_1.jpg",
-      "is_primary": false,
-      "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76928 Dorman Help 76928 OER Window Crank Handle for 1973-81 Ford Lincoln Mercury Truck"
     }
   ],
@@ -302,5 +295,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.179361+00:00"
+  "updated_at": "2026-11-25T01:14:59.934370+00:00"
 }

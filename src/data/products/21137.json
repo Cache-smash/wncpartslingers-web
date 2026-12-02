@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "WNC-21137",
-  "ebay_item_id": null,
+  "ebay_item_id": "318869322495",
   "interchanges": [],
   "fitments": [
     {
@@ -635,24 +635,17 @@
       "alt_text": "Dorman 21137 Dorman 21137 Drum Brake Bar Parking Brake Strut for 1974-94 Ford Mercury RH NOS"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/21137-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569161/wnc_parts/Dorman_21137/21137_web_74cda820d1.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 21137 Dorman 21137 Drum Brake Bar Parking Brake Strut for 1974-94 Ford Mercury RH NOS"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/21137-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569161/wnc_parts/Dorman_21137/21137_web_6fad4e5e32.jpg",
       "is_primary": false,
       "order": 4,
-      "media_source": "user_upload",
-      "alt_text": "Dorman 21137 Dorman 21137 Drum Brake Bar Parking Brake Strut for 1974-94 Ford Mercury RH NOS"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/21137_1.jpg",
-      "is_primary": false,
-      "order": 5,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman 21137 Dorman 21137 Drum Brake Bar Parking Brake Strut for 1974-94 Ford Mercury RH NOS"
     }
   ],
@@ -861,5 +854,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.013007+00:00"
+  "updated_at": "2026-11-25T01:14:59.767300+00:00"
 }

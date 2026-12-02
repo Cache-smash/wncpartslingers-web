@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "DOR-76997",
-  "ebay_item_id": null,
+  "ebay_item_id": "318705938678",
   "interchanges": [],
   "fitments": [
     {
@@ -30,24 +30,45 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76997-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1790294188/wnc_parts/Dorman_Help_76997/76997_1.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76997 Peterbilt 320 330 335 337 340 357 362 365 OER Window Crank Handle Dorman 76997"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76997-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1790294189/wnc_parts/Dorman_Help_76997/76997_2.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76997 Peterbilt 320 330 335 337 340 357 362 365 OER Window Crank Handle Dorman 76997"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/76997-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1790294190/wnc_parts/Dorman_Help_76997/76997_3.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 76997 Peterbilt 320 330 335 337 340 357 362 365 OER Window Crank Handle Dorman 76997"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569208/wnc_parts/Dorman_Help_76997/76997_web_7713f06392.jpg",
+      "is_primary": false,
+      "order": 3,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 76997 Peterbilt 320 330 335 337 340 357 362 365 OER Window Crank Handle Dorman 76997"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569208/wnc_parts/Dorman_Help_76997/76997_web_89ddd3409e.jpg",
+      "is_primary": false,
+      "order": 4,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 76997 Peterbilt 320 330 335 337 340 357 362 365 OER Window Crank Handle Dorman 76997"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569208/wnc_parts/Dorman_Help_76997/76997_web_db68494150.jpg",
+      "is_primary": false,
+      "order": 5,
+      "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76997 Peterbilt 320 330 335 337 340 357 362 365 OER Window Crank Handle Dorman 76997"
     }
   ],
@@ -71,5 +92,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:55.183382+00:00"
+  "updated_at": "2026-11-25T01:14:59.939013+00:00"
 }

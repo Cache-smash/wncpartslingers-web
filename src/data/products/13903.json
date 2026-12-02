@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "Dorman-13903",
-  "ebay_item_id": null,
+  "ebay_item_id": "316962561023",
   "interchanges": [],
   "fitments": [
     {
@@ -38,38 +38,31 @@
   ],
   "media": [
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/484-146.1-003.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569158/wnc_parts/Dorman_13903/13903_web_46d91af404.jpg",
       "is_primary": true,
       "order": 0,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 13903 Dorman 13903 Brake Bleeder Screw(s) 5/16-24 X 1 In. - 1970-82 Chevrolet Corvette"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/484-146.1-002.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569158/wnc_parts/Dorman_13903/13903_web_9826a8b08e.jpg",
       "is_primary": false,
       "order": 1,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 13903 Dorman 13903 Brake Bleeder Screw(s) 5/16-24 X 1 In. - 1970-82 Chevrolet Corvette"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/484-146.1-001.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569158/wnc_parts/Dorman_13903/13903_web_ba344e3d32.jpg",
       "is_primary": false,
       "order": 2,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 13903 Dorman 13903 Brake Bleeder Screw(s) 5/16-24 X 1 In. - 1970-82 Chevrolet Corvette"
     },
     {
-      "url": "https://static.dormanproducts.com/images/product/medium/484-146.1-007.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569158/wnc_parts/Dorman_13903/13903_web_20d58cbceb.jpg",
       "is_primary": false,
       "order": 3,
-      "media_source": "user_upload",
-      "alt_text": "Dorman Help 13903 Dorman 13903 Brake Bleeder Screw(s) 5/16-24 X 1 In. - 1970-82 Chevrolet Corvette"
-    },
-    {
-      "url": "https://static.dormanproducts.com/images/product/medium/13903_1.jpg",
-      "is_primary": false,
-      "order": 4,
-      "media_source": "user_upload",
+      "media_source": "cloudinary",
       "alt_text": "Dorman Help 13903 Dorman 13903 Brake Bleeder Screw(s) 5/16-24 X 1 In. - 1970-82 Chevrolet Corvette"
     }
   ],
@@ -93,5 +86,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.914251+00:00"
+  "updated_at": "2026-11-25T01:14:59.638234+00:00"
 }

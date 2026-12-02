@@ -16,7 +16,7 @@
   "quantity": 3,
   "is_in_stock": true,
   "sku": "65270-1",
-  "ebay_item_id": null,
+  "ebay_item_id": "318688431361",
   "interchanges": [],
   "fitments": [],
   "media": [
@@ -66,5 +66,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-10-06T21:40:54.958585+00:00"
+  "updated_at": "2026-11-25T01:14:59.692438+00:00"
 }
