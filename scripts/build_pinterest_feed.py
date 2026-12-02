@@ -114,7 +114,28 @@ def clean_brand(title: str) -> str:
             return b
     return "WNCPARTSLINGERS"
 
+def load_product_lookup() -> dict[str, tuple[str, str]]:
+    """Map ebay_item_id -> (brand, canonical_slug) from src/data/products.json."""
+    products_path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "products.json")
+    lookup: dict[str, tuple[str, str]] = {}
+    if not os.path.exists(products_path):
+        return lookup
+    try:
+        with open(products_path, "r", encoding="utf-8") as f:
+            for p in json.load(f):
+                eid = str(p.get("ebay_item_id") or "").strip()
+                if not eid:
+                    continue
+                brand = str(p.get("brand") or "").strip()
+                slug = str(p.get("clean_mpn") or p.get("mpn") or eid).strip()
+                lookup[eid] = (brand, slug)
+    except Exception:
+        pass
+    return lookup
+
+
 def generate_tsv(items: list[dict], output_path: str):
+    product_lookup = load_product_lookup()
     fieldnames = [
         "id",
         "title",
@@ -136,10 +157,11 @@ def generate_tsv(items: list[dict], output_path: str):
             item_id = it["item_id"]
             title = it["title"]
             price_str = f"{it['price']:.2f} USD"
-            # Canonical link on claimed domain pointing to part or redirect
-            link = f"https://wncpartslingers.com/parts/{item_id}"
+            matched_brand, canonical_slug = product_lookup.get(str(item_id), ("", str(item_id)))
+            # Canonical link on claimed domain
+            link = f"https://wncpartslingers.com/parts/{canonical_slug}/"
             image_link = it["image_url"] or "https://wncpartslingers.com/favicon.svg"
-            brand = clean_brand(title)
+            brand = matched_brand or clean_brand(title)
             desc = f"Authentic New Old Stock (NOS) / OEM component: {title}. Dispatched within 24 hours with automatic combined shipping from WNCPARTSLINGERS in Hendersonville, NC."
             
             writer.writerow([

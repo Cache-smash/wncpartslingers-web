@@ -1,0 +1,78 @@
+---
+// src/pages/brands/index.astro - All NOS Automotive Brands Directory
+import '../../styles/global.css';
+import PostHog from '../../components/PostHog.astro';
+import { getBrandGroups } from '../../lib/catalog';
+
+const brands = getBrandGroups();
+const canonicalUrl = 'https://wncpartslingers.com/brands/';
+
+const collectionJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'NOS Automotive Brands | WNCPARTSLINGERS',
+  url: canonicalUrl,
+  description: `Browse ${brands.length} genuine New Old Stock (NOS) and vintage automotive parts brands stocked by WNCPARTSLINGERS.`,
+};
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOS Automotive Brands ({brands.length}) | WNCPARTSLINGERS</title>
+    <meta name="description" content={`Browse ${brands.length} genuine New Old Stock (NOS) automotive manufacturers including Dorman Help, Grote, TRW, MOOG, ACDelco, and Dietz.`} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" type="application/rss+xml" title="WNCPARTSLINGERS NOS Parts Feed" href="https://wncpartslingers.com/rss.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:title" content="NOS Automotive Brands | WNCPARTSLINGERS" />
+    <meta property="og:image" content="https://wncpartslingers.com/og-banner.jpg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <script type="application/ld+json" set:html={JSON.stringify(collectionJsonLd)} />
+    <PostHog />
+</head>
+<body>
+    <header class="navbar">
+        <a href="/" class="logo"><span class="highlight">WNC</span>PARTSLINGERS</a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/#catalog">Catalog</a></li>
+                <li><a href="/brands/" class="active">Brands</a></li>
+                <li><a href="/categories/">Categories</a></li>
+                <li><a href="/about/">About</a></li>
+                <li><a href="/shipping/">Shipping</a></li>
+                <li><a href="/returns/">Returns</a></li>
+                <li><a href="/contact/">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <a href="https://www.ebay.com/str/wncpartslingers" target="_blank" rel="noopener" class="btn-primary">
+                <i class="fa-solid fa-store"></i> eBay Storefront
+            </a>
+        </div>
+    </header>
+
+    <main class="pdp-container">
+        <span class="tagline">// MANUFACTURER DIRECTORY</span>
+        <h1 style="font-size: 2.3rem; font-weight: 800; margin-bottom: 10px;">Shop NOS Parts by Brand</h1>
+        <p style="color: var(--text-muted); margin-bottom: 32px;">Browse {brands.length} verified OEM and vintage aftermarket manufacturers in stock in Hendersonville, NC.</p>
+
+        <div class="hub-grid">
+            {brands.map((b) => (
+                <a href={`/brands/${b.slug}/`} class="hub-card">
+                    <span>{b.name}</span>
+                    <span class="spec">{b.count} {b.count === 1 ? 'Part' : 'Parts'}</span>
+                </a>
+            ))}
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 WNCPARTSLINGERS. · <a href="/brands/">Brands</a> · <a href="/categories/">Categories</a> · <a href="/about/">About Us</a> · <a href="/shipping/">Shipping Policy</a> · <a href="/returns/">Return Policy</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a> · <a href="/contact/">Contact Us</a></p>
+    </footer>
+</body>
+</html>

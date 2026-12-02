@@ -3,9 +3,47 @@
 import '../styles/global.css';
 import activeItems from '../data/active_ebay_items.json';
 import PostHog from '../components/PostHog.astro';
+import { getEbayItemMap, getBrandGroups, getCategoryGroups } from '../lib/catalog';
+
+const ebayMap = getEbayItemMap();
+const canonicalCatalogItems = (activeItems as any[]).map((item) => {
+  const matched = item?.item_id ? ebayMap.get(String(item.item_id)) : undefined;
+  return {
+    ...item,
+    canonical_key: matched ? matched.canonicalKey : String(item.item_id),
+  };
+});
 
 // Take the first 48 items for initial server-side render, full list available for client search
-const initialItems = activeItems.slice(0, 48);
+const initialItems = canonicalCatalogItems.slice(0, 48);
+const topCategories = getCategoryGroups().slice(0, 8);
+const topBrands = getBrandGroups().filter((b) => b.slug !== 'other-unbranded').slice(0, 8);
+
+const storeJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'AutoPartsStore',
+  name: 'WNCPARTSLINGERS',
+  url: 'https://wncpartslingers.com/',
+  image: 'https://wncpartslingers.com/og-banner.jpg',
+  description: 'Authentic New Old Stock (NOS) automotive parts, vintage restoration hardware, and factory components. Warehouse direct from Hendersonville, NC.',
+  telephone: '+1-828-671-0816',
+  email: 'parts@wncpartslingers.com',
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Hendersonville',
+    addressRegion: 'NC',
+    postalCode: '28792',
+    addressCountry: 'US',
+  },
+  sameAs: ['https://www.ebay.com/str/wncpartslingers'],
+};
+
+const websiteJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'WNCPARTSLINGERS',
+  url: 'https://wncpartslingers.com/',
+};
 ---
 
 <!DOCTYPE html>
@@ -15,6 +53,9 @@ const initialItems = activeItems.slice(0, 48);
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WNCPARTSLINGERS | NOS & Vintage Automotive Components</title>
     <meta name="description" content="Authentic New Old Stock (NOS) automotive parts, vintage restoration hardware, and factory components. Warehouse direct from Hendersonville, NC." />
+    <link rel="canonical" href="https://wncpartslingers.com/" />
+    <link rel="alternate" type="application/rss+xml" title="WNCPARTSLINGERS NOS Parts Feed" href="https://wncpartslingers.com/rss.xml" />
+
     <!-- Open Graph & Social / SMS Previews -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://wncpartslingers.com/" />
@@ -38,6 +79,8 @@ const initialItems = activeItems.slice(0, 48);
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <script type="application/ld+json" set:html={JSON.stringify(storeJsonLd)} />
+    <script type="application/ld+json" set:html={JSON.stringify(websiteJsonLd)} />
     <PostHog />
 </head>
 <body>
@@ -51,10 +94,12 @@ const initialItems = activeItems.slice(0, 48);
             <ul class="nav-links">
                 <li><a href="#home" class="active">Home</a></li>
                 <li><a href="#catalog">Catalog</a></li>
-                <li><a href="/about">About</a></li>
-                <li><a href="/shipping">Shipping</a></li>
-                <li><a href="/returns">Returns</a></li>
-                <li><a href="/contact">Contact</a></li>
+                <li><a href="/brands/">Brands</a></li>
+                <li><a href="/categories/">Categories</a></li>
+                <li><a href="/about/">About</a></li>
+                <li><a href="/shipping/">Shipping</a></li>
+                <li><a href="/returns/">Returns</a></li>
+                <li><a href="/contact/">Contact</a></li>
                 <li><a href="https://www.ebay.com/str/wncpartslingers" target="_blank" rel="noopener">eBay Store</a></li>
             </ul>
         </nav>
@@ -68,12 +113,12 @@ const initialItems = activeItems.slice(0, 48);
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-content">
-            <span class="tagline">// PRECISION VINTAGE & NOS</span>
+            <span class="tagline">// PRECISION VINTAGE &amp; NOS</span>
             <h1>Authentic Automotive <br><span class="highlight">Component Inventory</span></h1>
             <p>High-velocity e-commerce specializing in genuine New Old Stock (NOS) automotive parts, vintage restoration hardware, and rare factory components. Dispatched within 24 hours from Hendersonville, NC.</p>
             <div class="hero-buttons">
                 <a href="#catalog" class="btn-primary">
-                    <i class="fa-solid fa-boxes-stacked"></i> Browse Catalog ({activeItems.length} Parts)
+                    <i class="fa-solid fa-boxes-stacked"></i> Browse Catalog ({canonicalCatalogItems.length} Parts)
                 </a>
                 <a href="https://www.ebay.com/str/wncpartslingers" target="_blank" rel="noopener" class="btn-secondary">
                     <i class="fa-solid fa-arrow-up-right-from-square"></i> eBay Store
@@ -88,22 +133,22 @@ const initialItems = activeItems.slice(0, 48);
             <div>
                 <i class="fa-solid fa-truck-fast" style="color: var(--accent-neon); font-size: 1.5rem; margin-bottom: 8px;"></i>
                 <h4 style="font-size: 0.95rem; margin-bottom: 4px; color: var(--text-main);">24-Hour Dispatch</h4>
-                <p style="font-size: 0.8rem; color: var(--text-muted); margin: 0;">Dispatched daily from Hendersonville, NC (<a href="/shipping" style="color: var(--accent-neon);">Shipping Policy</a>)</p>
+                <p style="font-size: 0.8rem; color: var(--text-muted); margin: 0;">Dispatched daily from Hendersonville, NC (<a href="/shipping/" style="color: var(--accent-neon);">Shipping Policy</a>)</p>
             </div>
             <div>
                 <i class="fa-solid fa-shield-halved" style="color: var(--accent-neon); font-size: 1.5rem; margin-bottom: 8px;"></i>
                 <h4 style="font-size: 0.95rem; margin-bottom: 4px; color: var(--text-main);">30-Day Money-Back Returns</h4>
-                <p style="font-size: 0.8rem; color: var(--text-muted); margin: 0;">Hassle-free 30-day return window (<a href="/returns" style="color: var(--accent-neon);">Return Policy</a>)</p>
+                <p style="font-size: 0.8rem; color: var(--text-muted); margin: 0;">Hassle-free 30-day return window (<a href="/returns/" style="color: var(--accent-neon);">Return Policy</a>)</p>
             </div>
             <div>
                 <i class="fa-solid fa-certificate" style="color: var(--accent-neon); font-size: 1.5rem; margin-bottom: 8px;"></i>
                 <h4 style="font-size: 0.95rem; margin-bottom: 4px; color: var(--text-main);">Authentic NOS Guarantee</h4>
-                <p style="font-size: 0.8rem; color: var(--text-muted); margin: 0;">Verified uncirculated OEM parts (<a href="/about" style="color: var(--accent-neon);">About Us</a>)</p>
+                <p style="font-size: 0.8rem; color: var(--text-muted); margin: 0;">Verified uncirculated OEM parts (<a href="/about/" style="color: var(--accent-neon);">About Us</a>)</p>
             </div>
             <div>
                 <i class="fa-solid fa-headset" style="color: var(--accent-neon); font-size: 1.5rem; margin-bottom: 8px;"></i>
                 <h4 style="font-size: 0.95rem; margin-bottom: 4px; color: var(--text-main);">Live Fitment Support</h4>
-                <p style="font-size: 0.8rem; color: var(--text-muted); margin: 0;">Direct technician assistance (<a href="/contact" style="color: var(--accent-neon);">Contact Desk</a>)</p>
+                <p style="font-size: 0.8rem; color: var(--text-muted); margin: 0;">Direct technician assistance (<a href="/contact/" style="color: var(--accent-neon);">Contact Desk</a>)</p>
             </div>
         </div>
     </section>
@@ -117,30 +162,50 @@ const initialItems = activeItems.slice(0, 48);
 
         <div class="search-container">
             <i class="fa-solid fa-magnifying-glass search-icon"></i>
-            <input 
-                type="text" 
-                id="catalog-search" 
-                class="search-input" 
-                placeholder="Search by part name, MPN, brand, or number..." 
+            <input
+                type="text"
+                id="catalog-search"
+                class="search-input"
+                placeholder="Search by part name, MPN, brand, or number..."
             />
+        </div>
+
+        <div class="hub-bar" aria-label="Browse by Category and Brand">
+            {topCategories.map((c) => (
+                <a href={`/categories/${c.slug}/`} class="hub-pill">
+                    <span>{c.name}</span>
+                    <span class="hub-pill-count">{c.count}</span>
+                </a>
+            ))}
+            <a href="/categories/" class="hub-pill" style="border-color: var(--accent-neon); color: var(--accent-neon);">All Categories &rarr;</a>
+        </div>
+
+        <div class="hub-bar" aria-label="Browse Top Brands" style="margin-top: -18px;">
+            {topBrands.map((b) => (
+                <a href={`/brands/${b.slug}/`} class="hub-pill">
+                    <span>{b.name}</span>
+                    <span class="hub-pill-count">{b.count}</span>
+                </a>
+            ))}
+            <a href="/brands/" class="hub-pill" style="border-color: var(--accent-neon); color: var(--accent-neon);">All Brands &rarr;</a>
         </div>
 
         <div class="parts-grid" id="parts-grid">
             {initialItems.map((item) => (
                 <div class="part-card" data-title={item.title.toLowerCase()} data-sku={(item.sku || '').toLowerCase()}>
                     <div class="part-image-wrap">
-                        <img 
-                            src={item.image_url} 
-                            alt={item.title} 
-                            loading="lazy" 
-                            onerror="this.src='https://placehold.co/400x400/181b22/f5f6f8?text=NOS+Part'" 
+                        <img
+                            src={item.image_url}
+                            alt={item.title}
+                            loading="lazy"
+                            onerror="this.src='https://placehold.co/400x400/181b22/f5f6f8?text=NOS+Part'"
                         />
                     </div>
                     <h3>{item.title}</h3>
                     <div class="part-price">${typeof item.price === 'number' ? item.price.toFixed(2) : item.price}</div>
                     <div class="card-footer">
                         <span class="spec">{item.sku || 'NOS OEM'}</span>
-                        <a href={`/parts/${item.item_id}`} class="download-link">
+                        <a href={`/parts/${item.canonical_key}/`} class="download-link">
                             <i class="fa-solid fa-arrow-right"></i> View Details
                         </a>
                     </div>
@@ -151,10 +216,10 @@ const initialItems = activeItems.slice(0, 48);
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2026 WNCPARTSLINGERS. Built for automotive restorers and performance technicians. · <a href="/about">About Us</a> · <a href="/shipping">Shipping Policy</a> · <a href="/returns">Return Policy</a> · <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Service</a> · <a href="/contact">Contact Us</a> · <a href="https://www.ebay.com/str/wncpartslingers" target="_blank" rel="noopener">eBay Store</a></p>
+        <p>&copy; 2026 WNCPARTSLINGERS. Built for automotive restorers and performance technicians. · <a href="/brands/">Brands</a> · <a href="/categories/">Categories</a> · <a href="/about/">About Us</a> · <a href="/shipping/">Shipping Policy</a> · <a href="/returns/">Return Policy</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a> · <a href="/contact/">Contact Us</a> · <a href="/rss.xml">RSS Feed</a> · <a href="https://www.ebay.com/str/wncpartslingers" target="_blank" rel="noopener">eBay Store</a></p>
     </footer>
 
-    <script is:inline define:vars={{ allItems: activeItems }}>
+    <script is:inline define:vars={{ allItems: canonicalCatalogItems }}>
         const searchInput = document.getElementById('catalog-search');
         const grid = document.getElementById('parts-grid');
 
@@ -170,7 +235,7 @@ const initialItems = activeItems.slice(0, 48);
                     renderItems(allItems.slice(0, 48));
                     return;
                 }
-                const filtered = allItems.filter(item => 
+                const filtered = allItems.filter(item =>
                     item.title.toLowerCase().includes(query) ||
                     (item.sku && item.sku.toLowerCase().includes(query)) ||
                     item.item_id.includes(query)
@@ -201,10 +266,10 @@ const initialItems = activeItems.slice(0, 48);
                 grid.innerHTML = items.map(item => `
                     <div class="part-card">
                         <div class="part-image-wrap">
-                            <img 
-                                src="${item.image_url}" 
-                                alt="${item.title}" 
-                                loading="lazy" 
+                            <img
+                                src="${item.image_url}"
+                                alt="${item.title}"
+                                loading="lazy"
                                 onerror="this.src='https://placehold.co/400x400/181b22/f5f6f8?text=NOS+Part'"
                             />
                         </div>
@@ -212,7 +277,7 @@ const initialItems = activeItems.slice(0, 48);
                         <div class="part-price">$${typeof item.price === 'number' ? item.price.toFixed(2) : item.price}</div>
                         <div class="card-footer">
                             <span class="spec">${item.sku || 'NOS OEM'}</span>
-                            <a href="/parts/${item.item_id}" class="download-link">
+                            <a href="/parts/${item.canonical_key || item.item_id}/" class="download-link">
                                 <i class="fa-solid fa-arrow-right"></i> View Details
                             </a>
                         </div>

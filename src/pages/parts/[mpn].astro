@@ -1,45 +1,49 @@
 ---
 // src/pages/parts/[mpn].astro - Dynamic Product Detail Page (PDP)
-import products from '../../data/products.json';
 import activeItems from '../../data/active_ebay_items.json';
 import '../../styles/global.css';
 import PostHog from '../../components/PostHog.astro';
+import {
+  getCanonicalProducts,
+  getEbayItemMap,
+  getRelatedProducts,
+  type CanonicalProduct,
+} from '../../lib/catalog';
 
 export async function getStaticPaths() {
-  const existingKeys = new Set();
-  const paths = [];
+  const canonicalProducts = getCanonicalProducts();
+  const ebayMap = getEbayItemMap();
+  const existingKeys = new Set<string>();
+  const paths: Array<{
+    params: { mpn: string };
+    props: { product: CanonicalProduct; relatedParts: CanonicalProduct[] };
+  }> = [];
 
-  for (const product of products) {
-    const key = String(product.clean_mpn || product.mpn);
-    if (!existingKeys.has(key)) {
-      existingKeys.add(key);
+  for (const prod of canonicalProducts) {
+    if (!existingKeys.has(prod.canonicalKey)) {
+      existingKeys.add(prod.canonicalKey);
       paths.push({
-        params: { mpn: key },
-        props: { product },
+        params: { mpn: prod.canonicalKey },
+        props: {
+          product: prod,
+          relatedParts: getRelatedProducts(prod, 6),
+        },
       });
     }
   }
 
-  for (const item of activeItems) {
-    const key = String(item.item_id);
-    if (!existingKeys.has(key)) {
-      existingKeys.add(key);
+  for (const item of activeItems as any[]) {
+    const key = String(item?.item_id || '').trim();
+    if (!key || existingKeys.has(key)) continue;
+    existingKeys.add(key);
+
+    const hydrated = ebayMap.get(key);
+    if (hydrated) {
       paths.push({
         params: { mpn: key },
         props: {
-          product: {
-            brand: "WNCPARTSLINGERS",
-            mpn: item.sku || item.item_id,
-            title: item.title,
-            price: item.price,
-            quantity: 1,
-            condition_badge: "AUTHENTIC NOS",
-            department: "Automotive Parts",
-            ebay_item_id: item.item_id,
-            media: [{ url: item.image_url || "https://placehold.co/600x600/181b22/f5f6f8?text=NOS+Part" }],
-            interchanges: [],
-            fitments: []
-          }
+          product: hydrated,
+          relatedParts: getRelatedProducts(hydrated, 6),
         },
       });
     }
@@ -48,12 +52,115 @@ export async function getStaticPaths() {
   return paths;
 }
 
-const { product } = Astro.props;
-const primaryImage = product.media?.[0]?.url || "https://placehold.co/600x600/181b22/f5f6f8?text=NOS+Part";
-const interchangeList: Array<[string, string]> = (product.interchanges || []).map((i: any) => [
-  i.brand || "OE/OEM",
-  i.part_number || ""
+const { product, relatedParts } = Astro.props;
+const canonicalUrl = product.canonicalUrl;
+const mediaList = product.media || [];
+const primaryImage = mediaList[0]?.url || 'https://placehold.co/600x600/181b22/f5f6f8?text=NOS+Part';
+const imageUrls = mediaList.map((m) => m.url).filter(Boolean);
+const priceNumber = typeof product.price === 'number' ? product.price : Number(product.price) || 0;
+const priceFormatted = priceNumber.toFixed(2);
+const ebayUrl = product.ebay_item_id
+  ? `https://www.ebay.com/itm/${product.ebay_item_id}`
+  : 'https://www.ebay.com/str/wncpartslingers';
+const metaDescription = `Buy genuine ${product.normalizedBrand} ${product.mpn} - ${product.title}. Guaranteed NOS / OEM fitment. Ships within 24 hours from Hendersonville, NC.`;
+
+const descriptionLines = (product.description_markdown || '')
+  .split(/\r?\n/)
+  .map((line) => line.trim())
+  .filter(Boolean);
+
+const interchangeList: Array<[string, string]> = (product.interchanges || []).map((i) => [
+  i.brand || 'OE/OEM',
+  i.part_number || '',
 ]);
+
+const productJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: product.title,
+  description: metaDescription,
+  sku: product.sku,
+  mpn: product.mpn,
+  image: imageUrls.length > 0 ? imageUrls : [primaryImage],
+  brand: {
+    '@type': 'Brand',
+    name: product.normalizedBrand,
+  },
+  category: product.category,
+  url: canonicalUrl,
+  offers: {
+    '@type': 'Offer',
+    url: ebayUrl,
+    priceCurrency: 'USD',
+    price: priceFormatted,
+    itemCondition: 'https://schema.org/NewCondition',
+    availability: 'https://schema.org/InStock',
+    seller: {
+      '@type': 'Organization',
+      name: 'WNCPARTSLINGERS',
+    },
+    shippingDetails: {
+      '@type': 'OfferShippingDetails',
+      shippingDestination: {
+        '@type': 'DefinedRegion',
+        addressCountry: 'US',
+      },
+      deliveryTime: {
+        '@type': 'ShippingDeliveryTime',
+        handlingTime: {
+          '@type': 'QuantitativeValue',
+          minValue: 0,
+          maxValue: 1,
+          unitCode: 'DAY',
+        },
+        transitTime: {
+          '@type': 'QuantitativeValue',
+          minValue: 2,
+          maxValue: 5,
+          unitCode: 'DAY',
+        },
+      },
+    },
+    hasMerchantReturnPolicy: {
+      '@type': 'MerchantReturnPolicy',
+      applicableCountry: 'US',
+      returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+      merchantReturnDays: 30,
+      returnMethod: 'https://schema.org/ReturnByMail',
+    },
+  },
+};
+
+const breadcrumbJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    {
+      '@type': 'ListItem',
+      position: 1,
+      name: 'Home',
+      item: 'https://wncpartslingers.com/',
+    },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: 'Categories',
+      item: 'https://wncpartslingers.com/categories/',
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: product.category,
+      item: `https://wncpartslingers.com/categories/${product.categorySlug}/`,
+    },
+    {
+      '@type': 'ListItem',
+      position: 4,
+      name: `${product.normalizedBrand} ${product.mpn}`,
+      item: canonicalUrl,
+    },
+  ],
+};
 ---
 
 <!DOCTYPE html>
@@ -62,27 +169,25 @@ const interchangeList: Array<[string, string]> = (product.interchanges || []).ma
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{product.title} | WNCPARTSLINGERS</title>
-    <meta
-      name="description"
-      content={`Buy genuine ${product.brand} ${product.mpn} - ${product.title}. Guaranteed NOS / OEM fitment. Ships within 24 hours from Hendersonville, NC.`}
-    />
+    <meta name="description" content={metaDescription} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" type="application/rss+xml" title="WNCPARTSLINGERS NOS Parts Feed" href="https://wncpartslingers.com/rss.xml" />
+
     <!-- Open Graph & Social / SMS Previews -->
     <meta property="og:type" content="product" />
-    <meta property="og:url" content={`https://wncpartslingers.com/parts/${product.mpn}`} />
+    <meta property="og:url" content={canonicalUrl} />
     <meta property="og:title" content={`${product.title} | WNCPARTSLINGERS`} />
-    <meta
-      property="og:description"
-      content={`Buy genuine ${product.brand} ${product.mpn} - ${product.title}. Guaranteed NOS / OEM fitment. Ships within 24 hours from Hendersonville, NC.`}
-    />
+    <meta property="og:description" content={metaDescription} />
     <meta property="og:image" content={primaryImage} />
     <meta property="og:image:alt" content={product.title} />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content={canonicalUrl} />
     <meta name="twitter:title" content={`${product.title} | WNCPARTSLINGERS`} />
     <meta
       name="twitter:description"
-      content={`Genuine ${product.brand} ${product.mpn} - ${product.title}. NOS / OEM condition.`}
+      content={`Genuine ${product.normalizedBrand} ${product.mpn} - ${product.title}. NOS / OEM condition.`}
     />
     <meta name="twitter:image" content={primaryImage} />
 
@@ -90,6 +195,8 @@ const interchangeList: Array<[string, string]> = (product.interchanges || []).ma
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <script type="application/ld+json" set:html={JSON.stringify(productJsonLd)} />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
     <PostHog />
 </head>
 <body>
@@ -103,10 +210,12 @@ const interchangeList: Array<[string, string]> = (product.interchanges || []).ma
             <ul class="nav-links">
                 <li><a href="/">Home</a></li>
                 <li><a href="/#catalog">Catalog</a></li>
-                <li><a href="/about">About</a></li>
-                <li><a href="/shipping">Shipping</a></li>
-                <li><a href="/returns">Returns</a></li>
-                <li><a href="/contact">Contact</a></li>
+                <li><a href="/brands/">Brands</a></li>
+                <li><a href="/categories/">Categories</a></li>
+                <li><a href="/about/">About</a></li>
+                <li><a href="/shipping/">Shipping</a></li>
+                <li><a href="/returns/">Returns</a></li>
+                <li><a href="/contact/">Contact</a></li>
                 <li><a href="https://www.ebay.com/str/wncpartslingers" target="_blank" rel="noopener">eBay Store</a></li>
             </ul>
         </nav>
@@ -121,38 +230,67 @@ const interchangeList: Array<[string, string]> = (product.interchanges || []).ma
         <!-- Breadcrumb Navigation -->
         <div style="margin-bottom: 24px; font-size: 0.85rem; color: var(--text-muted);">
             <a href="/" style="color: var(--text-muted); text-decoration: none;">Home</a> &nbsp;/&nbsp;
-            <a href="/#catalog" style="color: var(--text-muted); text-decoration: none;">Catalog</a> &nbsp;/&nbsp;
-            <span style="color: var(--accent-neon);">{product.brand} {product.mpn}</span>
+            <a href={`/categories/${product.categorySlug}/`} style="color: var(--text-muted); text-decoration: none;">{product.category}</a> &nbsp;/&nbsp;
+            <a href={`/brands/${product.brandSlug}/`} style="color: var(--text-muted); text-decoration: none;">{product.normalizedBrand}</a> &nbsp;/&nbsp;
+            <span style="color: var(--accent-neon);">{product.mpn}</span>
         </div>
 
         <div class="pdp-grid">
-            <!-- Left: Product Photo in clean 1:1 frame -->
-            <div class="pdp-gallery">
-                <img 
-                    src={primaryImage} 
-                    alt={product.title} 
-                    fetchpriority="high" 
-                    onerror="this.src='https://placehold.co/600x600/181b22/f5f6f8?text=NOS+Part'"
-                />
+            <!-- Left: Product Photo(s) in clean 1:1 frame -->
+            <div class="pdp-gallery-wrap">
+                <div class="pdp-gallery">
+                    <img
+                        id="pdp-main-img"
+                        src={primaryImage}
+                        alt={product.title}
+                        fetchpriority="high"
+                        onerror="this.src='https://placehold.co/600x600/181b22/f5f6f8?text=NOS+Part'"
+                    />
+                </div>
+                {mediaList.length > 1 && (
+                    <div class="pdp-thumbs" id="pdp-thumbs">
+                        {mediaList.map((m, idx) => (
+                            <button
+                                type="button"
+                                class={idx === 0 ? 'pdp-thumb-btn active' : 'pdp-thumb-btn'}
+                                data-img-src={m.url}
+                                aria-label={`View photo ${idx + 1} of ${product.title}`}
+                            >
+                                <img
+                                    src={m.url}
+                                    alt={m.alt_text || `${product.title} photo ${idx + 1}`}
+                                    loading="lazy"
+                                    onerror="this.src='https://placehold.co/100x100/181b22/f5f6f8?text=NOS'"
+                                />
+                            </button>
+                        ))}
+                    </div>
+                )}
             </div>
 
             <!-- Right: Details & Buying Actions -->
             <div class="pdp-info">
                 <span class="tagline">// {product.condition_badge}</span>
                 <h1>{product.title}</h1>
-                <div class="pdp-price">${typeof product.price === 'number' ? product.price.toFixed(2) : product.price} <span style="font-size: 1rem; font-weight: normal; color: var(--text-muted);">USD</span></div>
+                <div class="pdp-price">${priceFormatted} <span style="font-size: 1rem; font-weight: normal; color: var(--text-muted);">USD</span></div>
 
                 <div class="pdp-specs-box">
                     <div class="pdp-spec-row">
                         <span style="color: var(--text-muted);">Manufacturer Part # (MPN)</span>
                         <strong style="color: var(--text-main); font-family: monospace;">{product.mpn}</strong>
                     </div>
-                    {product.brand && (
-                        <div class="pdp-spec-row">
-                            <span style="color: var(--text-muted);">Brand</span>
-                            <span style="color: var(--text-main);">{product.brand}</span>
-                        </div>
-                    )}
+                    <div class="pdp-spec-row">
+                        <span style="color: var(--text-muted);">Brand</span>
+                        <a href={`/brands/${product.brandSlug}/`} style="color: var(--accent-neon); font-weight: 700; text-decoration: none;">
+                            {product.normalizedBrand}
+                        </a>
+                    </div>
+                    <div class="pdp-spec-row">
+                        <span style="color: var(--text-muted);">Category</span>
+                        <a href={`/categories/${product.categorySlug}/`} style="color: var(--accent-neon); font-weight: 600; text-decoration: none;">
+                            {product.category}
+                        </a>
+                    </div>
                     <div class="pdp-spec-row">
                         <span style="color: var(--text-muted);">Availability</span>
                         <span style="color: #22c55e; font-weight: 700;">In Stock · Ready to Ship</span>
@@ -168,21 +306,21 @@ const interchangeList: Array<[string, string]> = (product.interchanges || []).ma
                 </div>
 
                 <div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px;">
-                    <a 
-                        href={product.ebay_item_id ? `https://www.ebay.com/itm/${product.ebay_item_id}` : "https://www.ebay.com/str/wncpartslingers"}
+                    <a
+                        href={ebayUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         class="btn-primary"
                         style="justify-content: center; padding: 14px 28px; font-size: 1.05rem;"
                         data-mpn={product.mpn}
-                        data-brand={product.brand || ''}
+                        data-brand={product.normalizedBrand}
                         data-part-title={product.title}
-                        data-price={typeof product.price === 'number' ? product.price : product.price}
+                        data-price={priceFormatted}
                         data-item-id={product.ebay_item_id || ''}
                     >
                         <i class="fa-solid fa-cart-shopping"></i> Buy on eBay (Item #{product.ebay_item_id || product.mpn})
                     </a>
-                    <a 
+                    <a
                         href="/#catalog"
                         class="btn-secondary"
                         style="justify-content: center; margin-left: 0; padding: 12px 24px;"
@@ -194,21 +332,32 @@ const interchangeList: Array<[string, string]> = (product.interchanges || []).ma
                 <!-- Merchant Trust & Operational Guarantee Box -->
                 <div style="background-color: var(--bg-card); border: 1px solid var(--border-color); padding: 16px; margin-top: 16px; margin-bottom: 16px; border-radius: 4px;">
                     <div style="font-size: 0.85rem; font-weight: 700; color: var(--text-main); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px;">
-                        <i class="fa-solid fa-shield-check" style="color: var(--accent-neon);"></i> Merchant Guarantees & Protection
+                        <i class="fa-solid fa-shield-check" style="color: var(--accent-neon);"></i> Merchant Guarantees &amp; Protection
                     </div>
                     <ul style="font-size: 0.82rem; color: var(--text-muted); list-style: none; padding: 0; margin: 0; line-height: 1.8;">
-                        <li><i class="fa-solid fa-check" style="color: var(--accent-neon); margin-right: 6px;"></i> <strong>30-Day Money-Back Guarantee:</strong> Return uninstalled parts for a full refund (<a href="/returns" style="color: var(--accent-neon);">Return Policy</a>).</li>
-                        <li><i class="fa-solid fa-check" style="color: var(--accent-neon); margin-right: 6px;"></i> <strong>24-Hour Dispatch:</strong> Fast order handling from Hendersonville, NC (<a href="/shipping" style="color: var(--accent-neon);">Shipping Policy</a>).</li>
+                        <li><i class="fa-solid fa-check" style="color: var(--accent-neon); margin-right: 6px;"></i> <strong>30-Day Money-Back Guarantee:</strong> Return uninstalled parts for a full refund (<a href="/returns/" style="color: var(--accent-neon);">Return Policy</a>).</li>
+                        <li><i class="fa-solid fa-check" style="color: var(--accent-neon); margin-right: 6px;"></i> <strong>24-Hour Dispatch:</strong> Fast order handling from Hendersonville, NC (<a href="/shipping/" style="color: var(--accent-neon);">Shipping Policy</a>).</li>
                         <li><i class="fa-solid fa-check" style="color: var(--accent-neon); margin-right: 6px;"></i> <strong>Combined Shipping:</strong> Multi-item discounts calculated automatically.</li>
-                        <li><i class="fa-solid fa-check" style="color: var(--accent-neon); margin-right: 6px;"></i> <strong>Dedicated Support:</strong> Technical fitment help at <a href="mailto:parts@wncpartslingers.com" style="color: var(--accent-neon);">parts@wncpartslingers.com</a> or <a href="/contact" style="color: var(--accent-neon);">Contact Us</a>.</li>
+                        <li><i class="fa-solid fa-check" style="color: var(--accent-neon); margin-right: 6px;"></i> <strong>Dedicated Support:</strong> Technical fitment help at <a href="mailto:parts@wncpartslingers.com" style="color: var(--accent-neon);">parts@wncpartslingers.com</a> or <a href="/contact/" style="color: var(--accent-neon);">Contact Us</a>.</li>
                     </ul>
                 </div>
             </div>
         </div>
 
+        {descriptionLines.length > 0 && (
+            <section class="pdp-specs-box" style="margin-top: 24px;">
+                <h2 style="font-size: 1.3rem; margin-bottom: 14px; color: var(--text-main);">Part Description &amp; Application Notes</h2>
+                <div style="display: flex; flex-direction: column; gap: 10px; color: var(--text-muted); line-height: 1.7; font-size: 0.96rem;">
+                    {descriptionLines.map((line) => (
+                        <p style="margin: 0;">{line}</p>
+                    ))}
+                </div>
+            </section>
+        )}
+
         {interchangeList.length > 0 && (
-            <section style="margin-top: 40px; background-color: var(--bg-card); border: 1px solid var(--border-color); padding: 30px;">
-                <h3 style="margin-bottom: 20px; font-size: 1.3rem;">OE / Interchange Cross-Reference</h3>
+            <section style="margin-top: 24px; background-color: var(--bg-card); border: 1px solid var(--border-color); padding: 30px;">
+                <h2 style="margin-bottom: 20px; font-size: 1.3rem;">OE / Interchange Cross-Reference</h2>
                 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px;">
                     {interchangeList.map(([brand, mpn]) => (
                         <div style="background-color: var(--bg-dark); border: 1px solid var(--border-color); padding: 12px 16px;">
@@ -219,14 +368,67 @@ const interchangeList: Array<[string, string]> = (product.interchanges || []).ma
                 </div>
             </section>
         )}
+
+        {relatedParts.length > 0 && (
+            <section style="margin-top: 48px;">
+                <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 20px; flex-wrap: wrap; gap: 12px;">
+                    <h2 style="font-size: 1.4rem; color: var(--text-main);">Related NOS Parts</h2>
+                    <a href={`/categories/${product.categorySlug}/`} class="download-link">
+                        More in {product.category} <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="parts-grid">
+                    {relatedParts.map((rel) => (
+                        <div class="part-card">
+                            <div class="part-image-wrap">
+                                <img
+                                    src={rel.media[0]?.url || 'https://placehold.co/400x400/181b22/f5f6f8?text=NOS+Part'}
+                                    alt={rel.title}
+                                    loading="lazy"
+                                    onerror="this.src='https://placehold.co/400x400/181b22/f5f6f8?text=NOS+Part'"
+                                />
+                            </div>
+                            <h3>{rel.title}</h3>
+                            <div class="part-price">${rel.price.toFixed(2)}</div>
+                            <div class="card-footer">
+                                <span class="spec">{rel.mpn}</span>
+                                <a href={`/parts/${rel.canonicalKey}/`} class="download-link">
+                                    <i class="fa-solid fa-arrow-right"></i> View Details
+                                </a>
+                            </div>
+                        </div>
+                    ))}
+                </div>
+            </section>
+        )}
     </main>
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2026 WNCPARTSLINGERS. Built for automotive restorers and performance technicians. · <a href="/about">About Us</a> · <a href="/shipping">Shipping Policy</a> · <a href="/returns">Return Policy</a> · <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Service</a> · <a href="/contact">Contact Us</a> · <a href="https://www.ebay.com/str/wncpartslingers" target="_blank" rel="noopener">eBay Store</a></p>
+        <p>&copy; 2026 WNCPARTSLINGERS. Built for automotive restorers and performance technicians. · <a href="/brands/">Brands</a> · <a href="/categories/">Categories</a> · <a href="/about/">About Us</a> · <a href="/shipping/">Shipping Policy</a> · <a href="/returns/">Return Policy</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a> · <a href="/contact/">Contact Us</a> · <a href="https://www.ebay.com/str/wncpartslingers" target="_blank" rel="noopener">eBay Store</a></p>
     </footer>
 
-    <script is:inline define:vars={{ partMeta: { mpn: product.mpn, brand: product.brand || '', title: product.title, price: typeof product.price === 'number' ? product.price : (Number(product.price) || null), ebay_item_id: product.ebay_item_id || null } }}>
+    <script is:inline>
+        (function () {
+            var mainImg = document.getElementById('pdp-main-img');
+            var thumbs = document.getElementById('pdp-thumbs');
+            if (!mainImg || !thumbs) return;
+            thumbs.addEventListener('click', function (e) {
+                var btn = e.target && e.target.closest ? e.target.closest('.pdp-thumb-btn') : null;
+                if (!btn) return;
+                var nextSrc = btn.getAttribute('data-img-src');
+                if (!nextSrc) return;
+                mainImg.setAttribute('src', nextSrc);
+                var allBtns = thumbs.querySelectorAll('.pdp-thumb-btn');
+                for (var i = 0; i < allBtns.length; i++) {
+                    allBtns[i].classList.remove('active');
+                }
+                btn.classList.add('active');
+            });
+        })();
+    </script>
+
+    <script is:inline define:vars={{ partMeta: { mpn: product.mpn, brand: product.normalizedBrand, title: product.title, price: priceNumber, ebay_item_id: product.ebay_item_id || null } }}>
         try {
             window.posthog?.capture('part_viewed', partMeta);
         } catch (_err) {

@@ -405,3 +405,105 @@ footer a:hover {
     .parts-section { padding: 60px 4%; }
     .pdp-grid { grid-template-columns: 1fr; }
 }
+
+/* Multi-Photo PDP Gallery Thumbnails */
+.pdp-gallery-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.pdp-thumbs {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.pdp-thumb-btn {
+    width: 68px;
+    height: 68px;
+    padding: 4px;
+    background-color: #fff;
+    border: 2px solid var(--border-color);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: border-color 0.2s, transform 0.15s;
+}
+
+.pdp-thumb-btn:hover {
+    border-color: var(--text-muted);
+    transform: translateY(-1px);
+}
+
+.pdp-thumb-btn.active {
+    border-color: var(--accent-neon);
+}
+
+.pdp-thumb-btn img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* Brand & Category Hub Pills and Grid */
+.hub-bar {
+    max-width: 1200px;
+    margin: 0 auto 32px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+.hub-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-main);
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    text-decoration: none;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+.hub-pill:hover {
+    border-color: var(--accent-neon);
+    color: var(--accent-neon);
+}
+
+.hub-pill-count {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    font-family: monospace;
+}
+
+.hub-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.hub-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 700;
+    transition: border-color 0.2s, transform 0.15s;
+}
+
+.hub-card:hover {
+    border-color: var(--accent-neon);
+    transform: translateY(-2px);
+}

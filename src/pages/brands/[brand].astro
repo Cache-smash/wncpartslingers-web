@@ -1,0 +1,116 @@
+---
+// src/pages/brands/[brand].astro - Brand Inventory Hub Page
+import '../../styles/global.css';
+import PostHog from '../../components/PostHog.astro';
+import { getBrandGroups, type BrandGroup } from '../../lib/catalog';
+
+export async function getStaticPaths() {
+  return getBrandGroups().map((group) => ({
+    params: { brand: group.slug },
+    props: { group },
+  }));
+}
+
+const { group } = Astro.props as { group: BrandGroup };
+const canonicalUrl = `https://wncpartslingers.com/brands/${group.slug}/`;
+const metaDesc = `Shop ${group.count} genuine New Old Stock (NOS) ${group.name} automotive parts & vintage hardware. Ships within 24 hours from Hendersonville, NC.`;
+
+const collectionJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: `${group.name} NOS Auto Parts | WNCPARTSLINGERS`,
+  url: canonicalUrl,
+  description: metaDesc,
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: group.count,
+    itemListElement: group.items.slice(0, 50).map((item, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      url: item.canonicalUrl,
+      name: item.title,
+    })),
+  },
+};
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{group.name} NOS Auto Parts ({group.count}) | WNCPARTSLINGERS</title>
+    <meta name="description" content={metaDesc} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:title" content={`${group.name} NOS Auto Parts | WNCPARTSLINGERS`} />
+    <meta property="og:description" content={metaDesc} />
+    <meta property="og:image" content={group.items[0]?.media[0]?.url || 'https://wncpartslingers.com/og-banner.jpg'} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <script type="application/ld+json" set:html={JSON.stringify(collectionJsonLd)} />
+    <PostHog />
+</head>
+<body>
+    <header class="navbar">
+        <a href="/" class="logo"><span class="highlight">WNC</span>PARTSLINGERS</a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/#catalog">Catalog</a></li>
+                <li><a href="/brands/" class="active">Brands</a></li>
+                <li><a href="/categories/">Categories</a></li>
+                <li><a href="/about/">About</a></li>
+                <li><a href="/shipping/">Shipping</a></li>
+                <li><a href="/returns/">Returns</a></li>
+                <li><a href="/contact/">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <a href="https://www.ebay.com/str/wncpartslingers" target="_blank" rel="noopener" class="btn-primary">
+                <i class="fa-solid fa-store"></i> eBay Storefront
+            </a>
+        </div>
+    </header>
+
+    <main class="pdp-container">
+        <div style="margin-bottom: 20px; font-size: 0.85rem; color: var(--text-muted);">
+            <a href="/" style="color: var(--text-muted); text-decoration: none;">Home</a> &nbsp;/&nbsp;
+            <a href="/brands/" style="color: var(--text-muted); text-decoration: none;">Brands</a> &nbsp;/&nbsp;
+            <span style="color: var(--accent-neon);">{group.name}</span>
+        </div>
+
+        <span class="tagline">// BRAND INVENTORY</span>
+        <h1 style="font-size: 2.3rem; font-weight: 800; margin-bottom: 8px;">{group.name} Parts</h1>
+        <p style="color: var(--text-muted); margin-bottom: 32px;">{group.count} verified {group.name} components ready for 24-hour dispatch from Hendersonville, NC.</p>
+
+        <div class="parts-grid">
+            {group.items.map((item) => (
+                <div class="part-card">
+                    <div class="part-image-wrap">
+                        <img
+                            src={item.media[0]?.url || 'https://placehold.co/400x400/181b22/f5f6f8?text=NOS+Part'}
+                            alt={item.title}
+                            loading="lazy"
+                            onerror="this.src='https://placehold.co/400x400/181b22/f5f6f8?text=NOS+Part'"
+                        />
+                    </div>
+                    <h3>{item.title}</h3>
+                    <div class="part-price">${item.price.toFixed(2)}</div>
+                    <div class="card-footer">
+                        <span class="spec">{item.mpn}</span>
+                        <a href={`/parts/${item.canonicalKey}/`} class="download-link">
+                            <i class="fa-solid fa-arrow-right"></i> View Details
+                        </a>
+                    </div>
+                </div>
+            ))}
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 WNCPARTSLINGERS. · <a href="/brands/">Brands</a> · <a href="/categories/">Categories</a> · <a href="/about/">About Us</a> · <a href="/shipping/">Shipping Policy</a> · <a href="/returns/">Return Policy</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a> · <a href="/contact/">Contact Us</a></p>
+    </footer>
+</body>
+</html>
