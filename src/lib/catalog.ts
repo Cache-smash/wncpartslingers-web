@@ -31,6 +31,12 @@ export interface CanonicalProduct {
   ebay_item_id: string | null;
   media: MediaItem[];
   interchanges: InterchangeItem[];
+  specifications: Record<string, string>;
+}
+
+export interface AliasRedirect {
+  aliasKey: string;
+  product: CanonicalProduct;
 }
 
 export interface BrandGroup {
@@ -81,12 +87,73 @@ function toNumericPrice(val: unknown): number {
   return Number.isFinite(parsed) ? parsed : 0;
 }
 
+const INVALID_KEYS = new Set([
+  '',
+  'SYSTEMOBJECT',
+  'SYSTEM.OBJECT[]',
+  'NA',
+  'N/A',
+  'NONE',
+  'NULL',
+  'UNKNOWN',
+  'DOESNOTAPPLY',
+]);
+
+function isPlaceholderMedia(m: any): boolean {
+  const url = typeof m?.url === 'string' ? m.url.trim() : '';
+  if (!url) return true;
+  if (m?.media_source === 'placeholder') return true;
+  if (url.includes('images.unsplash.com/photo-1763848843613')) return true;
+  if (url.includes('placehold.co')) return true;
+  return false;
+}
+
+function sanitizeSpecifications(rawSpecs: unknown): Record<string, string> {
+  if (!rawSpecs || typeof rawSpecs !== 'object' || Array.isArray(rawSpecs)) return {};
+  const cleaned: Record<string, string> = {};
+  for (const [k, v] of Object.entries(rawSpecs as Record<string, unknown>)) {
+    const key = String(k || '').trim();
+    const val = typeof v === 'string' ? v.trim() : '';
+    if (!key || !val) continue;
+    if (INVALID_KEYS.has(val.toUpperCase()) || val.toLowerCase() === 'does not apply') continue;
+    cleaned[key] = val;
+  }
+  return cleaned;
+}
+
+function resolveCanonicalKey(raw: any, seenKeys: Set<string>): string | null {
+  const rawCandidate = String(raw.clean_mpn || raw.mpn || '').trim();
+  const cleaned = rawCandidate.replace(/[^a-zA-Z0-9._-]/g, '');
+  const eid = raw.ebay_item_id ? String(raw.ebay_item_id).trim() : '';
+
+  if (INVALID_KEYS.has(cleaned.toUpperCase())) {
+    if (eid && !seenKeys.has(eid)) return eid;
+    return null;
+  }
+
+  if (!seenKeys.has(cleaned)) return cleaned;
+  if (eid) {
+    const disambiguated = `${cleaned}-${eid}`;
+    if (!seenKeys.has(disambiguated)) return disambiguated;
+  }
+  return null;
+}
+
 let cachedCanonical: CanonicalProduct[] | null = null;
 let cachedEbayMap: Map<string, CanonicalProduct> | null = null;
+let cachedAliasRedirects: AliasRedirect[] | null = null;
 
-function buildCatalog(): { products: CanonicalProduct[]; ebayMap: Map<string, CanonicalProduct> } {
-  if (cachedCanonical && cachedEbayMap) {
-    return { products: cachedCanonical, ebayMap: cachedEbayMap };
+function buildCatalog(): {
+  products: CanonicalProduct[];
+  ebayMap: Map<string, CanonicalProduct>;
+  aliasRedirects: AliasRedirect[];
+} {
+  if (cachedCanonical && cachedEbayMap && cachedAliasRedirects) {
+    return {
+      products: cachedCanonical,
+      ebayMap: cachedEbayMap,
+      aliasRedirects: cachedAliasRedirects,
+    };
   }
 
   const activeByItemId = new Map<string, any>();
@@ -102,7 +169,7 @@ function buildCatalog(): { products: CanonicalProduct[]; ebayMap: Map<string, Ca
   const ebayMap = new Map<string, CanonicalProduct>();
 
   for (const raw of productsData as any[]) {
-    const key = String(raw.clean_mpn || raw.mpn || '').trim();
+    const key = resolveCanonicalKey(raw, seenKeys);
     if (!key || seenKeys.has(key)) continue;
     seenKeys.add(key);
 
@@ -116,7 +183,7 @@ function buildCatalog(): { products: CanonicalProduct[]; ebayMap: Map<string, Ca
 
     const mediaList: MediaItem[] = Array.isArray(raw.media)
       ? raw.media
-          .filter((m: any) => m && typeof m.url === 'string' && m.url.trim().length > 0)
+          .filter((m: any) => !isPlaceholderMedia(m))
           .map((m: any) => ({
             url: m.url.trim(),
             alt_text: m.alt_text || raw.title,
@@ -134,6 +201,11 @@ function buildCatalog(): { products: CanonicalProduct[]; ebayMap: Map<string, Ca
       });
     }
 
+    const rawMpnStr = String(raw.mpn || '').trim();
+    const displayMpn = INVALID_KEYS.has(rawMpnStr.replace(/[^a-zA-Z0-9._-]/g, '').toUpperCase())
+      ? String(raw.sku || eid || key)
+      : rawMpnStr || key;
+
     const price = liveItem?.price != null ? toNumericPrice(liveItem.price) : toNumericPrice(raw.price);
     const prod: CanonicalProduct = {
       canonicalKey: key,
@@ -143,7 +215,7 @@ function buildCatalog(): { products: CanonicalProduct[]; ebayMap: Map<string, Ca
       brandSlug: slugify(normBrand),
       category,
       categorySlug: slugify(category),
-      mpn: String(raw.mpn || key),
+      mpn: displayMpn,
       sku: String(raw.sku || liveItem?.sku || key),
       title: String(raw.title || liveItem?.title || key),
       price,
@@ -153,6 +225,7 @@ function buildCatalog(): { products: CanonicalProduct[]; ebayMap: Map<string, Ca
       ebay_item_id: eid,
       media: mediaList,
       interchanges: Array.isArray(raw.interchanges) ? raw.interchanges : [],
+      specifications: sanitizeSpecifications(raw.specifications),
     };
 
     canonicalList.push(prod);
@@ -193,15 +266,29 @@ function buildCatalog(): { products: CanonicalProduct[]; ebayMap: Map<string, Ca
         },
       ],
       interchanges: [],
+      specifications: {},
     };
 
     canonicalList.push(prod);
     ebayMap.set(eid, prod);
   }
 
+  const aliasRedirects: AliasRedirect[] = [];
+  const seenAliases = new Set<string>();
+  for (const [eid, prod] of ebayMap.entries()) {
+    if (!eid || eid === prod.canonicalKey || seenKeys.has(eid) || seenAliases.has(eid)) continue;
+    seenAliases.add(eid);
+    aliasRedirects.push({ aliasKey: eid, product: prod });
+  }
+
   cachedCanonical = canonicalList;
   cachedEbayMap = ebayMap;
-  return { products: cachedCanonical, ebayMap: cachedEbayMap };
+  cachedAliasRedirects = aliasRedirects;
+  return {
+    products: cachedCanonical,
+    ebayMap: cachedEbayMap,
+    aliasRedirects: cachedAliasRedirects,
+  };
 }
 
 export function getCanonicalProducts(): CanonicalProduct[] {
@@ -210,6 +297,10 @@ export function getCanonicalProducts(): CanonicalProduct[] {
 
 export function getEbayItemMap(): Map<string, CanonicalProduct> {
   return buildCatalog().ebayMap;
+}
+
+export function getAliasRedirects(): AliasRedirect[] {
+  return buildCatalog().aliasRedirects;
 }
 
 export function getBrandGroups(): BrandGroup[] {

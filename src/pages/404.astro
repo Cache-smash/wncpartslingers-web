@@ -1,0 +1,60 @@
+---
+// src/pages/404.astro - Custom 404 Page for GitHub Pages
+import '../styles/global.css';
+import PostHog from '../components/PostHog.astro';
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | WNCPARTSLINGERS</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <PostHog />
+</head>
+<body>
+    <header class="navbar">
+        <a href="/" class="logo">
+            <span class="highlight">WNC</span>PARTSLINGERS
+        </a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/#catalog">Catalog</a></li>
+                <li><a href="/brands/">Brands</a></li>
+                <li><a href="/categories/">Categories</a></li>
+                <li><a href="/about/">About</a></li>
+                <li><a href="/shipping/">Shipping</a></li>
+                <li><a href="/returns/">Returns</a></li>
+                <li><a href="/contact/">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <a href="https://www.ebay.com/str/wncpartslingers" target="_blank" rel="noopener" class="btn-primary">
+                <i class="fa-solid fa-store"></i> eBay Storefront
+            </a>
+        </div>
+    </header>
+
+    <main class="pdp-container" style="max-width: 720px; padding: 80px 20px; text-align: center;">
+        <span class="tagline">// 404 NOT FOUND</span>
+        <h1 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 12px;">Part or Page Not Found</h1>
+        <p style="color: var(--text-muted); margin-bottom: 32px; line-height: 1.7;">
+            The requested part number or page has moved or is no longer in our active inventory. Browse our live NOS catalog by brand or category below.
+        </p>
+        <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+            <a href="/" class="btn-primary"><i class="fa-solid fa-boxes-stacked"></i> Browse Catalog</a>
+            <a href="/brands/" class="btn-secondary" style="margin-left: 0;">Shop by Brand</a>
+            <a href="/categories/" class="btn-secondary" style="margin-left: 0;">Shop by Category</a>
+            <a href="/contact/" class="btn-secondary" style="margin-left: 0;">Contact Desk</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 WNCPARTSLINGERS. · <a href="/brands/">Brands</a> · <a href="/categories/">Categories</a> · <a href="/about/">About Us</a> · <a href="/shipping/">Shipping Policy</a> · <a href="/returns/">Return Policy</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a> · <a href="/contact/">Contact Us</a></p>
+    </footer>
+</body>
+</html>

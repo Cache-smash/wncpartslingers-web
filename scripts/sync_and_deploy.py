@@ -26,10 +26,32 @@ def run(cmd: list[str], cwd: Path = REPO_ROOT, allow_robocopy: bool = False) -> 
 
 
 def validate_dist() -> None:
-    if not (DIST_DIR / "sitemap-index.xml").exists():
+    sitemap_index = DIST_DIR / "sitemap-index.xml"
+    sitemap_zero = DIST_DIR / "sitemap-0.xml"
+    if not sitemap_index.exists():
         raise RuntimeError("Missing dist/sitemap-index.xml")
+    if not sitemap_zero.exists():
+        raise RuntimeError("Missing dist/sitemap-0.xml")
     if not (DIST_DIR / "rss.xml").exists():
         raise RuntimeError("Missing dist/rss.xml")
+
+    sitemap_xml = sitemap_zero.read_text(encoding="utf-8")
+    if "/parts/SYSTEMOBJECT/" in sitemap_xml or "/parts/NA/" in sitemap_xml:
+        raise RuntimeError("Invalid /parts/SYSTEMOBJECT/ or /parts/NA/ found in dist/sitemap-0.xml")
+
+    index_html = (DIST_DIR / "index.html").read_text(encoding="utf-8")
+    if 'href="/parts/${' in index_html:
+        raise RuntimeError('Raw template literal href="/parts/${ found in dist/index.html')
+
+    bad_link_re = re.compile(r'href="/(?:about|shipping|returns|contact|privacy|terms)"')
+    for static_slug in ["about", "shipping", "returns", "contact", "privacy", "terms"]:
+        page_path = DIST_DIR / static_slug / "index.html"
+        if not page_path.exists():
+            raise RuntimeError(f"Missing {page_path}")
+        if bad_link_re.search(page_path.read_text(encoding="utf-8")):
+            raise RuntimeError(f"Non-trailing-slash internal link found in {page_path}")
+
+    sitemap_locs = re.findall(r"<loc>(https://wncpartslingers\.com/parts/([^/]+)/)</loc>", sitemap_xml)
     sample_pages = [
         DIST_DIR / "index.html",
         DIST_DIR / "about" / "index.html",
@@ -37,8 +59,7 @@ def validate_dist() -> None:
         DIST_DIR / "brands" / "index.html",
         DIST_DIR / "categories" / "index.html",
     ]
-    pdp_dirs = sorted((DIST_DIR / "parts").iterdir())[:15]
-    sample_pages.extend(d / "index.html" for d in pdp_dirs if d.is_dir())
+    sample_pages.extend(DIST_DIR / "parts" / slug / "index.html" for _, slug in sitemap_locs[:15])
 
     ld_re = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.DOTALL)
     for page in sample_pages:
@@ -48,7 +69,7 @@ def validate_dist() -> None:
             raise RuntimeError(f"No JSON-LD found in {page}")
         for blk in blocks:
             json.loads(blk)
-    print(f"Validated JSON-LD across {len(sample_pages)} built pages.")
+    print(f"Validated JSON-LD & SEO invariants across {len(sample_pages)} built pages ({len(sitemap_locs)} sitemap part URLs).")
 
 
 def deploy_gh_pages() -> None:

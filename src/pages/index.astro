@@ -263,26 +263,56 @@ const websiteJsonLd = {
             });
 
             function renderItems(items) {
-                grid.innerHTML = items.map(item => `
-                    <div class="part-card">
-                        <div class="part-image-wrap">
-                            <img
-                                src="${item.image_url}"
-                                alt="${item.title}"
-                                loading="lazy"
-                                onerror="this.src='https://placehold.co/400x400/181b22/f5f6f8?text=NOS+Part'"
-                            />
-                        </div>
-                        <h3>${item.title}</h3>
-                        <div class="part-price">$${typeof item.price === 'number' ? item.price.toFixed(2) : item.price}</div>
-                        <div class="card-footer">
-                            <span class="spec">${item.sku || 'NOS OEM'}</span>
-                            <a href="/parts/${item.canonical_key || item.item_id}/" class="download-link">
-                                <i class="fa-solid fa-arrow-right"></i> View Details
-                            </a>
-                        </div>
-                    </div>
-                `).join('');
+                const fragment = document.createDocumentFragment();
+                for (const item of items) {
+                    const card = document.createElement('div');
+                    card.className = 'part-card';
+
+                    const imgWrap = document.createElement('div');
+                    imgWrap.className = 'part-image-wrap';
+                    const img = document.createElement('img');
+                    img.src = item.image_url || 'https://placehold.co/400x400/181b22/f5f6f8?text=NOS+Part';
+                    img.alt = item.title || '';
+                    img.loading = 'lazy';
+                    img.addEventListener('error', () => {
+                        img.src = 'https://placehold.co/400x400/181b22/f5f6f8?text=NOS+Part';
+                    }, { once: true });
+                    imgWrap.appendChild(img);
+
+                    const heading = document.createElement('h3');
+                    heading.textContent = item.title || '';
+
+                    const priceEl = document.createElement('div');
+                    priceEl.className = 'part-price';
+                    const priceVal = typeof item.price === 'number' ? item.price.toFixed(2) : item.price;
+                    priceEl.textContent = '$' + priceVal;
+
+                    const footer = document.createElement('div');
+                    footer.className = 'card-footer';
+
+                    const spec = document.createElement('span');
+                    spec.className = 'spec';
+                    spec.textContent = item.sku || 'NOS OEM';
+
+                    const link = document.createElement('a');
+                    link.className = 'download-link';
+                    const partSlug = encodeURIComponent(item.canonical_key || item.item_id || '');
+                    link.setAttribute('href', '/' + 'parts/' + partSlug + '/');
+                    const icon = document.createElement('i');
+                    icon.className = 'fa-solid fa-arrow-right';
+                    link.appendChild(icon);
+                    link.appendChild(document.createTextNode(' View Details'));
+
+                    footer.appendChild(spec);
+                    footer.appendChild(link);
+
+                    card.appendChild(imgWrap);
+                    card.appendChild(heading);
+                    card.appendChild(priceEl);
+                    card.appendChild(footer);
+                    fragment.appendChild(card);
+                }
+                grid.replaceChildren(fragment);
             }
         }
     </script>

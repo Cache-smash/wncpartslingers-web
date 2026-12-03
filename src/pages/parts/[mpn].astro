@@ -1,59 +1,50 @@
 ---
 // src/pages/parts/[mpn].astro - Dynamic Product Detail Page (PDP)
-import activeItems from '../../data/active_ebay_items.json';
 import '../../styles/global.css';
 import PostHog from '../../components/PostHog.astro';
 import {
+  getAliasRedirects,
   getCanonicalProducts,
-  getEbayItemMap,
   getRelatedProducts,
   type CanonicalProduct,
 } from '../../lib/catalog';
 
 export async function getStaticPaths() {
   const canonicalProducts = getCanonicalProducts();
-  const ebayMap = getEbayItemMap();
-  const existingKeys = new Set<string>();
+  const aliasRedirects = getAliasRedirects();
   const paths: Array<{
     params: { mpn: string };
-    props: { product: CanonicalProduct; relatedParts: CanonicalProduct[] };
+    props: { product: CanonicalProduct; relatedParts: CanonicalProduct[]; isAlias: boolean };
   }> = [];
 
   for (const prod of canonicalProducts) {
-    if (!existingKeys.has(prod.canonicalKey)) {
-      existingKeys.add(prod.canonicalKey);
-      paths.push({
-        params: { mpn: prod.canonicalKey },
-        props: {
-          product: prod,
-          relatedParts: getRelatedProducts(prod, 6),
-        },
-      });
-    }
+    paths.push({
+      params: { mpn: prod.canonicalKey },
+      props: {
+        product: prod,
+        relatedParts: getRelatedProducts(prod, 6),
+        isAlias: false,
+      },
+    });
   }
 
-  for (const item of activeItems as any[]) {
-    const key = String(item?.item_id || '').trim();
-    if (!key || existingKeys.has(key)) continue;
-    existingKeys.add(key);
-
-    const hydrated = ebayMap.get(key);
-    if (hydrated) {
-      paths.push({
-        params: { mpn: key },
-        props: {
-          product: hydrated,
-          relatedParts: getRelatedProducts(hydrated, 6),
-        },
-      });
-    }
+  for (const alias of aliasRedirects) {
+    paths.push({
+      params: { mpn: alias.aliasKey },
+      props: {
+        product: alias.product,
+        relatedParts: [],
+        isAlias: true,
+      },
+    });
   }
 
   return paths;
 }
 
-const { product, relatedParts } = Astro.props;
+const { product, relatedParts, isAlias } = Astro.props;
 const canonicalUrl = product.canonicalUrl;
+const specEntries = Object.entries(product.specifications || {});
 const mediaList = product.media || [];
 const primaryImage = mediaList[0]?.url || 'https://placehold.co/600x600/181b22/f5f6f8?text=NOS+Part';
 const imageUrls = mediaList.map((m) => m.url).filter(Boolean);
@@ -165,6 +156,27 @@ const breadcrumbJsonLd = {
 
 <!DOCTYPE html>
 <html lang="en">
+{isAlias ? (
+<>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting to {product.title} | WNCPARTSLINGERS</title>
+    <link rel="canonical" href={canonicalUrl} />
+    <meta http-equiv="refresh" content={`0;url=${canonicalUrl}`} />
+    <script is:inline define:vars={{ targetUrl: canonicalUrl }}>
+        window.location.replace(targetUrl);
+    </script>
+</head>
+<body style="background-color: #0b0d12; color: #f5f6f8; font-family: system-ui, sans-serif; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; padding: 24px;">
+    <div style="text-align: center; max-width: 560px;">
+        <p style="margin-bottom: 12px; color: #9ca3af;">Redirecting to canonical part page:</p>
+        <p><a href={canonicalUrl} style="color: #00f0ff; font-weight: 600;">{product.title}</a></p>
+    </div>
+</body>
+</>
+) : (
+<>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -355,6 +367,20 @@ const breadcrumbJsonLd = {
             </section>
         )}
 
+        {specEntries.length > 0 && (
+            <section style="margin-top: 24px; background-color: var(--bg-card); border: 1px solid var(--border-color); padding: 30px;">
+                <h2 style="margin-bottom: 20px; font-size: 1.3rem;">Technical Specifications</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px;">
+                    {specEntries.map(([specName, specVal]) => (
+                        <div style="background-color: var(--bg-dark); border: 1px solid var(--border-color); padding: 12px 16px;">
+                            <span style="display: block; font-size: 0.75rem; text-transform: uppercase; color: var(--text-muted); margin-bottom: 4px;">{specName}</span>
+                            <span style="font-size: 0.95rem; font-weight: 600; color: var(--text-main);">{specVal}</span>
+                        </div>
+                    ))}
+                </div>
+            </section>
+        )}
+
         {interchangeList.length > 0 && (
             <section style="margin-top: 24px; background-color: var(--bg-card); border: 1px solid var(--border-color); padding: 30px;">
                 <h2 style="margin-bottom: 20px; font-size: 1.3rem;">OE / Interchange Cross-Reference</h2>
@@ -437,4 +463,6 @@ const breadcrumbJsonLd = {
     </script>
 
 </body>
+</>
+)}
 </html>

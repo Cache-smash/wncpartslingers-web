@@ -1,9 +1,23 @@
+import argparse
 import os
 import base64
 import csv
+import json
 import re
 import xml.etree.ElementTree as ET
 import httpx
+
+INVALID_KEYS = {
+    "",
+    "SYSTEMOBJECT",
+    "SYSTEM.OBJECT[]",
+    "NA",
+    "N/A",
+    "NONE",
+    "NULL",
+    "UNKNOWN",
+    "DOESNOTAPPLY",
+}
 
 NS = "{urn:ebay:apis:eBLBaseComponents}"
 
@@ -114,21 +128,44 @@ def clean_brand(title: str) -> str:
             return b
     return "WNCPARTSLINGERS"
 
+def _resolve_canonical_key(raw: dict, seen_keys: set[str]) -> str | None:
+    raw_candidate = str(raw.get("clean_mpn") or raw.get("mpn") or "").strip()
+    cleaned = re.sub(r"[^a-zA-Z0-9._-]", "", raw_candidate)
+    eid = str(raw.get("ebay_item_id") or "").strip()
+
+    if cleaned.upper() in INVALID_KEYS:
+        if eid and eid not in seen_keys:
+            return eid
+        return None
+
+    if cleaned not in seen_keys:
+        return cleaned
+    if eid:
+        disambiguated = f"{cleaned}-{eid}"
+        if disambiguated not in seen_keys:
+            return disambiguated
+    return None
+
+
 def load_product_lookup() -> dict[str, tuple[str, str]]:
-    """Map ebay_item_id -> (brand, canonical_slug) from src/data/products.json."""
+    """Map ebay_item_id -> (brand, canonical_slug) matching src/lib/catalog.ts."""
     products_path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "products.json")
     lookup: dict[str, tuple[str, str]] = {}
     if not os.path.exists(products_path):
         return lookup
     try:
+        seen_keys: set[str] = set()
         with open(products_path, "r", encoding="utf-8") as f:
             for p in json.load(f):
+                key = _resolve_canonical_key(p, seen_keys)
+                if not key or key in seen_keys:
+                    continue
+                seen_keys.add(key)
                 eid = str(p.get("ebay_item_id") or "").strip()
                 if not eid:
                     continue
                 brand = str(p.get("brand") or "").strip()
-                slug = str(p.get("clean_mpn") or p.get("mpn") or eid).strip()
-                lookup[eid] = (brand, slug)
+                lookup[eid] = (brand, key)
     except Exception:
         pass
     return lookup
@@ -178,22 +215,34 @@ def generate_tsv(items: list[dict], output_path: str):
             ])
 
 def main():
-    print("Authenticating with eBay API via Doppler session...")
-    token = get_oauth_token()
-    print("Fetching active listings...")
-    items = fetch_all_active_listings(token)
-    print(f"Retrieved {len(items)} active items from eBay Motors.")
-    
+    parser = argparse.ArgumentParser(description="Build Pinterest TSV feed and active eBay items JSON.")
+    parser.add_argument(
+        "--offline",
+        action="store_true",
+        help="Regenerate public/catalog.tsv from existing src/data/active_ebay_items.json without calling eBay API",
+    )
+    args = parser.parse_args()
+
+    json_path = r"D:\partslingers-web\src\data\active_ebay_items.json"
+    if args.offline:
+        with open(json_path, "r", encoding="utf-8") as f:
+            items = json.load(f)
+        print(f"Loaded {len(items)} active items offline from {json_path}.")
+    else:
+        print("Authenticating with eBay API via Doppler session...")
+        token = get_oauth_token()
+        print("Fetching active listings...")
+        items = fetch_all_active_listings(token)
+        print(f"Retrieved {len(items)} active items from eBay Motors.")
+        with open(json_path, "w", encoding="utf-8") as f:
+            json.dump(items, f, indent=2)
+        print(f"Saved active items JSON at {json_path}")
+
     os.makedirs(r"D:\partslingers-web\public", exist_ok=True)
     tsv_path = r"D:\partslingers-web\public\catalog.tsv"
     generate_tsv(items, tsv_path)
     print(f"Generated Pinterest Product Feed at {tsv_path} with {len(items)} items.")
-    
-    json_path = r"D:\partslingers-web\src\data\active_ebay_items.json"
-    with open(json_path, "w", encoding="utf-8") as f:
-        json.dump(items, f, indent=2)
-    print(f"Saved active items JSON at {json_path}")
+
 
 if __name__ == "__main__":
-    import json
     main()
