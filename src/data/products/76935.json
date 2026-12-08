@@ -30,16 +30,30 @@
   ],
   "media": [
     {
-      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569205/wnc_parts/Dorman_Help_76935/76935_web_0e514a5d80.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1796736756/wnc_parts/Advance_Auto_Parts_76935/76935_01.jpg",
       "is_primary": true,
       "order": 0,
       "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76935 Dorman Help 76935 GM Gear Shift Knob GM 1975 and Up & Checker 1970 and Up"
     },
     {
-      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569205/wnc_parts/Dorman_Help_76935/76935_web_3381a12ede.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1796736757/wnc_parts/Advance_Auto_Parts_76935/76935_02.jpg",
       "is_primary": false,
       "order": 1,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 76935 Dorman Help 76935 GM Gear Shift Knob GM 1975 and Up & Checker 1970 and Up"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569205/wnc_parts/Dorman_Help_76935/76935_web_0e514a5d80.jpg",
+      "is_primary": false,
+      "order": 2,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 76935 Dorman Help 76935 GM Gear Shift Knob GM 1975 and Up & Checker 1970 and Up"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569205/wnc_parts/Dorman_Help_76935/76935_web_3381a12ede.jpg",
+      "is_primary": false,
+      "order": 3,
       "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76935 Dorman Help 76935 GM Gear Shift Knob GM 1975 and Up & Checker 1970 and Up"
     }
@@ -80,5 +94,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-11-25T01:14:59.858637+00:00"
+  "updated_at": "2026-12-08T13:32:58.408567+00:00"
 }

@@ -70,23 +70,44 @@
   ],
   "media": [
     {
-      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569207/wnc_parts/Dorman_Help_76968/76968_web_4e2e5d7f03.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1796736757/wnc_parts/Federated_Four_Seasons_76968/76968_01.jpg",
       "is_primary": true,
       "order": 0,
       "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76968 Dorman Help 76968 Window Crank Handle 1972-79 Subaru Brat, DL, FE, GF, G"
     },
     {
-      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569207/wnc_parts/Dorman_Help_76968/76968_web_f430f25a42.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1796736758/wnc_parts/Federated_Four_Seasons_76968/76968_02.jpg",
       "is_primary": false,
       "order": 1,
       "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76968 Dorman Help 76968 Window Crank Handle 1972-79 Subaru Brat, DL, FE, GF, G"
     },
     {
-      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569207/wnc_parts/Dorman_Help_76968/76968_web_823ad60d23.jpg",
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1796736759/wnc_parts/Federated_Four_Seasons_76968/76968_03.jpg",
       "is_primary": false,
       "order": 2,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 76968 Dorman Help 76968 Window Crank Handle 1972-79 Subaru Brat, DL, FE, GF, G"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569207/wnc_parts/Dorman_Help_76968/76968_web_4e2e5d7f03.jpg",
+      "is_primary": false,
+      "order": 3,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 76968 Dorman Help 76968 Window Crank Handle 1972-79 Subaru Brat, DL, FE, GF, G"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569207/wnc_parts/Dorman_Help_76968/76968_web_f430f25a42.jpg",
+      "is_primary": false,
+      "order": 4,
+      "media_source": "cloudinary",
+      "alt_text": "Dorman/Help 76968 Dorman Help 76968 Window Crank Handle 1972-79 Subaru Brat, DL, FE, GF, G"
+    },
+    {
+      "url": "https://res.cloudinary.com/ddlzkx9sz/image/upload/v1795569207/wnc_parts/Dorman_Help_76968/76968_web_823ad60d23.jpg",
+      "is_primary": false,
+      "order": 5,
       "media_source": "cloudinary",
       "alt_text": "Dorman/Help 76968 Dorman Help 76968 Window Crank Handle 1972-79 Subaru Brat, DL, FE, GF, G"
     }
@@ -111,5 +132,5 @@
     "inventory_reference_sheet",
     "wnc_parts_master"
   ],
-  "updated_at": "2026-11-25T01:14:59.939013+00:00"
+  "updated_at": "2026-12-08T13:32:58.528324+00:00"
 }
