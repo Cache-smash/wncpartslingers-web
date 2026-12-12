@@ -27,7 +27,8 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 8%;
+    gap: 16px;
+    padding: 20px 5%;
     background-color: rgba(15, 17, 21, 0.95);
     border-bottom: 1px solid var(--border-color);
     position: sticky;
@@ -37,11 +38,25 @@ body {
 }
 
 .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
     font-size: 1.5rem;
     font-weight: 800;
     letter-spacing: 2px;
     text-decoration: none;
     color: var(--text-main);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.logo-mark {
+    height: 40px;
+    width: 40px;
+    border-radius: 4px;
+    object-fit: cover;
+    border: 1px solid var(--border-color);
+    flex-shrink: 0;
 }
 
 .highlight {
@@ -57,8 +72,9 @@ body {
 .nav-links li a {
     color: var(--text-muted);
     text-decoration: none;
-    margin: 0 16px;
+    margin: 0 12px;
     font-weight: 600;
+    white-space: nowrap;
     transition: color 0.3s;
 }
 
@@ -80,6 +96,8 @@ body {
     display: inline-flex;
     align-items: center;
     gap: 8px;
+    white-space: nowrap;
+    flex-shrink: 0;
     transition: background 0.3s, transform 0.2s;
 }
 

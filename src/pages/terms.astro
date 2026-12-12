@@ -33,7 +33,10 @@ import PostHog from '../components/PostHog.astro';
     <meta name="twitter:image" content="https://wncpartslingers.com/og-banner.jpg" />
 
     <meta name="p:domain_verify" content="84b06eac7f89764d1148798575c74a4a" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64x64.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <PostHog />
 </head>
@@ -42,7 +45,8 @@ import PostHog from '../components/PostHog.astro';
     <!-- Header & Navigation -->
     <header class="navbar">
         <a href="/" class="logo">
-            <span class="highlight">WNC</span>PARTSLINGERS
+            <img src="/logo-wnc-charcoal-300x300.png" alt="WNC Parts Slingers" class="logo-mark" width="40" height="40" />
+            <span><span class="highlight">WNC</span>PARTSLINGERS</span>
         </a>
         <nav>
             <ul class="nav-links">
@@ -54,7 +58,6 @@ import PostHog from '../components/PostHog.astro';
                 <li><a href="/shipping/">Shipping</a></li>
                 <li><a href="/returns/">Returns</a></li>
                 <li><a href="/contact/">Contact</a></li>
-                <li><a href="https://www.ebay.com/str/wncpartslingers" target="_blank" rel="noopener">eBay Store</a></li>
             </ul>
         </nav>
         <div class="nav-actions">
