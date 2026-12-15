@@ -42,7 +42,7 @@ export interface CanonicalProduct {
   specifications: Record<string, string>;
   fitments: FitmentRow[];
   shippingCost: number;
-  shippingType: 'Flat' | 'Calculated';
+  shippingType: 'Free' | 'Flat' | 'Calculated';
 }
 
 export interface AliasRedirect {
@@ -98,8 +98,11 @@ function toNumericPrice(val: unknown): number {
   return Number.isFinite(parsed) ? parsed : 0;
 }
 
-function resolveShipping(enrich: any): { shippingCost: number; shippingType: 'Flat' | 'Calculated' } {
+function resolveShipping(enrich: any): { shippingCost: number; shippingType: 'Free' | 'Flat' | 'Calculated' } {
   const shipping = enrich?.shipping;
+  if (shipping?.free_shipping === true || shipping?.policy_id === '268993108017' || shipping?.policy_id === '243215649017') {
+    return { shippingCost: 0, shippingType: 'Free' };
+  }
   if (shipping?.type === 'Flat' && typeof shipping.flat_cost === 'number' && Number.isFinite(shipping.flat_cost) && shipping.flat_cost >= 0) {
     return { shippingCost: shipping.flat_cost, shippingType: 'Flat' };
   }

@@ -1,3 +1,7 @@
+# /// script
+# requires-python = ">=3.12"
+# dependencies = ["httpx>=0.27"]
+# ///
 """
 scripts/enrich_from_ebay.py
 Fetches ItemSpecifics, ItemCompatibilityList, and ShippingDetails/ShippingPackageDetails
@@ -216,6 +220,14 @@ def parse_item_xml(xml_text: str) -> dict[str, Any]:
     ship_type = (sd.findtext("e:ShippingType", "", NS) if sd is not None else "") or ""
     ship_service = (sd.findtext(".//e:ShippingServiceOptions/e:ShippingService", "", NS) if sd is not None else "") or ""
     flat_cost = to_float(sd.findtext(".//e:ShippingServiceOptions/e:ShippingServiceCost", None, NS)) if sd is not None else None
+    free_shipping_flag = (sd.findtext(".//e:ShippingServiceOptions/e:FreeShipping", "", NS) if sd is not None else "").strip().lower()
+    policy_id = (root.findtext(".//e:SellerProfiles/e:SellerShippingProfile/e:ShippingProfileID", "", NS) or "").strip()
+    policy_name = (root.findtext(".//e:SellerProfiles/e:SellerShippingProfile/e:ShippingProfileName", "", NS) or "").strip()
+    free_shipping = (
+        (free_shipping_flag == "true")
+        or (flat_cost is not None and flat_cost == 0.0)
+        or (policy_id in {"268993108017", "243215649017"})
+    )
 
     wmaj = to_float(pkg.findtext("e:WeightMajor", None, NS)) if pkg is not None else None
     wmin = to_float(pkg.findtext("e:WeightMinor", None, NS)) if pkg is not None else None
@@ -236,6 +248,9 @@ def parse_item_xml(xml_text: str) -> dict[str, Any]:
             "type": ship_type or None,
             "service": ship_service or None,
             "flat_cost": flat_cost,
+            "free_shipping": free_shipping,
+            "policy_id": policy_id or None,
+            "policy_name": policy_name or None,
             "weight_oz": weight_oz,
             "dims": dims,
         },
@@ -323,6 +338,7 @@ async def main_async() -> None:
         if (v.get("shipping", {}).get("weight_oz") is not None)
         or (v.get("shipping", {}).get("flat_cost") is not None)
     )
+    with_free_shipping = sum(1 for v in results.values() if v.get("shipping", {}).get("free_shipping") is True)
 
     print(f"Saved enrichment to {OUTPUT_PATH}")
     print(f"Fetched: {len(results)} / {len(item_ids)} | Errors: {len(errors)}")
@@ -330,6 +346,7 @@ async def main_async() -> None:
     print(f"With fitments: {with_fitments}")
     print(f"With specifications: {with_specs}")
     print(f"With weight_oz or flat_cost: {with_shipping}")
+    print(f"With free_shipping: {with_free_shipping}")
     if errors:
         print("Sample errors:", errors[:5])
 
