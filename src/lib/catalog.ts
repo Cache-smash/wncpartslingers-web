@@ -1,5 +1,6 @@
 import productsData from '../data/products.json';
 import activeItemsData from '../data/active_ebay_items.json';
+import ebayEnrichmentData from '../data/ebay_enrichment.json';
 
 export interface MediaItem {
   url: string;
@@ -11,6 +12,13 @@ export interface MediaItem {
 export interface InterchangeItem {
   brand?: string;
   part_number?: string;
+}
+
+export interface FitmentRow {
+  make: string;
+  model: string;
+  years: string;
+  engines: string[];
 }
 
 export interface CanonicalProduct {
@@ -32,6 +40,9 @@ export interface CanonicalProduct {
   media: MediaItem[];
   interchanges: InterchangeItem[];
   specifications: Record<string, string>;
+  fitments: FitmentRow[];
+  shippingCost: number;
+  shippingType: 'Flat' | 'Calculated';
 }
 
 export interface AliasRedirect {
@@ -87,6 +98,22 @@ function toNumericPrice(val: unknown): number {
   return Number.isFinite(parsed) ? parsed : 0;
 }
 
+function resolveShipping(enrich: any): { shippingCost: number; shippingType: 'Flat' | 'Calculated' } {
+  const shipping = enrich?.shipping;
+  if (shipping?.type === 'Flat' && typeof shipping.flat_cost === 'number' && Number.isFinite(shipping.flat_cost) && shipping.flat_cost >= 0) {
+    return { shippingCost: shipping.flat_cost, shippingType: 'Flat' };
+  }
+  const weightOz = Number(shipping?.weight_oz) || 4;
+  let shippingCost = 16.99;
+  if (weightOz <= 4) shippingCost = 4.99;
+  else if (weightOz <= 8) shippingCost = 5.99;
+  else if (weightOz <= 12) shippingCost = 6.99;
+  else if (weightOz <= 16) shippingCost = 7.99;
+  else if (weightOz <= 32) shippingCost = 9.99;
+  else if (weightOz <= 64) shippingCost = 12.99;
+  return { shippingCost, shippingType: 'Calculated' };
+}
+
 const INVALID_KEYS = new Set([
   '',
   'SYSTEMOBJECT',
@@ -119,6 +146,26 @@ function sanitizeSpecifications(rawSpecs: unknown): Record<string, string> {
     cleaned[key] = val;
   }
   return cleaned;
+}
+
+function mergeInterchanges(rawList: unknown, enrichList: unknown): InterchangeItem[] {
+  const merged: InterchangeItem[] = [];
+  const seen = new Set<string>();
+  for (const src of [rawList, enrichList]) {
+    if (!Array.isArray(src)) continue;
+    for (const item of src) {
+      const partNum = String(item?.part_number || '').trim();
+      if (!partNum) continue;
+      const key = partNum.toUpperCase();
+      if (seen.has(key)) continue;
+      seen.add(key);
+      merged.push({
+        brand: String(item?.brand || 'OE/OEM').trim(),
+        part_number: partNum,
+      });
+    }
+  }
+  return merged;
 }
 
 function resolveCanonicalKey(raw: any, seenKeys: Set<string>): string | null {
@@ -175,6 +222,7 @@ function buildCatalog(): {
 
     const eid = raw.ebay_item_id ? String(raw.ebay_item_id).trim() : null;
     const liveItem = eid ? activeByItemId.get(eid) : undefined;
+    const enrich = eid ? (ebayEnrichmentData as Record<string, any>)[eid] : undefined;
     if (eid) matchedItemIds.add(eid);
 
     const rawBrand = String(raw.brand || 'WNCPARTSLINGERS').trim();
@@ -207,6 +255,7 @@ function buildCatalog(): {
       : rawMpnStr || key;
 
     const price = liveItem?.price != null ? toNumericPrice(liveItem.price) : toNumericPrice(raw.price);
+    const shippingInfo = resolveShipping(enrich);
     const prod: CanonicalProduct = {
       canonicalKey: key,
       canonicalUrl: `https://wncpartslingers.com/parts/${key}/`,
@@ -224,8 +273,14 @@ function buildCatalog(): {
       description_markdown: String(raw.description_markdown || ''),
       ebay_item_id: eid,
       media: mediaList,
-      interchanges: Array.isArray(raw.interchanges) ? raw.interchanges : [],
-      specifications: sanitizeSpecifications(raw.specifications),
+      interchanges: mergeInterchanges(raw.interchanges, enrich?.interchanges),
+      specifications: sanitizeSpecifications({
+        ...(enrich?.specifications && typeof enrich.specifications === 'object' ? enrich.specifications : {}),
+        ...(raw.specifications && typeof raw.specifications === 'object' ? raw.specifications : {}),
+      }),
+      fitments: Array.isArray(enrich?.fitments) ? enrich.fitments : [],
+      shippingCost: shippingInfo.shippingCost,
+      shippingType: shippingInfo.shippingType,
     };
 
     canonicalList.push(prod);
@@ -239,6 +294,8 @@ function buildCatalog(): {
     if (!eid || matchedItemIds.has(eid) || seenKeys.has(eid)) continue;
     seenKeys.add(eid);
 
+    const enrich = (ebayEnrichmentData as Record<string, any>)[eid];
+    const shippingInfo = resolveShipping(enrich);
     const normBrand = 'Other / Unbranded';
     const category = 'Automotive Parts';
     const prod: CanonicalProduct = {
@@ -265,8 +322,11 @@ function buildCatalog(): {
           order: 0,
         },
       ],
-      interchanges: [],
-      specifications: {},
+      interchanges: mergeInterchanges([], enrich?.interchanges),
+      specifications: sanitizeSpecifications(enrich?.specifications),
+      fitments: Array.isArray(enrich?.fitments) ? enrich.fitments : [],
+      shippingCost: shippingInfo.shippingCost,
+      shippingType: shippingInfo.shippingType,
     };
 
     canonicalList.push(prod);
@@ -342,12 +402,16 @@ export function getCategoryGroups(): CategoryGroup[] {
 }
 
 export function getRelatedProducts(product: CanonicalProduct, limit = 6): CanonicalProduct[] {
+  const targetMakes = new Set((product.fitments || []).map((f) => f.make.toLowerCase()));
   const scored: Array<{ item: CanonicalProduct; score: number }> = [];
   for (const candidate of getCanonicalProducts()) {
     if (candidate.canonicalKey === product.canonicalKey) continue;
     let score = 0;
     if (candidate.categorySlug === product.categorySlug) score += 3;
     if (candidate.brandSlug === product.brandSlug) score += 2;
+    if (targetMakes.size > 0 && candidate.fitments?.some((f) => targetMakes.has(f.make.toLowerCase()))) {
+      score += 2;
+    }
     if (score > 0) {
       scored.push({ item: candidate, score });
     }

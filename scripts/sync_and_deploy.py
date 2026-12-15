@@ -52,24 +52,67 @@ def validate_dist() -> None:
             raise RuntimeError(f"Non-trailing-slash internal link found in {page_path}")
 
     sitemap_locs = re.findall(r"<loc>(https://wncpartslingers\.com/parts/([^/]+)/)</loc>", sitemap_xml)
-    sample_pages = [
+    base_pages = [
         DIST_DIR / "index.html",
         DIST_DIR / "about" / "index.html",
         DIST_DIR / "contact" / "index.html",
         DIST_DIR / "brands" / "index.html",
         DIST_DIR / "categories" / "index.html",
     ]
-    sample_pages.extend(DIST_DIR / "parts" / slug / "index.html" for _, slug in sitemap_locs[:15])
+    part_pages = [DIST_DIR / "parts" / slug / "index.html" for _, slug in sitemap_locs]
 
     ld_re = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.DOTALL)
-    for page in sample_pages:
+    date_re = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+    for page in base_pages:
         raw = page.read_text(encoding="utf-8")
         blocks = ld_re.findall(raw)
         if not blocks:
             raise RuntimeError(f"No JSON-LD found in {page}")
         for blk in blocks:
             json.loads(blk)
-    print(f"Validated JSON-LD & SEO invariants across {len(sample_pages)} built pages ({len(sitemap_locs)} sitemap part URLs).")
+
+    for page in part_pages:
+        raw = page.read_text(encoding="utf-8")
+        blocks = ld_re.findall(raw)
+        if not blocks:
+            raise RuntimeError(f"No JSON-LD found in {page}")
+        parsed = [json.loads(blk) for blk in blocks]
+        product_ld = next((b for b in parsed if isinstance(b, dict) and b.get("@type") == "Product"), None)
+        if not product_ld:
+            raise RuntimeError(f"Missing @type Product JSON-LD in {page}")
+        for req_field in ("name", "sku", "mpn"):
+            if not str(product_ld.get(req_field) or "").strip():
+                raise RuntimeError(f"Missing Product.{req_field} in {page}")
+        brand = product_ld.get("brand") or {}
+        if not str(brand.get("name") or "").strip():
+            raise RuntimeError(f"Missing Product.brand.name in {page}")
+        images = product_ld.get("image")
+        if not isinstance(images, list) or not images or not str(images[0]).strip():
+            raise RuntimeError(f"Missing Product.image array in {page}")
+        offers = product_ld.get("offers") or {}
+        try:
+            price_val = float(offers.get("price", 0))
+        except (TypeError, ValueError) as exc:
+            raise RuntimeError(f"Invalid offers.price in {page}") from exc
+        if price_val <= 0:
+            raise RuntimeError(f"Non-positive offers.price ({price_val}) in {page}")
+        if offers.get("priceCurrency") != "USD":
+            raise RuntimeError(f"Invalid offers.priceCurrency in {page}")
+        if not date_re.match(str(offers.get("priceValidUntil") or "")):
+            raise RuntimeError(f"Invalid offers.priceValidUntil in {page}")
+        shipping = offers.get("shippingDetails") or {}
+        rate = shipping.get("shippingRate") or {}
+        if rate.get("currency") != "USD" or rate.get("value") is None:
+            raise RuntimeError(f"Missing offers.shippingDetails.shippingRate in {page}")
+        ret = offers.get("hasMerchantReturnPolicy") or {}
+        if ret.get("returnFees") != "https://schema.org/ReturnFeesCustomerResponsibility":
+            raise RuntimeError(f"Invalid offers.hasMerchantReturnPolicy.returnFees in {page}")
+        if ret.get("merchantReturnDays") != 30 or ret.get("applicableCountry") != "US":
+            raise RuntimeError(f"Invalid offers.hasMerchantReturnPolicy window/country in {page}")
+
+    total_validated = len(base_pages) + len(part_pages)
+    print(f"Validated JSON-LD & SEO invariants across {total_validated} built pages ({len(sitemap_locs)} sitemap part URLs).")
 
 
 def deploy_gh_pages() -> None:

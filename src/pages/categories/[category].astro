@@ -15,6 +15,44 @@ const { group } = Astro.props as { group: CategoryGroup };
 const canonicalUrl = `https://wncpartslingers.com/categories/${group.slug}/`;
 const metaDesc = `Shop ${group.count} genuine New Old Stock (NOS) ${group.name} parts. Dispatched within 24 hours from WNCPARTSLINGERS in Hendersonville, NC.`;
 
+const prices = group.items.map((i) => i.price).filter((p) => p > 0);
+const minPrice = prices.length ? Math.min(...prices).toFixed(2) : '0.00';
+const maxPrice = prices.length ? Math.max(...prices).toFixed(2) : '0.00';
+
+const brandCounts = new Map<string, number>();
+const makeCounts = new Map<string, number>();
+for (const item of group.items) {
+  brandCounts.set(item.normalizedBrand, (brandCounts.get(item.normalizedBrand) || 0) + 1);
+  for (const f of item.fitments || []) {
+    makeCounts.set(f.make, (makeCounts.get(f.make) || 0) + 1);
+  }
+}
+const topBrands = Array.from(brandCounts.entries())
+  .sort((a, b) => b[1] - a[1])
+  .slice(0, 5)
+  .map(([name]) => name);
+const topMakes = Array.from(makeCounts.entries())
+  .sort((a, b) => b[1] - a[1])
+  .slice(0, 5)
+  .map(([name]) => name);
+
+const hubIntro = [
+  `Explore ${group.count} genuine New Old Stock (NOS) and OEM ${group.name} parts priced from $${minPrice} to $${maxPrice} across ${topBrands.join(', ') || 'leading manufacturers'}.`,
+  topMakes.length > 0
+    ? `Compatible applications include ${topMakes.join(', ')}, all stocked in Hendersonville, NC for 24-hour dispatch.`
+    : `All components are stocked in Hendersonville, NC for 24-hour dispatch with combined shipping.`,
+].join(' ');
+
+const breadcrumbJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://wncpartslingers.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Categories', item: 'https://wncpartslingers.com/categories/' },
+    { '@type': 'ListItem', position: 3, name: group.name, item: canonicalUrl },
+  ],
+};
+
 const collectionJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
@@ -53,6 +91,7 @@ const collectionJsonLd = {
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <script type="application/ld+json" set:html={JSON.stringify(collectionJsonLd)} />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
     <PostHog />
 </head>
 <body>
@@ -89,7 +128,7 @@ const collectionJsonLd = {
 
         <span class="tagline">// CATEGORY INVENTORY</span>
         <h1 style="font-size: 2.3rem; font-weight: 800; margin-bottom: 8px;">{group.name}</h1>
-        <p style="color: var(--text-muted); margin-bottom: 32px;">{group.count} authentic NOS components in {group.name}, ready to ship from Hendersonville, NC.</p>
+        <p style="color: var(--text-muted); margin-bottom: 32px; max-width: 780px; line-height: 1.65;">{hubIntro}</p>
 
         <div class="parts-grid">
             {group.items.map((item) => (

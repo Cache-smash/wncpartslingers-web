@@ -53,17 +53,33 @@ const priceFormatted = priceNumber.toFixed(2);
 const ebayUrl = product.ebay_item_id
   ? `https://www.ebay.com/itm/${product.ebay_item_id}`
   : 'https://www.ebay.com/str/wncpartslingers';
-const metaDescription = `Buy genuine ${product.normalizedBrand} ${product.mpn} - ${product.title}. Guaranteed NOS / OEM fitment. Ships within 24 hours from Hendersonville, NC.`;
-
-const descriptionLines = (product.description_markdown || '')
-  .split(/\r?\n/)
-  .map((line) => line.trim())
-  .filter(Boolean);
-
 const interchangeList: Array<[string, string]> = (product.interchanges || []).map((i) => [
   i.brand || 'OE/OEM',
   i.part_number || '',
 ]);
+
+const fitmentList = product.fitments || [];
+const topMakes = Array.from(new Set(fitmentList.map((f) => f.make))).slice(0, 3);
+const topInterchanges = interchangeList.map(([, p]) => p).filter(Boolean).slice(0, 2);
+
+const metaParts: string[] = [
+  `Buy genuine ${product.normalizedBrand} ${product.mpn} - ${product.title}.`,
+];
+if (topMakes.length > 0) {
+  metaParts.push(`Fits ${topMakes.join(', ')}.`);
+}
+if (topInterchanges.length > 0) {
+  metaParts.push(`Replaces ${topInterchanges.join(', ')}.`);
+}
+metaParts.push('NOS / OEM fitment. Ships in 24 hrs from NC.');
+const metaDescription = metaParts.join(' ').slice(0, 165);
+
+const descriptionLines = (product.description_markdown || '')
+  .split(/\r?\n/)
+  .map((line) => line.replace(/<[^>]+>/g, '').trim())
+  .filter(Boolean);
+
+const priceValidUntil = new Date(Date.now() + 365 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
 
 const productJsonLd = {
   '@context': 'https://schema.org',
@@ -81,17 +97,24 @@ const productJsonLd = {
   url: canonicalUrl,
   offers: {
     '@type': 'Offer',
-    url: ebayUrl,
+    url: canonicalUrl,
     priceCurrency: 'USD',
     price: priceFormatted,
+    priceValidUntil,
     itemCondition: 'https://schema.org/NewCondition',
-    availability: 'https://schema.org/InStock',
+    availability: product.quantity > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
     seller: {
       '@type': 'Organization',
       name: 'WNCPARTSLINGERS',
+      url: 'https://wncpartslingers.com/',
     },
     shippingDetails: {
       '@type': 'OfferShippingDetails',
+      shippingRate: {
+        '@type': 'MonetaryAmount',
+        value: product.shippingCost.toFixed(2),
+        currency: 'USD',
+      },
       shippingDestination: {
         '@type': 'DefinedRegion',
         addressCountry: 'US',
@@ -118,6 +141,8 @@ const productJsonLd = {
       returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
       merchantReturnDays: 30,
       returnMethod: 'https://schema.org/ReturnByMail',
+      returnFees: 'https://schema.org/ReturnFeesCustomerResponsibility',
+      merchantReturnLink: 'https://wncpartslingers.com/returns/',
     },
   },
 };
@@ -395,6 +420,37 @@ const breadcrumbJsonLd = {
                         </div>
                     ))}
                 </div>
+            </section>
+        )}
+
+        {fitmentList.length > 0 && (
+            <section style="margin-top: 24px; background-color: var(--bg-card); border: 1px solid var(--border-color); padding: 30px;">
+                <h2 style="margin-bottom: 16px; font-size: 1.3rem;">Vehicle Compatibility &amp; Fitment</h2>
+                <div style="overflow-x: auto;">
+                    <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
+                        <thead>
+                            <tr style="border-bottom: 1px solid var(--border-color); text-align: left; color: var(--text-muted); font-size: 0.78rem; text-transform: uppercase;">
+                                <th style="padding: 10px 12px;">Make</th>
+                                <th style="padding: 10px 12px;">Model</th>
+                                <th style="padding: 10px 12px;">Years</th>
+                                <th style="padding: 10px 12px;">Engines</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {fitmentList.map((row) => (
+                                <tr style="border-bottom: 1px solid var(--border-color);">
+                                    <td style="padding: 10px 12px; font-weight: 600; color: var(--text-main);">{row.make}</td>
+                                    <td style="padding: 10px 12px; color: var(--text-main);">{row.model}</td>
+                                    <td style="padding: 10px 12px; font-family: monospace; color: var(--accent-neon);">{row.years}</td>
+                                    <td style="padding: 10px 12px; color: var(--text-muted);">{row.engines && row.engines.length > 0 ? row.engines.join(', ') : 'All Listed'}</td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
+                <p style="margin-top: 14px; font-size: 0.82rem; color: var(--text-muted);">
+                    Verify exact part number and fitment before installation. Contact <a href="mailto:parts@wncpartslingers.com" style="color: var(--accent-neon);">parts@wncpartslingers.com</a> for application confirmation.
+                </p>
             </section>
         )}
 
