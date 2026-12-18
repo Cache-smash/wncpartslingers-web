@@ -63,6 +63,8 @@ def validate_dist() -> None:
 
     ld_re = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.DOTALL)
     date_re = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+    sku_re = re.compile(r"^[A-Za-z0-9._-]{1,50}$")
+    seen_skus: set[str] = set()
 
     for page in base_pages:
         raw = page.read_text(encoding="utf-8")
@@ -84,6 +86,17 @@ def validate_dist() -> None:
         for req_field in ("name", "sku", "mpn"):
             if not str(product_ld.get(req_field) or "").strip():
                 raise RuntimeError(f"Missing Product.{req_field} in {page}")
+        sku_val = str(product_ld.get("sku") or "").strip()
+        if not sku_re.match(sku_val):
+            raise RuntimeError(f"Invalid Product.sku format ({sku_val!r}) in {page}")
+        if "system.object" in sku_val.lower() or sku_val.lower() in ("wnc-na", "na"):
+            raise RuntimeError(f"Placeholder Product.sku ({sku_val!r}) in {page}")
+        if sku_val.upper() in seen_skus:
+            raise RuntimeError(f"Duplicate Product.sku ({sku_val!r}) in {page}")
+        seen_skus.add(sku_val.upper())
+        mpn_val = str(product_ld.get("mpn") or "").strip()
+        if "system.object" in mpn_val.lower() or mpn_val.lower() in ("wnc-na", "na"):
+            raise RuntimeError(f"Placeholder Product.mpn ({mpn_val!r}) in {page}")
         brand = product_ld.get("brand") or {}
         if not str(brand.get("name") or "").strip():
             raise RuntimeError(f"Missing Product.brand.name in {page}")
@@ -99,6 +112,8 @@ def validate_dist() -> None:
             raise RuntimeError(f"Non-positive offers.price ({price_val}) in {page}")
         if offers.get("priceCurrency") != "USD":
             raise RuntimeError(f"Invalid offers.priceCurrency in {page}")
+        if not date_re.match(str(offers.get("validFrom") or "")):
+            raise RuntimeError(f"Invalid offers.validFrom in {page}")
         if not date_re.match(str(offers.get("priceValidUntil") or "")):
             raise RuntimeError(f"Invalid offers.priceValidUntil in {page}")
         shipping = offers.get("shippingDetails") or {}

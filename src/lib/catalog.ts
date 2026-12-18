@@ -120,6 +120,7 @@ function resolveShipping(enrich: any): { shippingCost: number; shippingType: 'Fr
 const INVALID_KEYS = new Set([
   '',
   'SYSTEMOBJECT',
+  'SYSTEM.OBJECT',
   'SYSTEM.OBJECT[]',
   'NA',
   'N/A',
@@ -127,7 +128,62 @@ const INVALID_KEYS = new Set([
   'NULL',
   'UNKNOWN',
   'DOESNOTAPPLY',
+  'WNCNA',
+  'WNCSYSTEMOBJECT',
 ]);
+
+function isInvalidIdentifier(raw: unknown): boolean {
+  const str = String(raw ?? '').trim();
+  if (!str) return true;
+  const upper = str.toUpperCase();
+  if (upper === 'WNC-NA' || upper.includes('SYSTEMOBJECT') || upper.includes('SYSTEM.OBJECT')) {
+    return true;
+  }
+  const alnum = upper.replace(/[^A-Z0-9]/g, '');
+  return INVALID_KEYS.has(alnum);
+}
+
+function sanitizeIdentifierChars(raw: string): string {
+  return raw
+    .replace(/[^A-Za-z0-9._-]+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^[._-]+|[._-]+$/g, '');
+}
+
+function sanitizeSku(rawSku: unknown, fallbackKey: string, seenSkus: Set<string>, eid: string | null): string {
+  const str = String(rawSku ?? '').trim();
+  const fallbackBase = sanitizeIdentifierChars(`WNC-${fallbackKey}`) || `WNC-${eid || 'PART'}`;
+
+  let base = isInvalidIdentifier(str) ? fallbackBase : sanitizeIdentifierChars(str);
+  if (!base) {
+    base = fallbackBase;
+  }
+
+  let candidate = base.slice(0, 50).replace(/[._-]+$/g, '') || fallbackBase.slice(0, 50);
+
+  if (seenSkus.has(candidate.toUpperCase())) {
+    const disambig = sanitizeIdentifierChars(eid || fallbackKey);
+    if (disambig) {
+      const suffix = `-${disambig}`;
+      const maxBaseLen = Math.max(1, 50 - suffix.length);
+      const trimmedBase = candidate.slice(0, maxBaseLen).replace(/[._-]+$/g, '') || candidate.slice(0, maxBaseLen);
+      candidate = `${trimmedBase}${suffix}`;
+    }
+  }
+
+  let counter = 2;
+  const baseForCounter = candidate;
+  while (seenSkus.has(candidate.toUpperCase())) {
+    const suffix = `-${counter}`;
+    const maxBaseLen = Math.max(1, 50 - suffix.length);
+    const trimmedBase = baseForCounter.slice(0, maxBaseLen).replace(/[._-]+$/g, '') || baseForCounter.slice(0, maxBaseLen);
+    candidate = `${trimmedBase}${suffix}`;
+    counter += 1;
+  }
+
+  seenSkus.add(candidate.toUpperCase());
+  return candidate;
+}
 
 function isPlaceholderMedia(m: any): boolean {
   const url = typeof m?.url === 'string' ? m.url.trim() : '';
@@ -214,6 +270,7 @@ function buildCatalog(): {
   }
 
   const seenKeys = new Set<string>();
+  const seenSkus = new Set<string>();
   const matchedItemIds = new Set<string>();
   const canonicalList: CanonicalProduct[] = [];
   const ebayMap = new Map<string, CanonicalProduct>();
@@ -252,10 +309,9 @@ function buildCatalog(): {
       });
     }
 
+    const sku = sanitizeSku(raw.sku || liveItem?.sku, key, seenSkus, eid);
     const rawMpnStr = String(raw.mpn || '').trim();
-    const displayMpn = INVALID_KEYS.has(rawMpnStr.replace(/[^a-zA-Z0-9._-]/g, '').toUpperCase())
-      ? String(raw.sku || eid || key)
-      : rawMpnStr || key;
+    const displayMpn = isInvalidIdentifier(rawMpnStr) ? sku : rawMpnStr;
 
     const price = liveItem?.price != null ? toNumericPrice(liveItem.price) : toNumericPrice(raw.price);
     const shippingInfo = resolveShipping(enrich);
@@ -268,7 +324,7 @@ function buildCatalog(): {
       category,
       categorySlug: slugify(category),
       mpn: displayMpn,
-      sku: String(raw.sku || liveItem?.sku || key),
+      sku,
       title: String(raw.title || liveItem?.title || key),
       price,
       quantity: typeof raw.quantity === 'number' ? raw.quantity : 1,
@@ -299,6 +355,9 @@ function buildCatalog(): {
 
     const enrich = (ebayEnrichmentData as Record<string, any>)[eid];
     const shippingInfo = resolveShipping(enrich);
+    const sku = sanitizeSku(item.sku, eid, seenSkus, eid);
+    const rawItemSku = String(item.sku || '').trim();
+    const displayMpn = isInvalidIdentifier(rawItemSku) ? sku : rawItemSku;
     const normBrand = 'Other / Unbranded';
     const category = 'Automotive Parts';
     const prod: CanonicalProduct = {
@@ -309,8 +368,8 @@ function buildCatalog(): {
       brandSlug: slugify(normBrand),
       category,
       categorySlug: slugify(category),
-      mpn: String(item.sku || eid),
-      sku: String(item.sku || eid),
+      mpn: displayMpn,
+      sku,
       title: String(item.title || eid),
       price: toNumericPrice(item.price),
       quantity: 1,

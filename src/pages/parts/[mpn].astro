@@ -79,6 +79,7 @@ const descriptionLines = (product.description_markdown || '')
   .map((line) => line.replace(/<[^>]+>/g, '').trim())
   .filter(Boolean);
 
+const validFrom = new Date().toISOString().slice(0, 10);
 const priceValidUntil = new Date(Date.now() + 365 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
 
 const productJsonLd = {
@@ -100,6 +101,7 @@ const productJsonLd = {
     url: canonicalUrl,
     priceCurrency: 'USD',
     price: priceFormatted,
+    validFrom,
     priceValidUntil,
     itemCondition: 'https://schema.org/NewCondition',
     availability: product.quantity > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
