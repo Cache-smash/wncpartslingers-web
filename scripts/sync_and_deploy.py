@@ -103,6 +103,8 @@ def validate_dist() -> None:
         images = product_ld.get("image")
         if not isinstance(images, list) or not images or not str(images[0]).strip():
             raise RuntimeError(f"Missing Product.image array in {page}")
+        if any("placehold.co" in str(img).lower() for img in images):
+            raise RuntimeError(f"Placeholder image found in Product.image in {page}")
         offers = product_ld.get("offers") or {}
         try:
             price_val = float(offers.get("price", 0))
@@ -130,7 +132,7 @@ def validate_dist() -> None:
     print(f"Validated JSON-LD & SEO invariants across {total_validated} built pages ({len(sitemap_locs)} sitemap part URLs).")
 
 
-def deploy_gh_pages() -> None:
+def deploy_gh_pages() -> bool:
     if TMP_WORKTREE.exists():
         run(["git", "-C", str(REPO_ROOT), "worktree", "remove", "--force", str(TMP_WORKTREE)])
     run(["git", "-C", str(REPO_ROOT), "worktree", "add", str(TMP_WORKTREE), "gh-pages"])
@@ -143,9 +145,10 @@ def deploy_gh_pages() -> None:
         diff_proc = subprocess.run(["git", "-C", str(TMP_WORKTREE), "diff", "--cached", "--quiet"])
         if diff_proc.returncode == 0:
             print("No changes to deploy on gh-pages.")
-            return
+            return False
         run(["git", "-C", str(TMP_WORKTREE), "commit", "-m", "Deploy updated storefront build"])
         run(["git", "-C", str(TMP_WORKTREE), "push", "origin", "gh-pages"])
+        return True
     finally:
         run(["git", "-C", str(REPO_ROOT), "worktree", "remove", "--force", str(TMP_WORKTREE)])
 
@@ -159,14 +162,16 @@ def main() -> int:
 
     if args.sync_ebay:
         run(["doppler", "run", "--", "uv", "run", str(REPO_ROOT / "scripts" / "build_pinterest_feed.py")])
+        run(["doppler", "run", "--", "uv", "run", str(REPO_ROOT / "scripts" / "enrich_from_ebay.py"), "--only-missing"])
 
     run(["pnpm", "run", "build"])
     validate_dist()
 
+    deployed = False
     if not args.skip_deploy:
-        deploy_gh_pages()
+        deployed = deploy_gh_pages()
 
-    if not args.skip_indexnow:
+    if not args.skip_indexnow and (deployed or args.skip_deploy):
         run(["uv", "run", str(REPO_ROOT / "scripts" / "ping_indexnow.py")])
 
     return 0

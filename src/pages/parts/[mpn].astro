@@ -335,7 +335,11 @@ const breadcrumbJsonLd = {
                     </div>
                     <div class="pdp-spec-row">
                         <span style="color: var(--text-muted);">Availability</span>
-                        <span style="color: #22c55e; font-weight: 700;">In Stock · Ready to Ship</span>
+                        {product.quantity > 0 ? (
+                            <span style="color: #22c55e; font-weight: 700;">In Stock ({product.quantity} Available) · Ready to Ship</span>
+                        ) : (
+                            <span style="color: #ef4444; font-weight: 700;">Out of Stock</span>
+                        )}
                     </div>
                     <div class="pdp-spec-row">
                         <span style="color: var(--text-muted);">Handling Time</span>

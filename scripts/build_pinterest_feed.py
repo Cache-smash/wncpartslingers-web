@@ -1,11 +1,19 @@
+# /// script
+# requires-python = ">=3.12"
+# dependencies = ["httpx>=0.27"]
+# ///
 import argparse
 import os
 import base64
 import csv
 import json
+import logging
 import re
 import xml.etree.ElementTree as ET
 import httpx
+
+logging.getLogger("httpx").setLevel(logging.WARNING)
+logging.getLogger("httpcore").setLevel(logging.WARNING)
 
 INVALID_KEYS = {
     "",
@@ -90,7 +98,18 @@ def fetch_all_active_listings(token: str) -> list[dict]:
             sku = it.findtext(f"{NS}SKU", "")
             gallery = it.findtext(f"{NS}PictureDetails/{NS}GalleryURL", "")
             picture_urls = [p.text for p in it.findall(f".//{NS}PictureDetails/{NS}PictureURL") if p.text]
-            
+
+            qty_avail_txt = it.findtext(f"{NS}QuantityAvailable")
+            if qty_avail_txt is not None and qty_avail_txt.strip().isdigit():
+                quantity = int(qty_avail_txt.strip())
+            else:
+                total_qty = int(it.findtext(f"{NS}Quantity", "1") or "1")
+                sold_qty = int(it.findtext(f"{NS}SellingStatus/{NS}QuantitySold", "0") or "0")
+                quantity = max(0, total_qty - sold_qty)
+
+            if quantity <= 0:
+                continue
+
             # Use high-res image
             image_url = ""
             if picture_urls:
@@ -106,6 +125,7 @@ def fetch_all_active_listings(token: str) -> list[dict]:
                 "title": title,
                 "sku": sku,
                 "price": float(price),
+                "quantity": quantity,
                 "image_url": image_url
             })
         
@@ -147,7 +167,7 @@ def _resolve_canonical_key(raw: dict, seen_keys: set[str]) -> str | None:
     return None
 
 
-def load_product_lookup() -> dict[str, tuple[str, str]]:
+def load_product_lookup(active_ids: set[str] | None = None) -> dict[str, tuple[str, str]]:
     """Map ebay_item_id -> (brand, canonical_slug) matching src/lib/catalog.ts."""
     products_path = os.path.join(os.path.dirname(__file__), "..", "src", "data", "products.json")
     lookup: dict[str, tuple[str, str]] = {}
@@ -157,13 +177,13 @@ def load_product_lookup() -> dict[str, tuple[str, str]]:
         seen_keys: set[str] = set()
         with open(products_path, "r", encoding="utf-8") as f:
             for p in json.load(f):
+                eid = str(p.get("ebay_item_id") or "").strip()
+                if not eid or (active_ids is not None and eid not in active_ids):
+                    continue
                 key = _resolve_canonical_key(p, seen_keys)
                 if not key or key in seen_keys:
                     continue
                 seen_keys.add(key)
-                eid = str(p.get("ebay_item_id") or "").strip()
-                if not eid:
-                    continue
                 brand = str(p.get("brand") or "").strip()
                 lookup[eid] = (brand, key)
     except Exception:
@@ -172,7 +192,8 @@ def load_product_lookup() -> dict[str, tuple[str, str]]:
 
 
 def generate_tsv(items: list[dict], output_path: str):
-    product_lookup = load_product_lookup()
+    active_ids = {str(it["item_id"]).strip() for it in items if it.get("item_id")}
+    product_lookup = load_product_lookup(active_ids)
     fieldnames = [
         "id",
         "title",
@@ -229,10 +250,26 @@ def main():
             items = json.load(f)
         print(f"Loaded {len(items)} active items offline from {json_path}.")
     else:
+        existing_cloudinary: dict[str, str] = {}
+        if os.path.exists(json_path):
+            try:
+                with open(json_path, "r", encoding="utf-8") as f:
+                    for old in json.load(f):
+                        old_id = str(old.get("item_id") or "").strip()
+                        old_img = str(old.get("image_url") or "").strip()
+                        if old_id and "res.cloudinary.com" in old_img:
+                            existing_cloudinary[old_id] = old_img
+            except Exception:
+                pass
+
         print("Authenticating with eBay API via Doppler session...")
         token = get_oauth_token()
         print("Fetching active listings...")
         items = fetch_all_active_listings(token)
+        for it in items:
+            iid = str(it.get("item_id") or "").strip()
+            if iid in existing_cloudinary:
+                it["image_url"] = existing_cloudinary[iid]
         print(f"Retrieved {len(items)} active items from eBay Motors.")
         with open(json_path, "w", encoding="utf-8") as f:
             json.dump(items, f, indent=2)

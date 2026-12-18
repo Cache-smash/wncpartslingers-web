@@ -276,14 +276,17 @@ function buildCatalog(): {
   const ebayMap = new Map<string, CanonicalProduct>();
 
   for (const raw of productsData as any[]) {
+    const eid = raw.ebay_item_id ? String(raw.ebay_item_id).trim() : null;
+    const liveItem = eid ? activeByItemId.get(eid) : undefined;
+    const liveQty = typeof liveItem?.quantity === 'number' ? liveItem.quantity : 1;
+    if (!eid || !liveItem || liveQty <= 0) continue;
+
     const key = resolveCanonicalKey(raw, seenKeys);
     if (!key || seenKeys.has(key)) continue;
     seenKeys.add(key);
 
-    const eid = raw.ebay_item_id ? String(raw.ebay_item_id).trim() : null;
-    const liveItem = eid ? activeByItemId.get(eid) : undefined;
-    const enrich = eid ? (ebayEnrichmentData as Record<string, any>)[eid] : undefined;
-    if (eid) matchedItemIds.add(eid);
+    const enrich = (ebayEnrichmentData as Record<string, any>)[eid];
+    matchedItemIds.add(eid);
 
     const rawBrand = String(raw.brand || 'WNCPARTSLINGERS').trim();
     const normBrand = normalizeBrand(rawBrand);
@@ -327,7 +330,7 @@ function buildCatalog(): {
       sku,
       title: String(raw.title || liveItem?.title || key),
       price,
-      quantity: typeof raw.quantity === 'number' ? raw.quantity : 1,
+      quantity: liveQty,
       condition_badge: String(raw.condition_badge || 'AUTHENTIC NOS'),
       description_markdown: String(raw.description_markdown || ''),
       ebay_item_id: eid,
@@ -350,7 +353,8 @@ function buildCatalog(): {
 
   for (const item of activeItemsData as any[]) {
     const eid = String(item?.item_id || '').trim();
-    if (!eid || matchedItemIds.has(eid) || seenKeys.has(eid)) continue;
+    const liveQty = typeof item?.quantity === 'number' ? item.quantity : 1;
+    if (!eid || liveQty <= 0 || matchedItemIds.has(eid) || seenKeys.has(eid)) continue;
     seenKeys.add(eid);
 
     const enrich = (ebayEnrichmentData as Record<string, any>)[eid];
@@ -372,7 +376,7 @@ function buildCatalog(): {
       sku,
       title: String(item.title || eid),
       price: toNumericPrice(item.price),
-      quantity: 1,
+      quantity: liveQty,
       condition_badge: 'AUTHENTIC NOS',
       description_markdown: `Authentic New Old Stock (NOS) / OEM component: ${item.title}. Precision inspected and dispatched within 24 hours from Hendersonville, NC.`,
       ebay_item_id: eid,

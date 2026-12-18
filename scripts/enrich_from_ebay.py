@@ -9,6 +9,7 @@ for all active listings in src/data/active_ebay_items.json via eBay Trading API 
 and writes compressed enrichment data to src/data/ebay_enrichment.json.
 """
 
+import argparse
 import asyncio
 import base64
 import json
@@ -293,7 +294,28 @@ async def fetch_item(
         return item_id, None, last_err
 
 
-async def main_async() -> None:
+async def main_async(only_missing: bool = False) -> None:
+    active_items = json.loads(ACTIVE_ITEMS_PATH.read_text(encoding="utf-8"))
+    active_id_set = {str(item["item_id"]).strip() for item in active_items if item.get("item_id")}
+
+    results: dict[str, dict[str, Any]] = {}
+    pruned_count = 0
+    if only_missing and OUTPUT_PATH.exists():
+        existing_raw = json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
+        for k, v in existing_raw.items():
+            if k in active_id_set:
+                results[k] = v
+            else:
+                pruned_count += 1
+        item_ids = [iid for iid in active_id_set if iid not in results]
+        if not item_ids:
+            if pruned_count > 0:
+                OUTPUT_PATH.write_text(json.dumps(results, indent=2), encoding="utf-8")
+            print(f"Enrichment up to date ({len(results)} active items, pruned {pruned_count} ended items).")
+            return
+    else:
+        item_ids = list(active_id_set)
+
     token = get_oauth_token()
     app_id = os.environ.get("EBAY_APP_ID", "")
     cert_id = os.environ.get("EBAY_CERT_ID", "")
@@ -310,12 +332,9 @@ async def main_async() -> None:
         "Content-Type": "text/xml; charset=utf-8",
     }
 
-    active_items = json.loads(ACTIVE_ITEMS_PATH.read_text(encoding="utf-8"))
-    item_ids = [str(item["item_id"]).strip() for item in active_items if item.get("item_id")]
-    print(f"Fetching GetItem enrichment for {len(item_ids)} active eBay listings...")
+    print(f"Fetching GetItem enrichment for {len(item_ids)} active eBay listings (only_missing={only_missing}, pruned={pruned_count})...")
 
     sem = asyncio.Semaphore(8)
-    results: dict[str, dict[str, Any]] = {}
     errors: list[tuple[str, str]] = []
 
     async with httpx.AsyncClient(timeout=30.0) as client:
@@ -352,4 +371,11 @@ async def main_async() -> None:
 
 
 if __name__ == "__main__":
-    asyncio.run(main_async())
+    parser = argparse.ArgumentParser(description="Enrich active eBay listings via GetItem.")
+    parser.add_argument(
+        "--only-missing",
+        action="store_true",
+        help="Prune ended items and only fetch GetItem for newly added active_ebay_items",
+    )
+    cli_args = parser.parse_args()
+    asyncio.run(main_async(only_missing=cli_args.only_missing))

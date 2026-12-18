@@ -41,25 +41,32 @@ const activeItemsRaw = JSON.parse(
   fs.readFileSync(new URL('./src/data/active_ebay_items.json', import.meta.url), 'utf-8')
 );
 
+const activeIds = new Set(
+  activeItemsRaw
+    .filter((item) => item?.item_id && (typeof item?.quantity !== 'number' || item.quantity > 0))
+    .map((item) => String(item.item_id).trim())
+);
+
 const seenKeys = new Set();
 const matchedItemIds = new Set();
 const ebayToCanonical = new Map();
 
 for (const raw of productsRaw) {
+  const eid = raw?.ebay_item_id ? String(raw.ebay_item_id).trim() : '';
+  if (!eid || !activeIds.has(eid)) continue;
+
   const key = resolveCanonicalKey(raw, seenKeys);
   if (!key || seenKeys.has(key)) continue;
   seenKeys.add(key);
 
-  const eid = raw?.ebay_item_id ? String(raw.ebay_item_id).trim() : '';
-  if (eid) {
-    matchedItemIds.add(eid);
-    ebayToCanonical.set(eid, key);
-  }
+  matchedItemIds.add(eid);
+  ebayToCanonical.set(eid, key);
 }
 
 for (const item of activeItemsRaw) {
   const eid = String(item?.item_id || '').trim();
-  if (!eid || matchedItemIds.has(eid) || seenKeys.has(eid)) continue;
+  const liveQty = typeof item?.quantity === 'number' ? item.quantity : 1;
+  if (!eid || liveQty <= 0 || matchedItemIds.has(eid) || seenKeys.has(eid)) continue;
   seenKeys.add(eid);
   ebayToCanonical.set(eid, eid);
 }

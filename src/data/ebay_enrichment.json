@@ -1647,30 +1647,6 @@
       ]
     }
   },
-  "315413913390": {
-    "interchanges": [],
-    "specifications": {
-      "Country of Origin": "United States",
-      "MPN": "CCK-11",
-      "Interchange:": "Fluitek # C 6011-8P1",
-      "Unit Quantity": "1"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 80.0,
-      "dims": [
-        12.0,
-        12.0,
-        12.0
-      ]
-    }
-  },
   "318935479048": {
     "interchanges": [
       {
@@ -3024,32 +3000,6 @@
       "policy_name": "Supplemental Shipping",
       "weight_oz": 2.0,
       "dims": null
-    }
-  },
-  "315881639462": {
-    "interchanges": [],
-    "specifications": {
-      "Country of Origin": "United States",
-      "Conductor Stranding:": "19",
-      "Wire Length": "25ft.",
-      "Cond. Material:": "COPPER",
-      "MPN": "730512",
-      "Gauge": "14 AWG"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 8.0,
-      "dims": [
-        8.0,
-        6.0,
-        2.0
-      ]
     }
   },
   "318440953882": {
@@ -4545,224 +4495,6 @@
       ]
     }
   },
-  "318458841381": {
-    "interchanges": [
-      {
-        "brand": "Interchange",
-        "part_number": "69260-12010-01"
-      },
-      {
-        "brand": "OE/OEM",
-        "part_number": "69260-12010"
-      },
-      {
-        "brand": "OE/OEM",
-        "part_number": "69260-12010-04"
-      },
-      {
-        "brand": "OE/OEM",
-        "part_number": "69260-12010-26"
-      },
-      {
-        "brand": "OE/OEM",
-        "part_number": "69260-12010-16"
-      },
-      {
-        "brand": "OE/OEM",
-        "part_number": "69260-12010-03"
-      },
-      {
-        "brand": "OE/OEM",
-        "part_number": "69260-12010-36"
-      },
-      {
-        "brand": "OE/OEM",
-        "part_number": "69260-12010-11"
-      },
-      {
-        "brand": "OE/OEM",
-        "part_number": "69260-12010-05"
-      }
-    ],
-    "specifications": {
-      "Type": "Window Crank",
-      "Number of Pieces": "1",
-      "Color": "Black w/ Silver Knob Face",
-      "Attachment Type": "Clips",
-      "Features": "Easy Installation, Matching Appearance",
-      "Finish": "Black with Silver Knob Face",
-      "Placement on Vehicle": "Front Left, Front Right, Left, Right"
-    },
-    "fitments": [
-      {
-        "make": "Toyota",
-        "model": "4Runner",
-        "years": "1984-1995",
-        "engines": [
-          "2.4L L4",
-          "3.0L V6"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "Camry",
-        "years": "1987-2001",
-        "engines": [
-          "2.2L L4",
-          "3.0L V6",
-          "2.0L L4",
-          "2.5L V6"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "Celica",
-        "years": "1986-1993",
-        "engines": [
-          "2.2L L4",
-          "2.0L L4",
-          "1.6L L4",
-          "2.8L L6"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "Corolla",
-        "years": "1980-2013",
-        "engines": [
-          "1.8L L4",
-          "2.4L L4",
-          "1.6L L4"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "Land Cruiser",
-        "years": "1976-1992",
-        "engines": [
-          "4.0L L6",
-          "4.2L L6",
-          "3.4L L4",
-          "2.4L L4"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "Matrix",
-        "years": "2003-2014",
-        "engines": [
-          "1.8L L4",
-          "2.4L L4"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "MR2",
-        "years": "1985-1989, 1991-1995",
-        "engines": [
-          "2.2L L4",
-          "2.0L L4",
-          "1.6L L4"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "Pickup",
-        "years": "1973-1995",
-        "engines": [
-          "2.4L L4",
-          "3.0L V6",
-          "2.2L L4",
-          "2.0L L4"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "Previa",
-        "years": "1991-1997",
-        "engines": [
-          "2.4L L4"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "Sienna",
-        "years": "1998-2001",
-        "engines": [
-          "3.0L V6"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "Starlet",
-        "years": "1981-1984",
-        "engines": [
-          "1.3L L4"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "Tacoma",
-        "years": "2005-2014",
-        "engines": [
-          "2.7L L4",
-          "4.0L V6"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "Tercel",
-        "years": "1980-1990",
-        "engines": [
-          "1.5L L4"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "Tundra",
-        "years": "2000-2017",
-        "engines": [
-          "5.7L V8",
-          "4.6L V8",
-          "4.0L V6",
-          "4.7L V8",
-          "3.4L V6"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "Van",
-        "years": "1984-1989",
-        "engines": [
-          "2.2L L4",
-          "2.0L L4"
-        ]
-      },
-      {
-        "make": "Toyota",
-        "model": "Yaris",
-        "years": "2004-2016",
-        "engines": [
-          "1.5L L4",
-          "1.3L L4"
-        ]
-      }
-    ],
-    "shipping": {
-      "type": "Flat",
-      "service": "USPSParcel",
-      "flat_cost": 3.49,
-      "free_shipping": false,
-      "policy_id": "268992220017",
-      "policy_name": "Supplemental Shipping",
-      "weight_oz": 3.0,
-      "dims": [
-        8.0,
-        6.0,
-        4.0
-      ]
-    }
-  },
   "318713285667": {
     "interchanges": [
       {
@@ -5120,144 +4852,6 @@
         8.0,
         4.0
       ]
-    }
-  },
-  "318713341824": {
-    "interchanges": [
-      {
-        "brand": "Interchange",
-        "part_number": "10009284"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "10014408"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "12244288"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "1232181"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "1244288"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "1244290"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "1609853"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "1618762"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3211388"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3216332"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3216423"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3229841"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3229842"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "331123"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3462452"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3462453"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3462454"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3462455"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3462456"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3462458"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3462459"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3462460"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3462461"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3462462"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3512904"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3577609"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3614948"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3671087"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3751231"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "3751959"
-      }
-    ],
-    "specifications": {
-      "MPN": "96024"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 8.0,
-      "dims": null
     }
   },
   "317064536627": {
@@ -5719,25 +5313,6 @@
       ]
     }
   },
-  "315317452596": {
-    "interchanges": [],
-    "specifications": {},
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 48.0,
-      "dims": [
-        10.0,
-        8.0,
-        8.0
-      ]
-    }
-  },
   "316013687000": {
     "interchanges": [],
     "specifications": {
@@ -6111,144 +5686,6 @@
       ]
     }
   },
-  "318713341825": {
-    "interchanges": [
-      {
-        "brand": "Interchange",
-        "part_number": "1249716"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "1254268"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "1254731"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "1255806"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "1260631"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "14001196"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "14001960"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "14004457"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "14006706"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "14009023"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "14020671"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "14025296"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "14054897"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "14062288"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "25504140"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "357016"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "367137"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "373524"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "373525"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "4105937"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "4241992"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "4241993"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "4268768"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "4271913"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "460766"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "466302"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "472863"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "473495"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "5214119"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "5214401"
-      }
-    ],
-    "specifications": {
-      "MPN": "96020"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Flat",
-      "service": "USPSParcel",
-      "flat_cost": 3.49,
-      "free_shipping": false,
-      "policy_id": "268992220017",
-      "policy_name": "Supplemental Shipping",
-      "weight_oz": 8.0,
-      "dims": null
-    }
-  },
   "317064660439": {
     "interchanges": [],
     "specifications": {
@@ -6321,53 +5758,6 @@
       "dims": [
         10.0,
         8.0,
-        4.0
-      ]
-    }
-  },
-  "318351260768": {
-    "interchanges": [],
-    "specifications": {
-      "Type": "Fence Stretcher",
-      "MPN": "679153",
-      "Country of Origin": "United States"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 12.0,
-      "dims": [
-        8.0,
-        8.0,
-        6.0
-      ]
-    }
-  },
-  "316833380678": {
-    "interchanges": [],
-    "specifications": {
-      "Country of Origin": "United States",
-      "Material": "Brass",
-      "MPN": "670044",
-      "End C (for Tees)": "Hose Barb"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 3.0,
-      "dims": [
-        7.0,
-        4.0,
         4.0
       ]
     }
@@ -7140,23 +6530,6 @@
       "dims": null
     }
   },
-  "318676634490": {
-    "interchanges": [],
-    "specifications": {
-      "MPN": "13916"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 4.0,
-      "dims": null
-    }
-  },
   "318857030536": {
     "interchanges": [],
     "specifications": {
@@ -7316,62 +6689,6 @@
       "dims": [
         16.0,
         9.0,
-        2.0
-      ]
-    }
-  },
-  "318441886711": {
-    "interchanges": [],
-    "specifications": {
-      "Type": "Door Handle",
-      "Number of Pieces": "1",
-      "Color": "Black",
-      "Attachment Type": "Clips",
-      "Features": "Easy Installation, Matching Appearance",
-      "Placement on Vehicle": "Left, Right"
-    },
-    "fitments": [
-      {
-        "make": "Volkswagen",
-        "model": "Beetle",
-        "years": "1969-1979",
-        "engines": [
-          "1.6L H4",
-          "1.5L H4"
-        ]
-      },
-      {
-        "make": "Volkswagen",
-        "model": "Rabbit Convertible",
-        "years": "1980-1984",
-        "engines": [
-          "1.8L L4",
-          "1.7L L4",
-          "1.6L L4"
-        ]
-      },
-      {
-        "make": "Volkswagen",
-        "model": "Rabbit Pickup",
-        "years": "1980-1981",
-        "engines": [
-          "1.6L L4",
-          "1.7L L4",
-          "1.5L L4"
-        ]
-      }
-    ],
-    "shipping": {
-      "type": "Flat",
-      "service": "USPSParcel",
-      "flat_cost": 3.49,
-      "free_shipping": false,
-      "policy_id": "268992220017",
-      "policy_name": "Supplemental Shipping",
-      "weight_oz": 3.0,
-      "dims": [
-        6.0,
-        4.0,
         2.0
       ]
     }
@@ -11314,30 +10631,6 @@
       ]
     }
   },
-  "316054217759": {
-    "interchanges": [],
-    "specifications": {
-      "Sheath Color": "Yellow",
-      "Conductor Material": "Copper",
-      "MPN": "64411",
-      "Item Length": "15 ft"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 6.0,
-      "dims": [
-        6.0,
-        6.0,
-        3.0
-      ]
-    }
-  },
   "317226072648": {
     "interchanges": [
       {
@@ -12064,31 +11357,6 @@
       "policy_id": "268993108017",
       "policy_name": "Free Shipping (Lower 48)",
       "weight_oz": 4.0,
-      "dims": [
-        8.0,
-        6.0,
-        4.0
-      ]
-    }
-  },
-  "317422988429": {
-    "interchanges": [],
-    "specifications": {
-      "Unit Type": "Unit",
-      "MPN": "45173",
-      "Material": "Steel/Acrylic",
-      "Unit Quantity": "1",
-      "Country of Origin": "United States"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 12.0,
       "dims": [
         8.0,
         6.0,
@@ -13525,31 +12793,6 @@
       "policy_name": "Supplemental Shipping",
       "weight_oz": 4.0,
       "dims": null
-    }
-  },
-  "317715333006": {
-    "interchanges": [],
-    "specifications": {
-      "Housing Color": "White",
-      "Number of Bulbs": "1",
-      "Features": "DOT-Certified, SAE-Certified",
-      "Lens Color": "Red",
-      "Lighting Technology": "Incandescent"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 2.0,
-      "dims": [
-        8.0,
-        6.0,
-        2.0
-      ]
     }
   },
   "318716152218": {
@@ -15383,59 +14626,6 @@
       "dims": null
     }
   },
-  "318386231608": {
-    "interchanges": [],
-    "specifications": {
-      "Type": "Window Crank",
-      "Number of Pieces": "1",
-      "Color": "Black",
-      "Features": "Durable, Easy Installation, Matching Appearance",
-      "Placement on Vehicle": "Front Left, Front Right, Left, Rear Left, Rear Right, Right"
-    },
-    "fitments": [
-      {
-        "make": "Honda",
-        "model": "Accord",
-        "years": "1978-1981",
-        "engines": [
-          "1.8L L4",
-          "1.6L L4"
-        ]
-      },
-      {
-        "make": "Honda",
-        "model": "Civic",
-        "years": "1978-1981",
-        "engines": [
-          "1.3L L4",
-          "1.5L L4",
-          "1.2L L4"
-        ]
-      },
-      {
-        "make": "Honda",
-        "model": "Prelude",
-        "years": "1979-1980",
-        "engines": [
-          "1.8L L4"
-        ]
-      }
-    ],
-    "shipping": {
-      "type": "Flat",
-      "service": "USPSParcel",
-      "flat_cost": 3.49,
-      "free_shipping": false,
-      "policy_id": "268992220017",
-      "policy_name": "Supplemental Shipping",
-      "weight_oz": 3.0,
-      "dims": [
-        8.0,
-        6.0,
-        4.0
-      ]
-    }
-  },
   "318716187297": {
     "interchanges": [
       {
@@ -15905,30 +15095,6 @@
       ]
     }
   },
-  "317145852564": {
-    "interchanges": [],
-    "specifications": {
-      "Country of Origin": "United States",
-      "Wire Length": "100 ft",
-      "MPN": "514 W, 1314-9",
-      "Gauge": "14 AWG"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 32.0,
-      "dims": [
-        8.0,
-        6.0,
-        6.0
-      ]
-    }
-  },
   "318229063766": {
     "interchanges": [],
     "specifications": {
@@ -15995,38 +15161,6 @@
         8.0,
         6.0,
         4.0
-      ]
-    }
-  },
-  "318035260237": {
-    "interchanges": [
-      {
-        "brand": "Interchange",
-        "part_number": "44540"
-      }
-    ],
-    "specifications": {
-      "Wattage": "25 Amps",
-      "Number of Bulbs": "12",
-      "Placement on Vehicle": "Engine",
-      "Type": "Relay",
-      "Voltage": "12 V",
-      "Country of Origin": "United States",
-      "Lighting Technology": "Incandescent"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Flat",
-      "service": "USPSParcel",
-      "flat_cost": 3.49,
-      "free_shipping": false,
-      "policy_id": "268992220017",
-      "policy_name": "Supplemental Shipping",
-      "weight_oz": 3.0,
-      "dims": [
-        8.0,
-        6.0,
-        2.0
       ]
     }
   },
@@ -16424,34 +15558,6 @@
       ]
     }
   },
-  "315999113067": {
-    "interchanges": [],
-    "specifications": {
-      "Country of Origin": "United States",
-      "Burst Pressure (PSI):": "12,000 PSI",
-      "Type": "Grease Gun",
-      "Power Source": "Manual",
-      "Color": "Black",
-      "MPN": "GW-4598B",
-      "Item Length": "12 in",
-      "Item Weight": "1"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 8.0,
-      "dims": [
-        6.0,
-        6.0,
-        2.0
-      ]
-    }
-  },
   "318178508632": {
     "interchanges": [],
     "specifications": {
@@ -16552,69 +15658,6 @@
       "policy_name": "Supplemental Shipping",
       "weight_oz": 2.0,
       "dims": null
-    }
-  },
-  "318178541961": {
-    "interchanges": [
-      {
-        "brand": "Interchange",
-        "part_number": "FO2800101"
-      },
-      {
-        "brand": "OE/OEM",
-        "part_number": "D4TZ-13405-A"
-      },
-      {
-        "brand": "Superseded",
-        "part_number": "D5UZ 13405 A"
-      }
-    ],
-    "specifications": {
-      "Light Color": "Red",
-      "Type": "Tail Lights",
-      "Items Included": "As Pictured",
-      "Features": "DOT-Certified, SAE-Certified",
-      "Lens Color": "Red",
-      "Placement on Vehicle": "Left, Rear"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 15.0,
-      "dims": [
-        12.0,
-        8.0,
-        6.0
-      ]
-    }
-  },
-  "317146088017": {
-    "interchanges": [],
-    "specifications": {
-      "Country of Origin": "United States",
-      "Wire Length": "100 ft",
-      "MPN": "516 BL, 1316-6",
-      "Gauge": "16 AWG"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 32.0,
-      "dims": [
-        8.0,
-        6.0,
-        6.0
-      ]
     }
   },
   "318716292669": {
@@ -17470,45 +16513,6 @@
       "dims": null
     }
   },
-  "318178544138": {
-    "interchanges": [
-      {
-        "brand": "Interchange",
-        "part_number": "FO2800101"
-      },
-      {
-        "brand": "OE/OEM",
-        "part_number": "D4TZ-13404-A"
-      },
-      {
-        "brand": "Superseded",
-        "part_number": "D5UZ 13405 A"
-      }
-    ],
-    "specifications": {
-      "Light Color": "Red",
-      "Type": "Tail Lights",
-      "Items Included": "As Pictured",
-      "Features": "DOT-Certified, SAE-Certified",
-      "Lens Color": "Red",
-      "Placement on Vehicle": "Rear, Right"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 15.0,
-      "dims": [
-        12.0,
-        8.0,
-        6.0
-      ]
-    }
-  },
   "316741987017": {
     "interchanges": [],
     "specifications": {
@@ -17977,49 +16981,6 @@
       ]
     }
   },
-  "316742110947": {
-    "interchanges": [],
-    "specifications": {},
-    "fitments": [],
-    "shipping": {
-      "type": "Flat",
-      "service": "USPSParcel",
-      "flat_cost": 3.49,
-      "free_shipping": false,
-      "policy_id": "268992220017",
-      "policy_name": "Supplemental Shipping",
-      "weight_oz": 8.0,
-      "dims": [
-        6.0,
-        6.0,
-        4.0
-      ]
-    }
-  },
-  "317146469567": {
-    "interchanges": [],
-    "specifications": {
-      "Country of Origin": "United States",
-      "Wire Length": "100 ft",
-      "MPN": "516 G, 1316-5",
-      "Gauge": "16 AWG"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 32.0,
-      "dims": [
-        8.0,
-        6.0,
-        6.0
-      ]
-    }
-  },
   "318716292671": {
     "interchanges": [],
     "specifications": {
@@ -18072,28 +17033,6 @@
       "policy_name": "Supplemental Shipping",
       "weight_oz": 2.0,
       "dims": null
-    }
-  },
-  "317925660552": {
-    "interchanges": [],
-    "specifications": {
-      "Unit Type": "Unit",
-      "Unit Quantity": "1"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 8.0,
-      "dims": [
-        8.0,
-        6.0,
-        2.0
-      ]
     }
   },
   "318612214645": {
@@ -18430,28 +17369,6 @@
       ]
     }
   },
-  "317146673463": {
-    "interchanges": [],
-    "specifications": {
-      "Country of Origin": "United States",
-      "Original/Reproduction": "Vintage Original"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 32.0,
-      "dims": [
-        8.0,
-        8.0,
-        8.0
-      ]
-    }
-  },
   "318716292676": {
     "interchanges": [],
     "specifications": {
@@ -18627,29 +17544,6 @@
         6.0,
         4.0,
         1.0
-      ]
-    }
-  },
-  "314444263224": {
-    "interchanges": [],
-    "specifications": {
-      "Type": "Pull-On, Push-Off",
-      "Features": "Chrome",
-      "Country of Origin": "United States"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 2.0,
-      "dims": [
-        6.0,
-        6.0,
-        2.0
       ]
     }
   },
@@ -20142,108 +19036,6 @@
       ]
     }
   },
-  "860136511233": {
-    "interchanges": [
-      {
-        "brand": "Interchange",
-        "part_number": "1263776"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "14020672"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "14030003"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "14047085"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "14069044"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "25508094"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "25510095"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "25510096"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "25510097"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "25510375"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "25512106"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "25512107"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "25512108"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "25513308"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "25514873"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "25515312"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "25523766"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "469506"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "D0RY 9652-A"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "FIAT96022"
-      }
-    ],
-    "specifications": {
-      "Finish": "Aluminum"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 8.0,
-      "dims": [
-        12.0,
-        6.0,
-        6.0
-      ]
-    }
-  },
   "314285077511": {
     "interchanges": [],
     "specifications": {
@@ -20339,34 +19131,6 @@
       "policy_name": "Free Shipping (Lower 48)",
       "weight_oz": 4.0,
       "dims": null
-    }
-  },
-  "860180391760": {
-    "interchanges": [],
-    "specifications": {
-      "Type": "Door Lock Knob",
-      "Warranty": "No Warranty",
-      "Custom Bundle": "No",
-      "Surface Finish": "Chrome Plated",
-      "Vintage Part": "Yes",
-      "Unit Quantity": "2",
-      "Modified Item": "No",
-      "Placement on Vehicle": "Left & Right"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 4.0,
-      "dims": [
-        8.0,
-        6.0,
-        4.0
-      ]
     }
   },
   "860150753149": {
@@ -24700,37 +23464,6 @@
       "dims": null
     }
   },
-  "318661330293": {
-    "interchanges": [
-      {
-        "brand": "Interchange",
-        "part_number": "179-2012"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "211294"
-      },
-      {
-        "brand": "OE/OEM",
-        "part_number": "458483"
-      }
-    ],
-    "specifications": {
-      "Color": "Brass",
-      "MPN": "21129"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 8.0,
-      "dims": null
-    }
-  },
   "314870702641": {
     "interchanges": [],
     "specifications": {
@@ -27384,25 +26117,6 @@
       ]
     }
   },
-  "318861375671": {
-    "interchanges": [],
-    "specifications": {
-      "Type": "Universal Joint Strap Kit",
-      "Vintage Part": "Yes",
-      "MPN": "81000"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 4.0,
-      "dims": null
-    }
-  },
   "318943062166": {
     "interchanges": [
       {
@@ -28186,33 +26900,6 @@
       "dims": [
         6.0,
         4.0,
-        2.0
-      ]
-    }
-  },
-  "315520177640": {
-    "interchanges": [],
-    "specifications": {
-      "Type": "Side Marker Light Assembly",
-      "Number of Bulbs": "1",
-      "Features": "DOT-Certified, SAE-Certified",
-      "Lens Color": "Red",
-      "Placement on Vehicle": "Left, Rear, Right",
-      "Lighting Technology": "Incandescent",
-      "MPN": "45832"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Flat",
-      "service": "USPSParcel",
-      "flat_cost": 3.49,
-      "free_shipping": false,
-      "policy_id": "268992220017",
-      "policy_name": "Supplemental Shipping",
-      "weight_oz": 2.0,
-      "dims": [
-        8.0,
-        6.0,
         2.0
       ]
     }
@@ -29447,50 +28134,6 @@
       ]
     }
   },
-  "316030157533": {
-    "interchanges": [],
-    "specifications": {
-      "Wire Length": "15ft.",
-      "MPN": "64411",
-      "Gauge": "14 AWG"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 6.0,
-      "dims": [
-        8.0,
-        6.0,
-        4.0
-      ]
-    }
-  },
-  "318273064297": {
-    "interchanges": [],
-    "specifications": {
-      "MPN": "13905"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Flat",
-      "service": "USPSParcel",
-      "flat_cost": 3.49,
-      "free_shipping": false,
-      "policy_id": "268992220017",
-      "policy_name": "Supplemental Shipping",
-      "weight_oz": 2.0,
-      "dims": [
-        6.0,
-        4.0,
-        2.0
-      ]
-    }
-  },
   "318291658732": {
     "interchanges": [],
     "specifications": {
@@ -29530,29 +28173,6 @@
       ]
     }
   },
-  "317034282178": {
-    "interchanges": [],
-    "specifications": {
-      "Type": "Tail Light Assembly",
-      "Item Height": "6.75 in.",
-      "Item Width": "5.75 in."
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 32.0,
-      "dims": [
-        12.0,
-        8.0,
-        8.0
-      ]
-    }
-  },
   "318186176688": {
     "interchanges": [
       {
@@ -29585,29 +28205,6 @@
         8.0,
         8.0,
         8.0
-      ]
-    }
-  },
-  "318943445937": {
-    "interchanges": [],
-    "specifications": {
-      "Type": "Carburetor Pre-Heater Hose",
-      "Vintage Part": "Yes",
-      "MPN": "96020"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 6.0,
-      "dims": [
-        10.0,
-        8.0,
-        6.0
       ]
     }
   },
@@ -34772,42 +33369,6 @@
       ]
     }
   },
-  "318091997314": {
-    "interchanges": [
-      {
-        "brand": "Interchange",
-        "part_number": "80250"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "65218"
-      },
-      {
-        "brand": "Interchange",
-        "part_number": "K032"
-      }
-    ],
-    "specifications": {
-      "Type": "Automatic Transmissions Drain Plug",
-      "Country of Manufacture": "United States",
-      "Country of Origin": "United States"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 4.0,
-      "dims": [
-        6.0,
-        4.0,
-        2.0
-      ]
-    }
-  },
   "318471819603": {
     "interchanges": [],
     "specifications": {
@@ -36223,43 +34784,6 @@
       "dims": null
     }
   },
-  "317747818637": {
-    "interchanges": [
-      {
-        "brand": "Interchange",
-        "part_number": "44540"
-      }
-    ],
-    "specifications": {
-      "Voltage Rating": "12",
-      "Wattage": "25 Amps",
-      "Number of Bulbs": "12",
-      "Placement on Vehicle": "Engine",
-      "Type": "Relay",
-      "NumberOfItems": "1",
-      "Voltage": "12 V",
-      "Height (In.)": "1-1/8",
-      "Package Quantity": "1",
-      "Width (In.)": "1",
-      "Length (In.)": "1",
-      "Lighting Technology": "Incandescent"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Flat",
-      "service": "USPSParcel",
-      "flat_cost": 3.49,
-      "free_shipping": false,
-      "policy_id": "268992220017",
-      "policy_name": "Supplemental Shipping",
-      "weight_oz": 3.0,
-      "dims": [
-        8.0,
-        6.0,
-        2.0
-      ]
-    }
-  },
   "318767179742": {
     "interchanges": [],
     "specifications": {
@@ -36822,33 +35346,6 @@
       "weight_oz": 3.0,
       "dims": [
         8.0,
-        6.0,
-        2.0
-      ]
-    }
-  },
-  "317641456437": {
-    "interchanges": [],
-    "specifications": {
-      "Screw Size": "1/2\"",
-      "Type": "Hex Head Bolt",
-      "System of Measurement": "Inch",
-      "Grade": "Grade 5",
-      "Material": "Steel",
-      "Thread Size": "1/2\"-13",
-      "Head Style": "Hex Head"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 1.0,
-      "dims": [
-        6.0,
         6.0,
         2.0
       ]
@@ -37635,32 +36132,6 @@
       ]
     }
   },
-  "314884731582": {
-    "interchanges": [],
-    "specifications": {
-      "Type": "Test Clip",
-      "Color": "Bronze",
-      "Contact Material": "Copper",
-      "MPN": "BU-25C, T-17B",
-      "Material": "Solid Copper",
-      "Item Length": "4.00 in."
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 12.0,
-      "dims": [
-        12.0,
-        12.0,
-        12.0
-      ]
-    }
-  },
   "316678263167": {
     "interchanges": [],
     "specifications": {
@@ -37677,57 +36148,6 @@
       "weight_oz": 4.0,
       "dims": [
         6.0,
-        6.0,
-        4.0
-      ]
-    }
-  },
-  "317613404953": {
-    "interchanges": [],
-    "specifications": {
-      "Warranty": "No Warranty",
-      "Bulb Type": "Incandescent",
-      "Fitment Type": "Direct Replacement",
-      "Bulbs Included": "No",
-      "Voltage": "12V",
-      "Vintage Part": "Yes",
-      "Placement on Vehicle": "Front",
-      "Country of Origin": "United States"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 3.0,
-      "dims": [
-        6.0,
-        6.0,
-        4.0
-      ]
-    }
-  },
-  "315536681595": {
-    "interchanges": [],
-    "specifications": {
-      "Country of Origin": "United States",
-      "Year": "1986",
-      "Color": "Black Silver"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Flat",
-      "service": "USPSParcel",
-      "flat_cost": 3.49,
-      "free_shipping": false,
-      "policy_id": "268992220017",
-      "policy_name": "Supplemental Shipping",
-      "weight_oz": 4.0,
-      "dims": [
-        8.0,
         6.0,
         4.0
       ]
@@ -37949,80 +36369,6 @@
         8.0,
         6.0,
         4.0
-      ]
-    }
-  },
-  "316402300073": {
-    "interchanges": [],
-    "specifications": {
-      "Type": "Set",
-      "Number of Pieces": "5 (including Screwdriver)",
-      "Color": "Orange",
-      "Item Diameter": "1/4\" Bits",
-      "Star Size": "T15, T20, T25 & T30",
-      "Material": "ABS Plastic, Alloy Steel",
-      "Drive Type": "Torx",
-      "MPN": "T-422B"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 8.0,
-      "dims": [
-        8.0,
-        6.0,
-        4.0
-      ]
-    }
-  },
-  "318260346690": {
-    "interchanges": [
-      {
-        "brand": "Interchange",
-        "part_number": "HLX-DOR03368-CL360A50"
-      }
-    ],
-    "specifications": {
-      "Generic_Keywords 1": "Universal Speedometer Cable Kit",
-      "Features": "Easy Installation",
-      "Item Length": "72\" in",
-      "Universal Fitment": "Yes"
-    },
-    "fitments": [
-      {
-        "make": "Chevrolet",
-        "model": "Matiz",
-        "years": "2011-2015",
-        "engines": [
-          "1.0L L4"
-        ]
-      },
-      {
-        "make": "Pontiac",
-        "model": "Matiz",
-        "years": "2004-2010",
-        "engines": [
-          "1.0L L4"
-        ]
-      }
-    ],
-    "shipping": {
-      "type": "Calculated",
-      "service": null,
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 6.0,
-      "dims": [
-        6.0,
-        6.0,
-        2.0
       ]
     }
   },
@@ -39112,28 +37458,6 @@
       ]
     }
   },
-  "318260585111": {
-    "interchanges": [],
-    "specifications": {
-      "System of Measurement": "SAE",
-      "Size": "5/8\" & 3/4\""
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 4.0,
-      "dims": [
-        60.0,
-        6.0,
-        4.0
-      ]
-    }
-  },
   "317360932938": {
     "interchanges": [
       {
@@ -39300,31 +37624,6 @@
         6.0,
         6.0,
         3.0
-      ]
-    }
-  },
-  "316701638751": {
-    "interchanges": [],
-    "specifications": {
-      "Model": "7917",
-      "Holder Type": "Key Chain Key Ring(s)",
-      "Number of Sizes": "Three at 1\", 1-\u215b\" & 1-\u00bc\"",
-      "Holder Color": "Silver",
-      "Holder Material": "Nickel Plated Spring Steel"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 2.0,
-      "dims": [
-        6.0,
-        4.0,
-        1.0
       ]
     }
   },
@@ -42486,31 +40785,6 @@
       "dims": null
     }
   },
-  "315987971459": {
-    "interchanges": [],
-    "specifications": {
-      "Current Type": "DC",
-      "Features": "Illuminated",
-      "Color": "Blue",
-      "MPN": "40240, SW-24",
-      "Operation Method": "On/Off"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 2.0,
-      "dims": [
-        6.0,
-        4.0,
-        2.0
-      ]
-    }
-  },
   "318705938719": {
     "interchanges": [],
     "specifications": {
@@ -42528,31 +40802,6 @@
       "policy_name": "Supplemental Shipping",
       "weight_oz": 2.0,
       "dims": null
-    }
-  },
-  "317758844712": {
-    "interchanges": [],
-    "specifications": {
-      "Type": "Hydraulic Grease Fitting(s)",
-      "Package Quantity": "Pack of 10",
-      "Unit Quantity": "10",
-      "Country of Origin": "Germany",
-      "California Prop 65 Warning": "Cancer and Reproductive Harm - www.P65Warnings.ca.gov -"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 4.0,
-      "dims": [
-        6.0,
-        4.0,
-        2.0
-      ]
     }
   },
   "314972301035": {
@@ -43536,29 +41785,6 @@
         8.0,
         6.0,
         4.0
-      ]
-    }
-  },
-  "318889509980": {
-    "interchanges": [],
-    "specifications": {
-      "Type": "Automatic Transmission Shift Lever Control Rod Bushing",
-      "Material": "Rubber",
-      "MPN": "02373"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 3.0,
-      "dims": [
-        8.0,
-        6.0,
-        2.0
       ]
     }
   },
@@ -46918,37 +45144,6 @@
       ]
     }
   },
-  "318096165289": {
-    "interchanges": [],
-    "specifications": {
-      "Mounting Style": "Surface Mount",
-      "Type": "Dome Light Assembly / Marker Light",
-      "Housing Color": "White",
-      "Quantity": "1",
-      "Number of Bulbs": "2",
-      "Features": "SAE-Certified",
-      "Item Length": "4 in",
-      "Lens Color": "Clear",
-      "Item Width": "2 in",
-      "Lighting Technology": "Incandescent",
-      "Country of Origin": "United States"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 2.0,
-      "dims": [
-        8.0,
-        6.0,
-        4.0
-      ]
-    }
-  },
   "316084825577": {
     "interchanges": [],
     "specifications": {
@@ -48693,27 +46888,6 @@
       "dims": null
     }
   },
-  "318096174299": {
-    "interchanges": [],
-    "specifications": {
-      "Country of Origin": "United States"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 1.0,
-      "dims": [
-        6.0,
-        4.0,
-        1.0
-      ]
-    }
-  },
   "318705938746": {
     "interchanges": [],
     "specifications": {
@@ -48945,33 +47119,6 @@
         8.0,
         6.0,
         3.0
-      ]
-    }
-  },
-  "317656730310": {
-    "interchanges": [],
-    "specifications": {
-      "Unit Type": "Unit",
-      "Year of Publication": "1988",
-      "# of Pages:": "132",
-      "Publisher": "Dorman Products",
-      "Unit Quantity": "1",
-      "Media Type": "Paper",
-      "Country of Origin": "United States"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 12.0,
-      "dims": [
-        12.0,
-        8.0,
-        1.0
       ]
     }
   },
@@ -50888,32 +49035,6 @@
       ]
     }
   },
-  "317525022531": {
-    "interchanges": [],
-    "specifications": {
-      "Color": "Amber",
-      "Features": "Easy Installation, Water-Resistant",
-      "Material": "Aluminum reflector housing, Acrylic reflector",
-      "Universal Fitment": "Yes",
-      "Placement on Vehicle": "Front, Left, Rear, Right",
-      "Country of Origin": "United States"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 2.0,
-      "dims": [
-        6.0,
-        4.0,
-        2.0
-      ]
-    }
-  },
   "318869322534": {
     "interchanges": [],
     "specifications": {
@@ -50980,33 +49101,6 @@
       ]
     }
   },
-  "318028645744": {
-    "interchanges": [],
-    "specifications": {
-      "Type": "Clamp-On Convex Blind Spot Mirror",
-      "Color": "Stainless Steel",
-      "Attachment Type": "Clamp-On",
-      "Features": "Includes 5\" Extension Arm",
-      "Universal Fitment": "Yes",
-      "Finish": "Polished",
-      "Placement on Vehicle": "Left, Right"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 32.0,
-      "dims": [
-        10.0,
-        8.0,
-        6.0
-      ]
-    }
-  },
   "318552902803": {
     "interchanges": [],
     "specifications": {
@@ -51025,29 +49119,6 @@
       "policy_id": "268993108017",
       "policy_name": "Free Shipping (Lower 48)",
       "weight_oz": 3.0,
-      "dims": [
-        6.0,
-        4.0,
-        2.0
-      ]
-    }
-  },
-  "318097403902": {
-    "interchanges": [],
-    "specifications": {
-      "Part Number": "7574",
-      "Manufacture Date": "1986",
-      "Country of Origin": "Hong Kong"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Flat",
-      "service": "USPSParcel",
-      "flat_cost": 3.49,
-      "free_shipping": false,
-      "policy_id": "268992220017",
-      "policy_name": "Supplemental Shipping",
-      "weight_oz": 4.0,
       "dims": [
         6.0,
         4.0,
@@ -51099,38 +49170,6 @@
       "dims": [
         12.0,
         10.0,
-        8.0
-      ]
-    }
-  },
-  "314880729914": {
-    "interchanges": [],
-    "specifications": {
-      "Hook Style": "Traditional",
-      "Color": "Red",
-      "Material": "Steel",
-      "MPN": "HO-638B",
-      "Item Length": "7-1/2\"",
-      "Mounting": "Wall Mounted",
-      "Type": "Screw Hook",
-      "Item Height": "4-3/8\"",
-      "Number in Pack": "2",
-      "Model": "PAIR",
-      "Features": "Easy Installation",
-      "Number of Hooks": "2"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 12.0,
-      "dims": [
-        10.0,
-        8.0,
         8.0
       ]
     }
@@ -51220,27 +49259,6 @@
         6.0,
         4.0,
         2.0
-      ]
-    }
-  },
-  "860170087959": {
-    "interchanges": [],
-    "specifications": {
-      "Country of Origin": "United States"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 32.0,
-      "dims": [
-        20.0,
-        6.0,
-        6.0
       ]
     }
   },
@@ -52788,29 +50806,6 @@
       ]
     }
   },
-  "317267672928": {
-    "interchanges": [],
-    "specifications": {
-      "Clamp Type": "Standard C-Clamp",
-      "MPN": "T-496B",
-      "Unit Quantity": "1"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 8.0,
-      "dims": [
-        8.0,
-        6.0,
-        2.0
-      ]
-    }
-  },
   "316987235502": {
     "interchanges": [],
     "specifications": {},
@@ -52850,30 +50845,6 @@
         6.0,
         6.0,
         2.0
-      ]
-    }
-  },
-  "314830475137": {
-    "interchanges": [],
-    "specifications": {
-      "Country of Origin": "United States",
-      "Unit Type": "Unit",
-      "MPN": "79R",
-      "Unit Quantity": "1"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Flat",
-      "service": "USPSParcel",
-      "flat_cost": 3.49,
-      "free_shipping": false,
-      "policy_id": "268992220017",
-      "policy_name": "Supplemental Shipping",
-      "weight_oz": 4.0,
-      "dims": [
-        8.0,
-        6.0,
-        3.0
       ]
     }
   },
@@ -54914,27 +52885,6 @@
       ]
     }
   },
-  "317454837267": {
-    "interchanges": [],
-    "specifications": {
-      "Vintage Part": "Yes"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": true,
-      "policy_id": "268993108017",
-      "policy_name": "Free Shipping (Lower 48)",
-      "weight_oz": 8.0,
-      "dims": [
-        8.0,
-        6.0,
-        2.0
-      ]
-    }
-  },
   "318651387174": {
     "interchanges": [
       {
@@ -55066,29 +53016,6 @@
       "policy_name": "Supplemental Shipping",
       "weight_oz": 2.0,
       "dims": null
-    }
-  },
-  "315358271546": {
-    "interchanges": [],
-    "specifications": {
-      "Interchange:": "30711",
-      "Country of Origin": "United States",
-      "Part Type": "Reflector"
-    },
-    "fitments": [],
-    "shipping": {
-      "type": "Calculated",
-      "service": "USPSParcel",
-      "flat_cost": null,
-      "free_shipping": false,
-      "policy_id": "242892117017",
-      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
-      "weight_oz": 2.0,
-      "dims": [
-        6.0,
-        4.0,
-        2.0
-      ]
     }
   },
   "318754290950": {
@@ -55626,6 +53553,3920 @@
       "weight_oz": 1.0,
       "dims": [
         6.0,
+        4.0,
+        2.0
+      ]
+    }
+  },
+  "860229841437": {
+    "interchanges": [],
+    "specifications": {
+      "Features": "Durable Construction",
+      "Type": "Wire, Cable and Related Components",
+      "Unit Quantity": "1",
+      "Unit Type": "Kit",
+      "Universal Fitment": "No",
+      "Vintage Part": "No",
+      "Country of Origin": "United States",
+      "MPN": "03374"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 2.0,
+      "dims": [
+        6.0,
+        4.0,
+        2.0
+      ]
+    }
+  },
+  "860230568667": {
+    "interchanges": [
+      {
+        "brand": "Interchange",
+        "part_number": "Pioneer CF-101"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "ATP ZA-101"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "NAPA 6151109"
+      },
+      {
+        "brand": "OE/OEM",
+        "part_number": "D0TZ-7515-A"
+      }
+    ],
+    "specifications": {
+      "Type": "clutch fork",
+      "MPN": "14552"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 32.0,
+      "dims": [
+        15.0,
+        8.0,
+        8.0
+      ]
+    }
+  },
+  "860230172199": {
+    "interchanges": [],
+    "specifications": {
+      "Transmission Type": "Automatic / Manual",
+      "Unit Quantity": "1",
+      "Unit Type": "Unit",
+      "Universal Fitment": "No",
+      "Vintage Part": "No"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 6.0,
+      "dims": [
+        6.0,
+        4.0,
+        2.0
+      ]
+    }
+  },
+  "860223162768": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Splash Guard",
+      "Color": "Stainless Steel & Black",
+      "Material": "Stainless Steel & Vinyl",
+      "Item Height": "13-1/8\"",
+      "Item Width": "9\"",
+      "Placement on Vehicle": "Front, Rear, Left, Right",
+      "Items Included": "Mounting Hardware",
+      "Attachment Type": "Screws",
+      "Features": "Chrome FORD Lettering, Sold as a Pair (Set of 2)",
+      "Country of Origin": "United States",
+      "Vintage Part": "Yes",
+      "Manufacturer Warranty": "No Warranty"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 32.0,
+      "dims": null
+    }
+  },
+  "860237406422": {
+    "interchanges": [],
+    "specifications": {
+      "Gage Type": "Feeler Gage",
+      "MPN": "662505",
+      "Country of Origin": "United States"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 4.0,
+      "dims": [
+        6.0,
+        4.0,
+        2.0
+      ]
+    }
+  },
+  "860231551992": {
+    "interchanges": [
+      {
+        "brand": "OE/OEM",
+        "part_number": "DG10"
+      },
+      {
+        "brand": "OE/OEM",
+        "part_number": "6D1015"
+      },
+      {
+        "brand": "OE/OEM",
+        "part_number": "K-97CG"
+      }
+    ],
+    "specifications": {
+      "Type": "Distributor Drive Gear",
+      "Features": "Drives both distributor & oil pump, Material: Cast iron",
+      "Universal Fitment": "No",
+      "Vintage Part": "Yes",
+      "Unit Quantity": "1",
+      "Unit Type": "Unit",
+      "Country of Origin": "United States",
+      "MPN": "90451"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 4.0,
+      "dims": [
+        6.0,
+        4.0,
+        2.0
+      ]
+    }
+  },
+  "860230569618": {
+    "interchanges": [
+      {
+        "brand": "Interchange",
+        "part_number": "CP1"
+      }
+    ],
+    "specifications": {
+      "Type": "Flexible Rubber Drain Plug",
+      "Thread Diameter": "1/2\" / .500\"",
+      "Item Diameter": "\u00bd\" in.",
+      "Items Included": "Drain Plug & Installation Tool",
+      "Material": "Neoprene Rubber",
+      "Universal Fitment": "Yes",
+      "Country of Origin": "United States"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 1.0,
+      "dims": [
+        6.0,
+        4.0,
+        2.0
+      ]
+    }
+  },
+  "860245219335": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Hydraulic Grease Fitting(s)",
+      "Package Quantity": "Pack of 10",
+      "Unit Quantity": "10",
+      "Country of Origin": "Germany",
+      "California Prop 65 Warning": "Cancer and Reproductive Harm - www.P65Warnings.ca.gov -"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 4.0,
+      "dims": [
+        6.0,
+        4.0,
+        2.0
+      ]
+    }
+  },
+  "860230606024": {
+    "interchanges": [],
+    "specifications": {
+      "Unit Type": "Unit",
+      "Vintage Part": "Yes",
+      "Universal Fitment": "Yes",
+      "Unit Quantity": "1"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 3.0,
+      "dims": [
+        6.0,
+        4.0,
+        2.0
+      ]
+    }
+  },
+  "860222306601": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Speedometer Cable",
+      "Item Length": "108 in",
+      "Material": "Steel",
+      "Items Included": "Inner Cable Core, Drive Tip, Spacer Washer, Staking Tool, Instructions",
+      "Universal Fitment": "Yes",
+      "Vintage Part": "Yes",
+      "Features": "Cut-to-Fit Inner Core"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 8.0,
+      "dims": null
+    }
+  },
+  "860245529211": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Clevis Pin Assortment",
+      "Number of Pieces": "3",
+      "Pin Length": "2 in",
+      "Pin Diameters Included": "1/4\", 5/16\", 3/8\"",
+      "Material": "Steel",
+      "Finish": "Zinc Plated"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 2.0,
+      "dims": null
+    }
+  },
+  "860230222142": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Spindle Nut",
+      "Unit Type": "Unit",
+      "Unit Quantity": "1",
+      "Universal Fitment": "No",
+      "Vintage Part": "Yes",
+      "Placement on Vehicle": "Front"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 4.0,
+      "dims": [
+        6.0,
+        4.0,
+        1.0
+      ]
+    }
+  },
+  "860230582783": {
+    "interchanges": [],
+    "specifications": {
+      "Placement on Vehicle": "Front, Dashboard",
+      "Type": "Cigarette Lighter Element",
+      "Vintage Part": "Yes",
+      "MPN": "56458"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 4.0,
+      "dims": [
+        8.0,
+        6.0,
+        2.0
+      ]
+    }
+  },
+  "860234512488": {
+    "interchanges": [],
+    "specifications": {
+      "Color": "Black w/ White Lettering",
+      "Items Included": "Mounting Screws",
+      "Material": "Plastic",
+      "Vintage Part": "Yes",
+      "Placement on Vehicle": "Front, Left, Rear, Right",
+      "Type": "Splash Guard",
+      "Item Height": "13\"",
+      "Attachment Type": "Screws",
+      "Features": "Car Wash Safe, Washable",
+      "Universal Fitment": "Yes",
+      "Finish": "Black w/ White \"Firebird\" Lettering",
+      "Country of Origin": "United States",
+      "Item Width": "7-\u00bc\"",
+      "Performance Part": "No"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 15.0,
+      "dims": [
+        12.0,
+        8.0,
+        4.0
+      ]
+    }
+  },
+  "860230585658": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Air Intake Hose",
+      "Placement on Vehicle": "Engine Compartment"
+    },
+    "fitments": [
+      {
+        "make": "Ford",
+        "model": "E-100 Econoline",
+        "years": "1977",
+        "engines": [
+          "4.9L L6"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "1975-1976",
+        "engines": [
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "F-250",
+        "years": "1975-1976",
+        "engines": [
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "F-350",
+        "years": "1975-1976",
+        "engines": [
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Jeep",
+        "model": "CJ5",
+        "years": "1979-1981",
+        "engines": [
+          "5.0L V8"
+        ]
+      },
+      {
+        "make": "Jeep",
+        "model": "CJ7",
+        "years": "1979-1981",
+        "engines": [
+          "5.0L V8"
+        ]
+      }
+    ],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 24.0,
+      "dims": [
+        8.0,
+        8.0,
+        6.0
+      ]
+    }
+  },
+  "860230587280": {
+    "interchanges": [
+      {
+        "brand": "Interchange",
+        "part_number": "CF-416B"
+      }
+    ],
+    "specifications": {
+      "Type": "Fuel Inlet",
+      "Manufacturer Warranty": "No Warranty",
+      "Material": "Steel",
+      "Vintage Part": "Yes",
+      "Country of Origin": "United States"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 4.0,
+      "dims": [
+        8.0,
+        6.0,
+        2.0
+      ]
+    }
+  },
+  "860241246707": {
+    "interchanges": [
+      {
+        "brand": "OE/OEM",
+        "part_number": "4070"
+      }
+    ],
+    "specifications": {
+      "Vintage Part": "Yes",
+      "Unit Quantity": "5",
+      "Country of Origin": "United States"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 112.0,
+      "dims": [
+        12.0,
+        8.0,
+        8.0
+      ]
+    }
+  },
+  "860230565147": {
+    "interchanges": [
+      {
+        "brand": "Interchange",
+        "part_number": "411-07"
+      }
+    ],
+    "specifications": {
+      "Universal Fitment": "Yes",
+      "Country of Origin": "United States"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 2.0,
+      "dims": [
+        6.0,
+        6.0,
+        2.0
+      ]
+    }
+  },
+  "860227636561": {
+    "interchanges": [],
+    "specifications": {
+      "Thread Diameter": "1/2 in",
+      "Type": "Piggyback",
+      "Color": "Silver",
+      "Material": "Steel",
+      "Item Length": "0.549 in",
+      "MPN": "65208"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 4.0,
+      "dims": [
+        8.0,
+        8.0,
+        4.0
+      ]
+    }
+  },
+  "860244934955": {
+    "interchanges": [],
+    "specifications": {
+      "End B Diameter": "1/4\" Male NPT",
+      "End A Diameter": "1/4\" Hose Barb",
+      "Material": "Brass",
+      "MPN": "670044",
+      "End C (for Tees)": "Hose Barb",
+      "Country of Origin": "United States",
+      "End A-to-End B": "Hose Barb- to-NPT"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 2.0,
+      "dims": [
+        7.0,
+        4.0,
+        4.0
+      ]
+    }
+  },
+  "860234434769": {
+    "interchanges": [],
+    "specifications": {
+      "Number of Pieces": "2",
+      "Items Included": "Mounting Hardware, Screws",
+      "Color": "Chrome",
+      "Material": "Plastic",
+      "Vintage Part": "Yes",
+      "Placement on Vehicle": "Front, Left, Right",
+      "Type": "Standard Mirror Assembly",
+      "Mirror Adjustment Method": "Manual Fold",
+      "Attachment Type": "Bolt-On",
+      "Features": "One-Point Mount Break-Away Design, Completely Assembled for Easy Installation",
+      "Universal Fitment": "Yes",
+      "Finish": "Polished",
+      "Country of Origin": "United States",
+      "Item Weight": "5 lb",
+      "Performance Part": "No"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 128.0,
+      "dims": [
+        12.0,
+        12.0,
+        12.0
+      ]
+    }
+  },
+  "860230581846": {
+    "interchanges": [],
+    "specifications": {
+      "Number of Poles": "1",
+      "Number of Phases": "1",
+      "Number of Ways": "1",
+      "Material": "Glass",
+      "Number in Pack": "3",
+      "Finish": "Clear",
+      "Fuse Body Type": "Plug (Screw In)",
+      "Maximum Amperage": "15 Amp",
+      "Application": "Home/Garden",
+      "Number of Circuits": "1",
+      "Type": "Type W",
+      "Mounting Style": "Screw",
+      "Fuse Type": "Edison Base Type W",
+      "Current Type": "AC",
+      "Color": "Clear",
+      "Tripping Characteristics": "Standard",
+      "Fuse Classification": "Type W",
+      "Country of Origin": "United States",
+      "Control Style": "Analog/Mechanical",
+      "Voltage": "101-150 V",
+      "Operation Method": "Manual",
+      "Fuse Speed": "Standard",
+      "Current Rating": "Rated 15 Amp - 125 Volt AC Only",
+      "MPN": "84010",
+      "Model": "Type W",
+      "Protection Properties": "Overcurrent Protection",
+      "Electrical Connection": "Screw Terminal",
+      "Orientation": "Vertical",
+      "Protection Device": "Fuse",
+      "Room": "Any Room",
+      "Unit Type": "Unit",
+      "Unit Quantity": "3"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 3.0,
+      "dims": [
+        6.0,
+        6.0,
+        3.0
+      ]
+    }
+  },
+  "860245219258": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Tail Light Assembly",
+      "Item Height": "6.75 in.",
+      "Item Width": "5.75 in."
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 32.0,
+      "dims": [
+        12.0,
+        8.0,
+        8.0
+      ]
+    }
+  },
+  "860215509203": {
+    "interchanges": [],
+    "specifications": {
+      "Color": "Black w/ Chrome Lettering",
+      "Items Included": "Mounting Screws",
+      "Vintage Part": "Yes",
+      "Placement on Vehicle": "Front, Left, Rear, Right",
+      "Type": "Splash Guard",
+      "Item Height": "13\"",
+      "Attachment Type": "Screws",
+      "Features": "Car Wash Safe, Washable",
+      "Universal Fitment": "Yes",
+      "Finish": "Black w/ Metallic Chrome Lettering",
+      "Country of Origin": "United States",
+      "Item Width": "7-1/2\""
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 12.0,
+      "dims": [
+        12.0,
+        8.0,
+        6.0
+      ]
+    }
+  },
+  "860237353299": {
+    "interchanges": [],
+    "specifications": {
+      "Unit Type": "Unit",
+      "Unit Quantity": "1",
+      "Country of Origin": "United States"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 8.0,
+      "dims": [
+        6.0,
+        6.0,
+        2.0
+      ]
+    }
+  },
+  "860245219124": {
+    "interchanges": [],
+    "specifications": {
+      "System of Measurement": "SAE",
+      "Size": "5/8\" & 3/4\""
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 4.0,
+      "dims": [
+        60.0,
+        6.0,
+        4.0
+      ]
+    }
+  },
+  "860222327095": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Multi-Bit Screwdriver",
+      "Set or Single Item": "Set",
+      "Number of Pieces": "6",
+      "Drive Type": "Mixed Set",
+      "Features": "Magnetic, Bit Holder",
+      "Country of Origin": "United States"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 8.0,
+      "dims": null
+    }
+  },
+  "860230363008": {
+    "interchanges": [
+      {
+        "brand": "Interchange",
+        "part_number": "49934"
+      },
+      {
+        "brand": "OE/OEM",
+        "part_number": "378137"
+      },
+      {
+        "brand": "OE/OEM",
+        "part_number": "600194"
+      }
+    ],
+    "specifications": {},
+    "fitments": [
+      {
+        "make": "Buick",
+        "model": "Century",
+        "years": "1980",
+        "engines": [
+          "3.8L V6"
+        ]
+      },
+      {
+        "make": "Buick",
+        "model": "Electra",
+        "years": "1968-1971, 1975-1976, 1978-1979, 1981-1984",
+        "engines": [
+          "5.0L V8",
+          "6.6L V8",
+          "7.5L V8",
+          "7.0L V8"
+        ]
+      },
+      {
+        "make": "Buick",
+        "model": "Gran Sport",
+        "years": "1967",
+        "engines": [
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Buick",
+        "model": "LeSabre",
+        "years": "1970, 1975-1977, 1981-1985",
+        "engines": [
+          "3.8L V6",
+          "5.0L V8",
+          "5.7L V8",
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Buick",
+        "model": "Regal",
+        "years": "1977-1987",
+        "engines": [
+          "3.8L V6",
+          "5.0L V8",
+          "4.1L V6",
+          "4.9L V8",
+          "5.7L V8"
+        ]
+      },
+      {
+        "make": "Buick",
+        "model": "Riviera",
+        "years": "1965-1966, 1970-1972",
+        "engines": [
+          "7.5L V8",
+          "7.0L V8",
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Buick",
+        "model": "Roadmaster",
+        "years": "1991-1996",
+        "engines": [
+          "5.7L V8",
+          "5.0L V8"
+        ]
+      },
+      {
+        "make": "Buick",
+        "model": "Skylark",
+        "years": "1968, 1971-1972",
+        "engines": [
+          "5.7L V8",
+          "4.1L L6"
+        ]
+      },
+      {
+        "make": "Cadillac",
+        "model": "Calais",
+        "years": "1965",
+        "engines": [
+          "7.0L V8"
+        ]
+      },
+      {
+        "make": "Cadillac",
+        "model": "DeVille",
+        "years": "1965-1984",
+        "engines": [
+          "4.1L V8",
+          "4.1L V6",
+          "6.0L V8",
+          "7.0L V8",
+          "8.2L V8",
+          "7.7L V8"
+        ]
+      },
+      {
+        "make": "Cadillac",
+        "model": "Eldorado",
+        "years": "1966",
+        "engines": [
+          "7.0L V8"
+        ]
+      },
+      {
+        "make": "Cadillac",
+        "model": "Fleetwood",
+        "years": "1966, 1975-1981, 1983-1986, 1993-1996",
+        "engines": [
+          "5.7L V8",
+          "5.0L V8",
+          "4.1L V8",
+          "6.0L V8",
+          "7.0L V8",
+          "8.2L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Astro",
+        "years": "1985, 1987-2002",
+        "engines": [
+          "4.3L V6",
+          "2.5L L4"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Bel Air",
+        "years": "1965-1968, 1974-1975",
+        "engines": [
+          "5.7L V8",
+          "5.3L V8",
+          "4.6L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Blazer",
+        "years": "1995-1997",
+        "engines": [
+          "4.3L V6"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "C10",
+        "years": "1975-1986",
+        "engines": [
+          "4.3L V6",
+          "5.0L V8",
+          "5.7L V8",
+          "6.2L V8",
+          "4.1L L6",
+          "4.8L L6"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "C10 Suburban",
+        "years": "1975-1986",
+        "engines": [
+          "5.0L V8",
+          "5.7L V8",
+          "7.4L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Camaro",
+        "years": "1969, 1972-1973, 1975-1990",
+        "engines": [
+          "5.7L V8",
+          "3.1L V6",
+          "5.0L V8",
+          "2.8L V6",
+          "4.4L V8",
+          "3.8L V6"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Caprice",
+        "years": "1966-1968, 1971, 1973-1980, 1982, 1984-1996",
+        "engines": [
+          "4.3L V8",
+          "5.7L V8",
+          "5.0L V8",
+          "4.3L V6",
+          "3.8L V6",
+          "4.4L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Chevelle",
+        "years": "1966, 1968, 1970, 1975-1977",
+        "engines": [
+          "5.7L V8",
+          "5.0L V8",
+          "6.5L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Chevy II",
+        "years": "1966-1967",
+        "engines": [
+          "3.2L L6",
+          "3.8L L6"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "El Camino",
+        "years": "1969, 1971, 1973-1984",
+        "engines": [
+          "3.8L V6",
+          "5.7L V8",
+          "4.4L V8",
+          "3.3L V6",
+          "5.0L V8",
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "G10",
+        "years": "1975-1995",
+        "engines": [
+          "5.0L V8",
+          "5.7L V8",
+          "4.3L V6"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "G20",
+        "years": "1980-1995",
+        "engines": [
+          "5.0L V8",
+          "5.7L V8",
+          "4.3L V6",
+          "6.2L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Impala",
+        "years": "1965-1969, 1971-1985, 1994-1996",
+        "engines": [
+          "5.7L V8",
+          "6.6L V8",
+          "7.4L V8",
+          "5.3L V8",
+          "5.4L V8",
+          "5.0L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "K5 Blazer",
+        "years": "1975-1976, 1978, 1982, 1984",
+        "engines": [
+          "5.7L V8",
+          "6.2L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Malibu",
+        "years": "1978-1981",
+        "engines": [
+          "3.8L V6",
+          "5.7L V8",
+          "4.4L V8",
+          "3.3L V6"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Monte Carlo",
+        "years": "1970, 1972, 1975-1981, 1983-1988",
+        "engines": [
+          "4.3L V6",
+          "5.0L V8",
+          "3.8L V6",
+          "4.4L V8",
+          "5.7L V8",
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Nova",
+        "years": "1974-1979",
+        "engines": [
+          "4.1L L6",
+          "5.7L V8",
+          "5.0L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "R10",
+        "years": "1987",
+        "engines": [
+          "5.0L V8",
+          "5.7L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "R10 Suburban",
+        "years": "1987-1988",
+        "engines": [
+          "5.7L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "R1500 Suburban",
+        "years": "1989-1991",
+        "engines": [
+          "5.7L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "S10",
+        "years": "1982, 1984, 1986-1989, 1991-2002",
+        "engines": [
+          "2.2L L4",
+          "4.3L V6",
+          "2.5L L4",
+          "2.8L V6",
+          "2.0L L4"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "S10 Blazer",
+        "years": "1991, 1993",
+        "engines": [
+          "3.1L V6",
+          "4.3L V6"
+        ]
+      },
+      {
+        "make": "GMC",
+        "model": "C15",
+        "years": "1975-1978",
+        "engines": [
+          "5.7L V8"
+        ]
+      },
+      {
+        "make": "GMC",
+        "model": "C1500",
+        "years": "1979-1986",
+        "engines": [
+          "4.3L V6",
+          "5.0L V8",
+          "5.7L V8",
+          "4.1L L6",
+          "6.2L V8"
+        ]
+      },
+      {
+        "make": "GMC",
+        "model": "C1500 Suburban",
+        "years": "1985",
+        "engines": [
+          "5.7L V8"
+        ]
+      },
+      {
+        "make": "GMC",
+        "model": "Caballero",
+        "years": "1978",
+        "engines": [
+          "5.7L V8"
+        ]
+      },
+      {
+        "make": "GMC",
+        "model": "G15",
+        "years": "1978",
+        "engines": [
+          "5.7L V8"
+        ]
+      },
+      {
+        "make": "GMC",
+        "model": "G1500",
+        "years": "1979, 1985-1987, 1990-1995",
+        "engines": [
+          "5.0L V8",
+          "5.7L V8",
+          "4.3L V6"
+        ]
+      },
+      {
+        "make": "GMC",
+        "model": "G2500",
+        "years": "1980, 1983-1995",
+        "engines": [
+          "5.0L V8",
+          "5.7L V8",
+          "6.5L V8",
+          "4.3L V6",
+          "6.2L V8"
+        ]
+      },
+      {
+        "make": "GMC",
+        "model": "Jimmy",
+        "years": "1975, 1978-1981, 1995-1997",
+        "engines": [
+          "4.3L V6",
+          "5.0L V8",
+          "5.7L V8"
+        ]
+      },
+      {
+        "make": "GMC",
+        "model": "R1500",
+        "years": "1987",
+        "engines": [
+          "5.0L V8",
+          "5.7L V8",
+          "6.2L V8"
+        ]
+      },
+      {
+        "make": "GMC",
+        "model": "R1500 Suburban",
+        "years": "1989-1991",
+        "engines": [
+          "5.7L V8"
+        ]
+      },
+      {
+        "make": "GMC",
+        "model": "S15",
+        "years": "1982, 1984, 1987-1988",
+        "engines": [
+          "2.5L L4",
+          "2.8L V6",
+          "4.3L V6",
+          "1.9L L4"
+        ]
+      },
+      {
+        "make": "GMC",
+        "model": "S15 Jimmy",
+        "years": "1991",
+        "engines": [
+          "4.3L V6"
+        ]
+      },
+      {
+        "make": "GMC",
+        "model": "Safari",
+        "years": "1985, 1990, 1992-1993, 1998, 2002",
+        "engines": [
+          "4.3L V6"
+        ]
+      },
+      {
+        "make": "GMC",
+        "model": "Sonoma",
+        "years": "1992, 1994, 1996, 1998, 2000-2002",
+        "engines": [
+          "2.2L L4",
+          "4.3L V6"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "442",
+        "years": "1968-1969",
+        "engines": [
+          "7.5L V8",
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "98",
+        "years": "1975-1978, 1980-1984",
+        "engines": [
+          "5.0L V8",
+          "5.7L V8",
+          "6.6L V8",
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "Custom Cruiser",
+        "years": "1984, 1987-1992",
+        "engines": [
+          "5.7L V8",
+          "5.0L V8"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "Cutlass",
+        "years": "1973-1981",
+        "engines": [
+          "3.8L V6",
+          "4.3L V8",
+          "4.4L V8",
+          "5.7L V8",
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "Cutlass Calais",
+        "years": "1983-1984",
+        "engines": [
+          "5.0L V8"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "Cutlass Supreme",
+        "years": "1975-1988",
+        "engines": [
+          "5.0L V8",
+          "3.8L V6",
+          "5.7L V8",
+          "4.3L V8"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "Delta 88",
+        "years": "1975-1985",
+        "engines": [
+          "5.0L V8",
+          "5.7L V8",
+          "6.6L V8",
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Pontiac",
+        "model": "Bonneville",
+        "years": "1966, 1968, 1976, 1978-1979, 1986",
+        "engines": [
+          "3.8L V6",
+          "4.9L V8",
+          "6.6L V8",
+          "6.4L V8"
+        ]
+      },
+      {
+        "make": "Pontiac",
+        "model": "Catalina",
+        "years": "1967-1968",
+        "engines": [
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Pontiac",
+        "model": "Firebird",
+        "years": "1974-1981, 1983-1990",
+        "engines": [
+          "3.1L V6",
+          "5.0L V8",
+          "5.7L V8",
+          "2.8L V6",
+          "3.8L V6",
+          "2.5L L4"
+        ]
+      },
+      {
+        "make": "Pontiac",
+        "model": "Grand Prix",
+        "years": "1975-1979, 1981, 1985, 1987",
+        "engines": [
+          "3.8L V6",
+          "4.9L V8",
+          "5.7L V8",
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Pontiac",
+        "model": "Grandville",
+        "years": "1975",
+        "engines": [
+          "6.6L V8",
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Pontiac",
+        "model": "LeMans",
+        "years": "1975, 1981",
+        "engines": [
+          "4.4L V8",
+          "6.6L V8"
+        ]
+      }
+    ],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 3.0,
+      "dims": [
+        6.0,
+        4.0,
+        2.0
+      ]
+    }
+  },
+  "860224699240": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Spark Plug Gap Gauge",
+      "Material": "Plated Steel",
+      "Country of Origin": "United States"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 4.0,
+      "dims": [
+        8.0,
+        5.0,
+        3.0
+      ]
+    }
+  },
+  "860244909619": {
+    "interchanges": [
+      {
+        "brand": "Interchange",
+        "part_number": "85912"
+      }
+    ],
+    "specifications": {
+      "Type": "Toggle Switch",
+      "To Control": "Fog/Driving Light, Headlight, Interior Light, Fans, Fuel Pump, Auxiliary Light / Work Light",
+      "Color": "Blue",
+      "Features": "UL Listed, CSA Certified",
+      "Universal Fitment": "Yes",
+      "Placement on Vehicle": "Dashboard, Steering Column"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 4.0,
+      "dims": [
+        8.0,
+        6.0,
+        4.0
+      ]
+    }
+  },
+  "860230110351": {
+    "interchanges": [
+      {
+        "brand": "OE/OEM",
+        "part_number": "90305S1A000"
+      },
+      {
+        "brand": "OE/OEM",
+        "part_number": "90305692000"
+      }
+    ],
+    "specifications": {
+      "Placement on Vehicle": "Front",
+      "Unit Quantity": "1",
+      "Unit Type": "Unit",
+      "Universal Fitment": "No",
+      "Vintage Part": "No",
+      "MPN": "04972"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 3.0,
+      "dims": [
+        5.0,
+        3.0,
+        1.0
+      ]
+    }
+  },
+  "860230414624": {
+    "interchanges": [],
+    "specifications": {
+      "Transmission Type": "Manual / Automatic",
+      "Unit Quantity": "1",
+      "Unit Type": "Kit",
+      "Universal Fitment": "No",
+      "Vintage Part": "Yes"
+    },
+    "fitments": [
+      {
+        "make": "AMC",
+        "model": "Gremlin",
+        "years": "1974-1978",
+        "engines": [
+          "3.8L L6",
+          "4.2L L6",
+          "2.0L L4",
+          "5.0L V8"
+        ]
+      },
+      {
+        "make": "AMC",
+        "model": "Hornet",
+        "years": "1974-1977",
+        "engines": [
+          "4.2L L6",
+          "5.0L V8",
+          "3.8L L6",
+          "5.9L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "LTD",
+        "years": "1970-1986",
+        "engines": [
+          "2.3L L4",
+          "3.8L V6",
+          "5.0L V8",
+          "5.8L V8",
+          "3.3L L6",
+          "4.2L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick",
+        "years": "1970-1977",
+        "engines": [
+          "3.3L L6",
+          "4.1L L6",
+          "4.7L V8",
+          "5.0L V8",
+          "2.8L L6"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang",
+        "years": "1970-1973, 1979-1993",
+        "engines": [
+          "5.0L V8",
+          "2.3L L4",
+          "3.8L V6",
+          "3.3L L6",
+          "4.2L V8",
+          "2.8L V6"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang II",
+        "years": "1974-1978",
+        "engines": [
+          "5.0L V8",
+          "2.3L L4",
+          "2.8L V6"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Pinto",
+        "years": "1971-1980",
+        "engines": [
+          "2.3L L4",
+          "2.8L V6",
+          "2.0L L4",
+          "1.6L L4"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Thunderbird",
+        "years": "1970-1988",
+        "engines": [
+          "3.8L V6",
+          "5.0L V8",
+          "2.3L L4",
+          "3.3L L6",
+          "4.2L V8",
+          "5.8L V8"
+        ]
+      },
+      {
+        "make": "Mercury",
+        "model": "Cougar",
+        "years": "1969-1988",
+        "engines": [
+          "3.8L V6",
+          "5.0L V8",
+          "2.3L L4",
+          "3.3L L6",
+          "4.2L V8",
+          "5.8L V8"
+        ]
+      },
+      {
+        "make": "Mercury",
+        "model": "Grand Marquis",
+        "years": "1975-1991",
+        "engines": [
+          "5.0L V8",
+          "5.8L V8",
+          "4.2L V8",
+          "6.6L V8",
+          "7.5L V8"
+        ]
+      }
+    ],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 3.0,
+      "dims": [
+        6.0,
+        4.0,
+        1.0
+      ]
+    }
+  },
+  "860239567795": {
+    "interchanges": [
+      {
+        "brand": "Interchange",
+        "part_number": "134080"
+      }
+    ],
+    "specifications": {
+      "Type": "Fuel Inlet Bypass Fitting",
+      "Manufacturer Warranty": "No Warranty",
+      "Vintage Part": "Yes",
+      "Country of Origin": "United States"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 2.0,
+      "dims": [
+        8.0,
+        6.0,
+        4.0
+      ]
+    }
+  },
+  "860229780021": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Speedometer cable",
+      "Color": "Black",
+      "Items Included": "Grommet",
+      "Style": "Vintage",
+      "Item Length": "63.5\"",
+      "Vintage Part": "Yes"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "269334641017",
+      "policy_name": "Calculated: USPSParcel free, 1 business day (269334641017)",
+      "weight_oz": 15.0,
+      "dims": [
+        8.0,
+        8.0,
+        5.0
+      ]
+    }
+  },
+  "860224699238": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Spark Plug Gap Gauge",
+      "Material": "Plated Steel",
+      "Country of Origin": "United States"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 3.0,
+      "dims": [
+        8.0,
+        5.0,
+        2.0
+      ]
+    }
+  },
+  "860216841797": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Cable Ties",
+      "Unit Type": "Unit",
+      "Color": "Gray",
+      "Number in Pack": "1",
+      "Model": "JT&T (62-5021F) 5007F",
+      "Material": "ABS",
+      "MPN": "5007F, 62-5021F",
+      "Unit Quantity": "1"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 4.0,
+      "dims": [
+        6.0,
+        6.0,
+        2.0
+      ]
+    }
+  },
+  "860230546806": {
+    "interchanges": [],
+    "specifications": {
+      "Warranty": "No Warranty",
+      "Bulb Type": "Incandescent",
+      "Fitment Type": "Direct Replacement",
+      "Bulbs Included": "No",
+      "Voltage": "12V",
+      "Vintage Part": "Yes",
+      "Placement on Vehicle": "Front",
+      "Country of Origin": "United States"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 3.0,
+      "dims": [
+        6.0,
+        6.0,
+        4.0
+      ]
+    }
+  },
+  "860222306847": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Choke Heat Tube Kit",
+      "Item Length": "21 in",
+      "Material": "Copper, Aluminum",
+      "Items Included": "21\" Copper Heat Tube, 1/2\" Self-Tapping Manifold Stud, Aluminum Hammer-In Stud, Hardware, Instructions",
+      "Universal Fitment": "Yes",
+      "Vintage Part": "Yes"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 4.0,
+      "dims": null
+    }
+  },
+  "860245529191": {
+    "interchanges": [],
+    "specifications": {
+      "Number of Pieces": "20",
+      "Number of Sizes": "10",
+      "Material": "Steel",
+      "Finish": "Zinc Plated",
+      "Type": "Hardware, Fasteners and Fittings",
+      "MPN": "93036"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 2.0,
+      "dims": null
+    }
+  },
+  "860230028869": {
+    "interchanges": [],
+    "specifications": {
+      "Placement on Vehicle": "Front",
+      "Type": "Spindle Nut",
+      "Universal Fitment": "No",
+      "Vintage Part": "Yes",
+      "Unit Quantity": "1",
+      "Unit Type": "Unit"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 4.0,
+      "dims": [
+        4.0,
+        3.0,
+        1.0
+      ]
+    }
+  },
+  "860245529175": {
+    "interchanges": [],
+    "specifications": {
+      "Number of Pieces": "20",
+      "Shaft Sizes Included": "3/32\", 1/8\", 3/16\", 1/4\", 3/8\", 9/16\"",
+      "Measurement System": "Inch",
+      "Finish": "Black Oxide",
+      "Type": "Assortments",
+      "MPN": "13325"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 2.0,
+      "dims": null
+    }
+  },
+  "860229779087": {
+    "interchanges": [
+      {
+        "brand": "Interchange",
+        "part_number": "HLX-DOR03368-CL360A50"
+      }
+    ],
+    "specifications": {
+      "Generic_Keywords 1": "Universal Speedometer Cable Kit",
+      "Features": "Easy Installation",
+      "Item Length": "72\" in",
+      "Universal Fitment": "Yes"
+    },
+    "fitments": [
+      {
+        "make": "Chevrolet",
+        "model": "Matiz",
+        "years": "2011-2015",
+        "engines": [
+          "1.0L L4"
+        ]
+      },
+      {
+        "make": "Pontiac",
+        "model": "Matiz",
+        "years": "2004-2010",
+        "engines": [
+          "1.0L L4"
+        ]
+      }
+    ],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 6.0,
+      "dims": [
+        6.0,
+        6.0,
+        2.0
+      ]
+    }
+  },
+  "860230584177": {
+    "interchanges": [
+      {
+        "brand": "OE/OEM",
+        "part_number": "Chrysler 3799089"
+      },
+      {
+        "brand": "OE/OEM",
+        "part_number": "Chrysler 2857917"
+      }
+    ],
+    "specifications": {
+      "Type": "Wiper Linkage Bushing",
+      "Items Included": "2- Wiper Linkage Bushings"
+    },
+    "fitments": [
+      {
+        "make": "Chrysler",
+        "model": "Cordoba",
+        "years": "1976-1983",
+        "engines": [
+          "3.7L L6",
+          "5.2L V8",
+          "5.9L V8",
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Chrysler",
+        "model": "E Class",
+        "years": "1983-1984",
+        "engines": [
+          "2.2L L4",
+          "2.6L L4"
+        ]
+      },
+      {
+        "make": "Chrysler",
+        "model": "Executive Limousine",
+        "years": "1985",
+        "engines": [
+          "2.6L L4"
+        ]
+      },
+      {
+        "make": "Chrysler",
+        "model": "Executive Sedan",
+        "years": "1984",
+        "engines": [
+          "2.6L L4"
+        ]
+      },
+      {
+        "make": "Chrysler",
+        "model": "Fifth Avenue",
+        "years": "1983-1989",
+        "engines": [
+          "5.2L V8"
+        ]
+      },
+      {
+        "make": "Chrysler",
+        "model": "Imperial",
+        "years": "1981-1983, 1990-1993",
+        "engines": [
+          "3.8L V6",
+          "3.3L V6",
+          "5.2L V8"
+        ]
+      },
+      {
+        "make": "Chrysler",
+        "model": "Laser",
+        "years": "1984-1986",
+        "engines": [
+          "2.2L L4",
+          "2.5L L4"
+        ]
+      },
+      {
+        "make": "Chrysler",
+        "model": "LeBaron",
+        "years": "1977-1995",
+        "engines": [
+          "2.5L L4",
+          "3.0L V6",
+          "2.2L L4",
+          "2.6L L4",
+          "5.9L V8",
+          "3.7L L6"
+        ]
+      },
+      {
+        "make": "Chrysler",
+        "model": "New Yorker",
+        "years": "1977-1993",
+        "engines": [
+          "2.5L L4",
+          "3.0L V6",
+          "3.3L V6",
+          "3.8L V6",
+          "2.2L L4",
+          "2.6L L4"
+        ]
+      },
+      {
+        "make": "Chrysler",
+        "model": "Newport",
+        "years": "1976-1981",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8",
+          "6.6L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Chrysler",
+        "model": "TC Maserati",
+        "years": "1989-1991",
+        "engines": [
+          "3.0L V6",
+          "2.2L L4"
+        ]
+      },
+      {
+        "make": "Chrysler",
+        "model": "Town & Country",
+        "years": "1976-1980, 1982-1988",
+        "engines": [
+          "2.2L L4",
+          "2.5L L4",
+          "2.6L L4",
+          "5.2L V8",
+          "5.9L V8",
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "400",
+        "years": "1982-1983",
+        "engines": [
+          "2.2L L4",
+          "2.6L L4"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "600",
+        "years": "1984-1988",
+        "engines": [
+          "2.5L L4",
+          "2.2L L4",
+          "2.6L L4"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Aries",
+        "years": "1981-1989",
+        "engines": [
+          "2.2L L4",
+          "2.5L L4",
+          "2.6L L4"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Aspen",
+        "years": "1976-1980",
+        "engines": [
+          "3.7L L6",
+          "5.2L V8",
+          "5.9L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "B100",
+        "years": "1975, 1977-1980",
+        "engines": [
+          "3.7L L6",
+          "5.2L V8",
+          "5.9L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "B150",
+        "years": "1981-1994",
+        "engines": [
+          "3.9L V6",
+          "5.2L V8",
+          "3.7L L6"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "B1500",
+        "years": "1995-1998",
+        "engines": [
+          "3.9L V6",
+          "5.2L V8",
+          "5.9L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "B200",
+        "years": "1975, 1977-1980",
+        "engines": [
+          "3.7L L6",
+          "5.2L V8",
+          "5.9L V8",
+          "6.6L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "B200 Van",
+        "years": "1974",
+        "engines": [
+          "5.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "B250",
+        "years": "1981-1994",
+        "engines": [
+          "3.9L V6",
+          "5.2L V8",
+          "5.9L V8",
+          "3.7L L6"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "B2500",
+        "years": "1995-1998",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8",
+          "3.9L V6"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "B300",
+        "years": "1975-1980",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8",
+          "3.7L L6",
+          "6.6L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "B300 Van",
+        "years": "1974",
+        "engines": [
+          "5.9L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "B350",
+        "years": "1981-1994",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "B3500",
+        "years": "1995-1998",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Caravan",
+        "years": "1984-1989",
+        "engines": [
+          "2.5L L4",
+          "3.0L V6",
+          "2.2L L4",
+          "2.6L L4"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "CB300",
+        "years": "1975-1980",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Charger",
+        "years": "1977-1978, 1983-1987",
+        "engines": [
+          "2.2L L4",
+          "1.6L L4",
+          "1.7L L4",
+          "5.2L V8",
+          "5.9L V8",
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Coronet",
+        "years": "1976",
+        "engines": [
+          "3.7L L6",
+          "5.2L V8",
+          "5.9L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "D100",
+        "years": "1977-1980, 1984-1989",
+        "engines": [
+          "3.9L V6",
+          "5.2L V8",
+          "5.9L V8",
+          "3.7L L6",
+          "6.6L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "D150",
+        "years": "1977-1993",
+        "engines": [
+          "3.9L V6",
+          "5.2L V8",
+          "5.9L V8",
+          "3.7L L6",
+          "4.0L L6",
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "D200",
+        "years": "1977-1980",
+        "engines": [
+          "5.9L V8",
+          "5.2L V8",
+          "3.7L L6",
+          "4.0L L6",
+          "6.6L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "D200 Pickup",
+        "years": "1974",
+        "engines": [
+          "5.9L V8",
+          "5.2L V8",
+          "6.6L V8",
+          "7.2L V8",
+          "3.7L L6"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "D250",
+        "years": "1981-1993",
+        "engines": [
+          "5.9L V8",
+          "3.9L V6",
+          "5.2L V8",
+          "5.9L L6",
+          "3.7L L6"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "D300",
+        "years": "1975-1980",
+        "engines": [
+          "5.9L V8",
+          "5.2L V8",
+          "6.6L V8",
+          "7.2L V8",
+          "3.7L L6"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "D300 Pickup",
+        "years": "1974",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "D350",
+        "years": "1981-1993",
+        "engines": [
+          "5.9L L6",
+          "5.9L V8",
+          "3.7L L6",
+          "5.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "D400",
+        "years": "1978-1981",
+        "engines": [
+          "5.9L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "D450",
+        "years": "1978-1981",
+        "engines": [
+          "5.9L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Dakota",
+        "years": "1987-1996",
+        "engines": [
+          "2.5L L4",
+          "3.9L V6",
+          "5.2L V8",
+          "2.2L L4"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Daytona",
+        "years": "1984-1993",
+        "engines": [
+          "2.5L L4",
+          "3.0L V6",
+          "2.2L L4"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Diplomat",
+        "years": "1977-1989",
+        "engines": [
+          "5.2L V8",
+          "3.7L L6",
+          "5.9L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Dynasty",
+        "years": "1988-1993",
+        "engines": [
+          "2.5L L4",
+          "3.0L V6",
+          "3.3L V6"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Grand Caravan",
+        "years": "1988-1989",
+        "engines": [
+          "2.5L L4",
+          "3.0L V6"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Lancer",
+        "years": "1985-1989",
+        "engines": [
+          "2.2L L4",
+          "2.5L L4"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Magnum",
+        "years": "1978-1979",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8",
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Mini Ram",
+        "years": "1984-1988",
+        "engines": [
+          "2.5L L4",
+          "2.6L L4",
+          "3.0L V6",
+          "2.2L L4"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Mirada",
+        "years": "1980-1983",
+        "engines": [
+          "3.7L L6",
+          "5.2L V8",
+          "5.9L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Monaco",
+        "years": "1976-1978",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8",
+          "7.2L V8",
+          "6.6L V8",
+          "3.7L L6"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Omni",
+        "years": "1978-1989",
+        "engines": [
+          "2.2L L4",
+          "1.6L L4",
+          "1.7L L4"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Ramcharger",
+        "years": "1977-1993",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8",
+          "3.7L L6",
+          "6.6L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Rampage",
+        "years": "1982-1984",
+        "engines": [
+          "2.2L L4"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Royal Monaco",
+        "years": "1976-1977",
+        "engines": [
+          "5.9L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Shadow",
+        "years": "1987-1989",
+        "engines": [
+          "2.2L L4",
+          "2.5L L4"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "Spirit",
+        "years": "1989",
+        "engines": [
+          "2.5L L4",
+          "3.0L V6"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "St. Regis",
+        "years": "1979-1981",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "W100",
+        "years": "1975-1977, 1984-1989",
+        "engines": [
+          "3.9L V6",
+          "5.2L V8",
+          "5.9L V8",
+          "3.7L L6",
+          "6.6L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "W100 Pickup",
+        "years": "1974",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "W150",
+        "years": "1977-1993",
+        "engines": [
+          "3.9L V6",
+          "5.2L V8",
+          "5.9L V8",
+          "3.7L L6",
+          "6.6L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "W200",
+        "years": "1976-1980",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8",
+          "3.7L L6",
+          "6.6L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "W200 Pickup",
+        "years": "1974",
+        "engines": [
+          "5.9L V8",
+          "6.6L V8",
+          "7.2L V8",
+          "5.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "W250",
+        "years": "1981-1993",
+        "engines": [
+          "5.2L V8",
+          "5.9L L6",
+          "5.9L V8",
+          "3.7L L6"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "W300",
+        "years": "1975-1980",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8",
+          "6.6L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "W300 Pickup",
+        "years": "1974",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Dodge",
+        "model": "W350",
+        "years": "1981-1993",
+        "engines": [
+          "5.9L L6",
+          "5.9L V8",
+          "5.2L V8"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "Acclaim",
+        "years": "1989",
+        "engines": [
+          "2.5L L4",
+          "3.0L V6"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "Caravelle",
+        "years": "1985-1988",
+        "engines": [
+          "2.5L L4",
+          "2.2L L4"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "Fury",
+        "years": "1976-1978",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8",
+          "7.2L V8",
+          "6.6L V8",
+          "3.7L L6"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "Gran Fury",
+        "years": "1977, 1980-1989",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "Grand Voyager",
+        "years": "1988-1989",
+        "engines": [
+          "3.0L V6",
+          "2.5L L4"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "Horizon",
+        "years": "1978-1989",
+        "engines": [
+          "2.2L L4",
+          "1.6L L4",
+          "1.7L L4"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "PB100",
+        "years": "1976-1977",
+        "engines": [
+          "5.2L V8"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "PB200",
+        "years": "1975, 1977",
+        "engines": [
+          "5.2L V8"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "Reliant",
+        "years": "1981-1989",
+        "engines": [
+          "2.2L L4",
+          "2.5L L4",
+          "2.6L L4"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "Scamp",
+        "years": "1976, 1983",
+        "engines": [
+          "2.2L L4",
+          "3.7L L6",
+          "5.2L V8"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "Sundance",
+        "years": "1987-1989",
+        "engines": [
+          "2.2L L4",
+          "2.5L L4"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "Trailduster",
+        "years": "1975, 1977-1981",
+        "engines": [
+          "5.2L V8",
+          "5.9L V8",
+          "3.7L L6",
+          "6.6L V8",
+          "7.2L V8"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "Turismo",
+        "years": "1985-1986",
+        "engines": [
+          "2.2L L4"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "Valiant",
+        "years": "1976",
+        "engines": [
+          "3.7L L6",
+          "5.2L V8",
+          "5.9L V8"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "Volare",
+        "years": "1976-1980",
+        "engines": [
+          "3.7L L6",
+          "5.2L V8",
+          "5.9L V8"
+        ]
+      },
+      {
+        "make": "Plymouth",
+        "model": "Voyager",
+        "years": "1984-1989",
+        "engines": [
+          "2.5L L4",
+          "3.0L V6",
+          "2.2L L4",
+          "2.6L L4"
+        ]
+      }
+    ],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 1.0,
+      "dims": [
+        6.0,
+        4.0,
+        2.0
+      ]
+    }
+  },
+  "860222306798": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Choke Heat Tube Kit",
+      "Item Length": "21 in",
+      "Material": "Aluminum",
+      "Items Included": "21\" Aluminum Heat Tube, Tube Cover, Double-End Aluminum Hammer-In Stud, Installation Hardware, Instructions",
+      "Universal Fitment": "Yes",
+      "Vintage Part": "Yes"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 4.0,
+      "dims": null
+    }
+  },
+  "860223178239": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Splash Guard",
+      "Color": "Stainless Steel & Black",
+      "Material": "Stainless Steel & Vinyl",
+      "Item Height": "13-1/8\"",
+      "Item Width": "9\"",
+      "Placement on Vehicle": "Front, Rear, Left, Right",
+      "Items Included": "Mounting Hardware",
+      "Attachment Type": "Screws",
+      "Features": "Chrome CHEVROLET Lettering, Sold as a Pair (Set of 2)",
+      "Country of Origin": "United States",
+      "Vintage Part": "Yes",
+      "Manufacturer Warranty": "No Warranty"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 32.0,
+      "dims": null
+    }
+  },
+  "860245530455": {
+    "interchanges": [],
+    "specifications": {
+      "Light Color": "White",
+      "Number of Bulbs": "1",
+      "Placement on Vehicle": "Left, Rear, Right",
+      "Type": "Lighting-Exterior",
+      "Housing Color": "Chrome",
+      "Features": "DOT-Certified, SAE-Certified",
+      "Lens Color": "Red",
+      "Universal Fitment": "Yes",
+      "Finish": "Polished",
+      "Country of Origin": "United States",
+      "Lighting Technology": "Incandescent"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 32.0,
+      "dims": [
+        12.0,
+        8.0,
+        8.0
+      ]
+    }
+  },
+  "860230243679": {
+    "interchanges": [
+      {
+        "brand": "OE/OEM",
+        "part_number": "04977"
+      }
+    ],
+    "specifications": {
+      "Transmission Type": "Manual / Automatic",
+      "Unit Quantity": "1",
+      "Unit Type": "Kit",
+      "Universal Fitment": "No",
+      "Vintage Part": "No",
+      "Country of Origin": "Germany"
+    },
+    "fitments": [
+      {
+        "make": "Buick",
+        "model": "Century",
+        "years": "1983-1990",
+        "engines": [
+          "3.1L V6",
+          "2.5L L4",
+          "3.3L V6",
+          "2.8L V6",
+          "3.8L V6",
+          "3.0L V6"
+        ]
+      },
+      {
+        "make": "Buick",
+        "model": "Electra",
+        "years": "1985-1990",
+        "engines": [
+          "3.8L V6",
+          "5.0L V8",
+          "5.7L V8",
+          "3.0L V6",
+          "4.3L V6"
+        ]
+      },
+      {
+        "make": "Buick",
+        "model": "LeSabre",
+        "years": "1986-1990",
+        "engines": [
+          "3.8L V6",
+          "5.0L V8",
+          "3.0L V6"
+        ]
+      },
+      {
+        "make": "Buick",
+        "model": "Reatta",
+        "years": "1988-1990",
+        "engines": [
+          "3.8L V6"
+        ]
+      },
+      {
+        "make": "Buick",
+        "model": "Regal",
+        "years": "1988-1990",
+        "engines": [
+          "3.1L V6",
+          "3.8L V6",
+          "2.8L V6"
+        ]
+      },
+      {
+        "make": "Buick",
+        "model": "Riviera",
+        "years": "1986-1990",
+        "engines": [
+          "3.8L V6"
+        ]
+      },
+      {
+        "make": "Cadillac",
+        "model": "Allante",
+        "years": "1987-1990",
+        "engines": [
+          "4.5L V8",
+          "4.1L V8"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Celebrity",
+        "years": "1983-1990",
+        "engines": [
+          "2.5L L4",
+          "3.1L V6",
+          "2.8L V6",
+          "4.3L V6"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Lumina",
+        "years": "1990",
+        "engines": [
+          "2.5L L4",
+          "3.1L V6"
+        ]
+      },
+      {
+        "make": "Chevrolet",
+        "model": "Lumina APV",
+        "years": "1990",
+        "engines": [
+          "3.1L V6"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "98",
+        "years": "1985-1990",
+        "engines": [
+          "3.8L V6",
+          "4.3L V6",
+          "3.0L V6"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "Cutlass",
+        "years": "1988-1990",
+        "engines": [
+          "3.1L V6",
+          "2.8L V6"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "Cutlass Ciera",
+        "years": "1985-1990",
+        "engines": [
+          "2.5L L4",
+          "3.3L V6",
+          "2.8L V6",
+          "3.8L V6",
+          "3.0L V6",
+          "4.3L V6"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "Cutlass Cruiser",
+        "years": "1987-1990",
+        "engines": [
+          "2.5L L4",
+          "3.3L V6",
+          "2.8L V6",
+          "3.8L V6"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "Cutlass Supreme",
+        "years": "1983-1984, 1988-1990",
+        "engines": [
+          "2.3L L4",
+          "3.1L V6",
+          "2.8L V6",
+          "5.0L V8",
+          "3.8L V6",
+          "4.3L V6"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "Delta 88",
+        "years": "1986-1990",
+        "engines": [
+          "3.8L V6",
+          "3.0L V6"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "Silhouette",
+        "years": "1990",
+        "engines": [
+          "3.1L V6"
+        ]
+      },
+      {
+        "make": "Oldsmobile",
+        "model": "Toronado",
+        "years": "1986-1990",
+        "engines": [
+          "3.8L V6"
+        ]
+      },
+      {
+        "make": "Pontiac",
+        "model": "6000",
+        "years": "1983-1990",
+        "engines": [
+          "2.5L L4",
+          "3.1L V6",
+          "2.8L V6",
+          "4.3L V6"
+        ]
+      },
+      {
+        "make": "Pontiac",
+        "model": "Bonneville",
+        "years": "1987-1990",
+        "engines": [
+          "3.8L V6"
+        ]
+      },
+      {
+        "make": "Pontiac",
+        "model": "Grand Prix",
+        "years": "1988-1990",
+        "engines": [
+          "2.3L L4",
+          "3.1L V6",
+          "2.8L V6"
+        ]
+      },
+      {
+        "make": "Pontiac",
+        "model": "Trans Sport",
+        "years": "1990",
+        "engines": [
+          "3.1L V6"
+        ]
+      }
+    ],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 4.0,
+      "dims": [
+        4.0,
+        3.0,
+        1.0
+      ]
+    }
+  },
+  "860222306650": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Choke Heat Tube Kit",
+      "Item Length": "21 in",
+      "Material": "Copper, Aluminum",
+      "Items Included": "21\" Copper Heat Tube, Tube Cover, Double-End Aluminum Hammer-In Stud, Installation Hardware, Instructions",
+      "Universal Fitment": "Yes",
+      "Vintage Part": "Yes"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.5,
+      "free_shipping": false,
+      "policy_id": "269710143017",
+      "policy_name": "Supplemental Shipping Copy",
+      "weight_oz": 4.0,
+      "dims": null
+    }
+  },
+  "860245529133": {
+    "interchanges": [],
+    "specifications": {
+      "Number of Pieces": "5",
+      "Material": "Carbon Steel",
+      "Measurement System": "Inch",
+      "Sizes Included": "3/32\"x1/2\", 1/8\"x1/2\", 5/32\"x5/8\", 1/8\"x3/4\", 3/16\"x3/4\"",
+      "Type": "Hardware, Fasteners and Fittings",
+      "MPN": "13125"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 2.0,
+      "dims": null
+    }
+  },
+  "860215512984": {
+    "interchanges": [],
+    "specifications": {
+      "Color": "Black w/ Chrome Lettering",
+      "Items Included": "Mounting Screws",
+      "Vintage Part": "Yes",
+      "Placement on Vehicle": "Front, Left, Rear, Right",
+      "Type": "Splash Guard",
+      "Item Height": "13\"",
+      "Attachment Type": "Screws",
+      "Features": "Car Wash Safe, Washable",
+      "Universal Fitment": "Yes",
+      "Finish": "Black w/ Metallic Chrome Lettering",
+      "Country of Origin": "United States",
+      "Item Width": "7-1/2\""
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 12.0,
+      "dims": [
+        12.0,
+        8.0,
+        6.0
+      ]
+    }
+  },
+  "860230568134": {
+    "interchanges": [],
+    "specifications": {
+      "Model": "Compatible models: 855, BUILD 19A, BUILD 19B, BUILD 19C, etc.",
+      "Part Type": "Oil Drain Plug",
+      "Country of Origin": "United States"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 6.0,
+      "dims": [
+        6.0,
+        6.0,
+        2.0
+      ]
+    }
+  },
+  "860245219197": {
+    "interchanges": [],
+    "specifications": {
+      "Screw Size": "1/2\"",
+      "Type": "Hex Head Bolt",
+      "System of Measurement": "Inch",
+      "Grade": "Grade 5",
+      "Material": "Steel",
+      "Thread Size": "1/2\"-13",
+      "Head Style": "Hex Head",
+      "Number in Pack": "5"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": false,
+      "policy_id": "242892117017",
+      "policy_name": "#1 USPS Shipping Policy (Primary Shipping Policy)",
+      "weight_oz": 1.0,
+      "dims": [
+        6.0,
+        6.0,
+        2.0
+      ]
+    }
+  },
+  "860229960160": {
+    "interchanges": [],
+    "specifications": {
+      "Items Included": "Spindle Nut",
+      "Placement on Vehicle": "Front",
+      "Type": "Wheel Spindle Nut",
+      "Unit Type": "Unit",
+      "Unit Quantity": "1",
+      "Country of Origin": "United States"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 4.0,
+      "dims": [
+        4.0,
+        3.0,
+        1.0
+      ]
+    }
+  },
+  "860245219406": {
+    "interchanges": [],
+    "specifications": {
+      "Type": "Side Marker Light Assembly",
+      "Number of Bulbs": "1",
+      "Features": "DOT-Certified, SAE-Certified",
+      "Lens Color": "Red",
+      "Placement on Vehicle": "Left, Rear, Right",
+      "Lighting Technology": "Incandescent",
+      "MPN": "45832"
+    },
+    "fitments": [],
+    "shipping": {
+      "type": "Flat",
+      "service": "USPSParcel",
+      "flat_cost": 3.49,
+      "free_shipping": false,
+      "policy_id": "268992220017",
+      "policy_name": "Supplemental Shipping",
+      "weight_oz": 2.0,
+      "dims": [
+        8.0,
+        6.0,
+        2.0
+      ]
+    }
+  },
+  "860230563225": {
+    "interchanges": [
+      {
+        "brand": "Interchange",
+        "part_number": "1982 1981 1980 1979 1978 1977 1976 1975 1974 1973 1972 1971 1970"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "1969 1968 1967 1966 1965 1964 1963 1962 1961 1960 Ford Mustang"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "Thunderbird LTD Maverick Ranchero Granada Pinto Gran Torino"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "Galaxie 500 P-100 P-400 P-500 P-350 M-450 M-400 Starliner Station"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "Bus Squire Taunus Ranch Wagon Sunliner Sprint II LN600 L800 GT40"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "LN700 LN7000 LN8000 LN800 Prefect"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "Fits to 2 and 4 Barrel Carburetors Only U/K Sedan Coupe Hardtop"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "Straight Truck - Medium Conventional"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "Straight Truck - Short Conventional Convertible Fastback"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "Hatchback Stripped Chassis Extended Cargo Van Standard Cab Pickup"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "8Cyl 6Cyl 4Cyl -Cyl 4.7L 5.8L 6.4L 3.3L 4.3L 7.0L 3.6L 6.6L 3.7L"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "3.9L 5.0L 7.5L 4.1L 4.2L 2.3L 3.8L 6.1L 8.2L 10.4L 9.1L 5.9L 2.8L"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "2.4L 4.8L 4.9L 2.0L 1.6L 1.2L 1.0L -- 1.7L 1.5L 6.7L XL Victoria"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "Base Sport Brougham Elite Ghia ESS GL L GLX MK III Country Squire"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "Landau S Crown Victoria Grabber Shelby GT-350 Shelby GT-350H"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "Shelby GT-500 Shelby GT-500KR Boss 429 Boss 302 Grande Mach 1"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "Boss 351 Cobra GT 2+2 Custom Pony Police Cruiser 500 XL 17M"
+      },
+      {
+        "brand": "Interchange",
+        "part_number": "12M Super Carburetor Accelerator Pump Diaphragm"
+      }
+    ],
+    "specifications": {
+      "Type": "Accelerator Pump Diaphragm",
+      "Fitment Type": "Direct Replacement",
+      "Part Name": "Carburetor Accelerator Pump Diaphragm",
+      "Notes": "Fits to 2 and 4 barrel carburetors only",
+      "Country of Origin": "United States"
+    },
+    "fitments": [
+      {
+        "make": "Ford",
+        "model": "B-600",
+        "years": "1981-1982",
+        "engines": [
+          "6.1L V8",
+          "8.2L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "B-700",
+        "years": "1981-1982",
+        "engines": [
+          "6.1L V8",
+          "7.0L V8",
+          "8.2L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Bronco",
+        "years": "1978-1982",
+        "engines": [
+          "4.9L L6",
+          "5.0L V8",
+          "5.8L V8",
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "C600",
+        "years": "1980-1982",
+        "engines": [
+          "6.1L V8",
+          "8.2L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "C700",
+        "years": "1980-1982",
+        "engines": [
+          "6.1L V8",
+          "7.0L V8",
+          "8.2L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "C7000",
+        "years": "1980-1982",
+        "engines": [
+          "10.4L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "C800",
+        "years": "1980-1982",
+        "engines": [
+          "6.1L V8",
+          "7.0L V8",
+          "8.2L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "C8000",
+        "years": "1980-1982",
+        "engines": [
+          "10.4L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Courier",
+        "years": "1978-1982",
+        "engines": [
+          "2.0L L4",
+          "2.3L L4",
+          "1.8L L4"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "E-100 Econoline",
+        "years": "1978-1982",
+        "engines": [
+          "4.9L L6",
+          "5.0L V8",
+          "5.8L V8",
+          "6.6L V8",
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "E-100 Econoline Club Wagon",
+        "years": "1978-1982",
+        "engines": [
+          "4.9L L6",
+          "5.0L V8",
+          "5.8L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "E-150 Econoline",
+        "years": "1978-1982",
+        "engines": [
+          "4.9L L6",
+          "5.0L V8",
+          "5.8L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "E-150 Econoline Club Wagon",
+        "years": "1978-1982",
+        "engines": [
+          "4.9L L6",
+          "5.0L V8",
+          "5.8L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "E-250 Econoline",
+        "years": "1978-1982",
+        "engines": [
+          "4.9L L6",
+          "5.0L V8",
+          "5.8L V8",
+          "6.6L V8",
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "E-250 Econoline Club Wagon",
+        "years": "1978-1982",
+        "engines": [
+          "5.8L V8",
+          "6.6L V8",
+          "7.5L V8",
+          "4.9L L6",
+          "5.0L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "E-350 Econoline",
+        "years": "1978-1982",
+        "engines": [
+          "4.9L L6",
+          "5.0L V8",
+          "5.8L V8",
+          "6.6L V8",
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "E-350 Econoline Club Wagon",
+        "years": "1977-1982",
+        "engines": [
+          "4.9L L6",
+          "5.8L V8",
+          "6.6L V8",
+          "7.5L V8",
+          "5.0L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Escort",
+        "years": "1981-1982",
+        "engines": [
+          "1.6L L4"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "EXP",
+        "years": "1982",
+        "engines": [
+          "1.6L L4"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "F-100",
+        "years": "1977-1982",
+        "engines": [
+          "3.8L V6",
+          "4.2L V8",
+          "4.9L L6",
+          "5.0L V8",
+          "5.8L V8",
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "F-150",
+        "years": "1977-1982",
+        "engines": [
+          "4.9L L6",
+          "5.0L V8",
+          "5.8L V8",
+          "6.6L V8",
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "F-250",
+        "years": "1977-1982",
+        "engines": [
+          "4.9L L6",
+          "5.0L V8",
+          "5.8L V8",
+          "6.6L V8",
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "F-350",
+        "years": "1977-1982",
+        "engines": [
+          "4.9L L6",
+          "5.8L V8",
+          "6.6L V8",
+          "5.0L V8",
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "F-600",
+        "years": "1981-1982",
+        "engines": [
+          "6.1L V8",
+          "7.0L V8",
+          "8.2L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "F-700",
+        "years": "1980-1982",
+        "engines": [
+          "6.1L V8",
+          "7.0L V8",
+          "8.2L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "F-800",
+        "years": "1981-1982",
+        "engines": [
+          "6.1L V8",
+          "7.0L V8",
+          "8.2L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Fairmont",
+        "years": "1978-1982",
+        "engines": [
+          "5.0L V8",
+          "2.3L L4",
+          "3.3L L6",
+          "4.2L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Fiesta",
+        "years": "1978-1980",
+        "engines": [
+          "1.6L L4"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "FT800",
+        "years": "1980-1982",
+        "engines": [
+          "6.1L V8",
+          "7.0L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Granada",
+        "years": "1978-1982",
+        "engines": [
+          "2.3L L4",
+          "3.3L L6",
+          "3.8L V6",
+          "4.2L V8",
+          "4.1L L6",
+          "5.0L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "L800",
+        "years": "1980-1982",
+        "engines": [
+          "6.1L V8",
+          "7.0L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "LN600",
+        "years": "1980-1982",
+        "engines": [
+          "6.1L V8",
+          "8.2L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "LN700",
+        "years": "1980-1982",
+        "engines": [
+          "6.1L V8",
+          "7.0L V8",
+          "8.2L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "LN7000",
+        "years": "1981-1982",
+        "engines": [
+          "10.4L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "LN800",
+        "years": "1980-1982",
+        "engines": [
+          "6.1L V8",
+          "7.0L V8",
+          "8.2L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "LN8000",
+        "years": "1981-1982",
+        "engines": [
+          "10.4L V8",
+          "9.1L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "LTD",
+        "years": "1977-1982",
+        "engines": [
+          "4.2L V8",
+          "5.0L V8",
+          "5.8L V8",
+          "6.6L V8",
+          "7.5L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "LTD II",
+        "years": "1977-1979",
+        "engines": [
+          "5.0L V8",
+          "5.8L V8",
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Maverick",
+        "years": "1977",
+        "engines": [
+          "4.1L L6"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang",
+        "years": "1979-1982",
+        "engines": [
+          "2.3L L4",
+          "3.3L L6",
+          "5.0L V8",
+          "4.2L V8",
+          "2.8L V6"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Mustang II",
+        "years": "1977-1978",
+        "engines": [
+          "5.0L V8",
+          "2.3L L4",
+          "2.8L V6"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "P-500",
+        "years": "1977",
+        "engines": [
+          "5.0L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Pinto",
+        "years": "1977-1980",
+        "engines": [
+          "2.3L L4",
+          "2.8L V6"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Ranchero",
+        "years": "1977-1979",
+        "engines": [
+          "5.0L V8",
+          "5.8L V8",
+          "6.6L V8"
+        ]
+      },
+      {
+        "make": "Ford",
+        "model": "Thunderbird",
+        "years": "1978-1982",
+        "engines": [
+          "3.3L L6",
+          "3.8L V6",
+          "4.2L V8",
+          "5.0L V8",
+          "5.8L V8",
+          "6.6L V8"
+        ]
+      }
+    ],
+    "shipping": {
+      "type": "Calculated",
+      "service": "USPSParcel",
+      "flat_cost": null,
+      "free_shipping": true,
+      "policy_id": "268993108017",
+      "policy_name": "Free Shipping (Lower 48)",
+      "weight_oz": 2.0,
+      "dims": [
+        8.0,
         4.0,
         2.0
       ]
